@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-19 18:21:34Z)
+# Paper desk report (2026-12-19 18:31:37Z)
 
 closed 5 | wins 2 | total pnl $+11.02 | today $+11.01 | open 1 | rejected 63
 
 ## Open
-- PIKACHU entry 6.78e-05 last 6.86e-05 (+1%)
+- PIKACHU entry 6.78e-05 last 6.22e-05 (-8%)
 
 ## Last 15 closed
 - 𝕏troverts stop_loss -46.6% $-9.32

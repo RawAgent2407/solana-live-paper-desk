@@ -1,2 +1,5 @@
 
 - 2026-12-19: Once >=30 closed trades exist, split chronologically (older 50% fit / newer 50% validate) and compute net P&L by exit reason (tp/sl/time/rug). Test whether tightening min_liq or min_buy_ratio removes the worst-losing exit-reason bucket, using only entries' gate-time features (liq0), costs included.
+
+## 2026-12-19 (ANALYST)
+Testable at >=30 closed trades: compare avg pnl of entries with top1<1.5% AND top10<6% (flat-holder, possible bundled wallets) vs others, on the newer chronological half only after fitting threshold on older half. If flagged group loses net of 4% cost, tighten via max_top10 / min thresholds (max 2 keys). Also log stop_loss fill gaps (exit ret vs -30%) to see whether sl change is even meaningful.

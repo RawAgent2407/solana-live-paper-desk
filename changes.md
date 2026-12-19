@@ -14,3 +14,6 @@ Gate vs. losers:
 - Survivorship: rejected/killed tokens are not in closed trades, so gate precision/recall cannot be measured from state.json; any future ANALYST relaxation of gate params must not be justified from closed trades alone.
 - Note: trades.log shows 104 FROZEN lines (daily-loss freeze after the two stops, ~13:30-17:48); TP exits only registered at 17:51 with prices far past the +100% threshold, so I could not verify the bot polled continuously in that window (exits run before the freeze check in code, so freeze itself should not block exits). Worth MANAGER checking Actions run health.
 No params changed.
+
+## 2026-12-19 ANALYST (pass 3)
+no change: INCONCLUSIVE. 6 closed trades in state.json (<30 required for chronological fit/validate split). params.json left as {}.

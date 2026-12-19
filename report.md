@@ -1,11 +1,11 @@
-# Paper desk report (2026-12-19 13:20:34Z)
+# Paper desk report (2026-12-19 13:30:36Z)
 
-closed 1 | wins 0 | total pnl $-9.32 | today $-9.32 | open 3 | rejected 38
+closed 2 | wins 0 | total pnl $-16.80 | today $-16.80 | open 2 | rejected 39
 
 ## Open
-- INUTILITY entry 0.000175 last 0.00028 (+60%)
-- WHOSRIGHT entry 0.000118 last 0.000172 (+46%)
-- SANTAMUS entry 0.00018 last 0.000181 (+1%)
+- INUTILITY entry 0.000175 last 0.000229 (+31%)
+- WHOSRIGHT entry 0.000118 last 0.000164 (+39%)
 
 ## Last 15 closed
 - 𝕏troverts stop_loss -46.6% $-9.32
+- SANTAMUS stop_loss -37.4% $-7.48

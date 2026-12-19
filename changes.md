@@ -2,3 +2,15 @@
 
 ## 2026-12-19 ANALYST
 no change: INCONCLUSIVE. Only 2 closed trades in state.json (<30 required for fit/validate split). params.json left as {}.
+
+## SKEPTIC 2026-12-19: VERDICT: CLEAR
+No ANALYST change to audit (newest ANALYST entry = "no change: INCONCLUSIVE", params.json = {}). Nothing to revert. Gate-only audit follows.
+
+Recomputed from state.json: closed n=5, wins 2, net pnl $+11.02 (after 4% round-trip cost; sum of per-trade pnl: -9.32, -7.48, +27.21, +21.28, -20.67). n=5 is far too small to infer any edge; the two TPs are the entire profit. 1 open (PIKACHU).
+
+Gate vs. losers:
+- WAVE (G6nk..pump): rug_liq_drop, -103.4% (price -99.4%) within 2.5 min of entry. Passed with liq0 $45.3k, top1=0.6%, top10=5.3%, impact 0.13%. Rug-like; gate did NOT catch it. Observation: the ultra-low top1/top10 (0.6%/5.3%) is shared by the other bad-ish entries (𝕏troverts 1.0%/4.5% -> -46.6%; SANTAMUS 0.9%/5.1% -> -37.4%), whereas winners had 8.3%/28.6% and 2.9%/22.2%. Hypothesis only (n=3 vs 2, not significant): suspiciously flat holder distribution on a fresh launch may indicate sybil/bundled wallets rather than safety. Would need >=30 closed trades plus rejected-token forward prices to test; not an actionable change now.
+- Exit slippage: stop_loss (-30%) filled at -46.6% and -37.4%; TP (+100%) filled at +136%/+106%. Fills at last-polled price with ~2.5 min cadence => realized outcomes are noisy vs. nominal bounds; rug exit at -99% cannot be protected by the liq-drop rule once price already collapsed. Paper pnl on rugs is therefore plausibly optimistic only in that real sells could fail; here WAVE was booked at the collapsed price (conservative).
+- Survivorship: rejected/killed tokens are not in closed trades, so gate precision/recall cannot be measured from state.json; any future ANALYST relaxation of gate params must not be justified from closed trades alone.
+- Note: trades.log shows 104 FROZEN lines (daily-loss freeze after the two stops, ~13:30-17:48); TP exits only registered at 17:51 with prices far past the +100% threshold, so I could not verify the bot polled continuously in that window (exits run before the freeze check in code, so freeze itself should not block exits). Worth MANAGER checking Actions run health.
+No params changed.

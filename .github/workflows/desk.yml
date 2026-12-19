@@ -1,0 +1,35 @@
+name: paper-desk
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 * * * *"   # keeper: queues the next job while one runs, so the chain never breaks
+concurrency:
+  group: desk
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: data, path: data }
+      - name: loop (paper only, ~5h40m)
+        env:
+          HELIUS_KEY: ${{ secrets.HELIUS_KEY }}
+          DESK_DIR: ${{ github.workspace }}/data
+        run: |
+          git config --global user.name "paper-desk"; git config --global user.email "paper-desk@users.noreply.github.com"
+          end=$(( $(date +%s) + 335*60 )); n=0
+          while [ $(date +%s) -lt $end ]; do
+            [ -f data/STOP ] && break
+            python3 desk_auto.py || true
+            n=$((n+1))
+            if [ $((n % 4)) -eq 0 ]; then
+              (cd data && git add -A && git commit -qm "state" && git pull -q --rebase && git push -q) || true
+            fi
+            sleep 150
+          done
+          (cd data && git add -A && git commit -qm "state" && git pull -q --rebase && git push -q) || true

@@ -1,9 +1,8 @@
-# Paper desk report (2026-12-19 21:47:33Z)
+# Paper desk report (2026-12-19 21:57:35Z)
 
-closed 7 | wins 2 | total pnl $-5.35 | today $-5.36 | open 1 | rejected 91
+closed 8 | wins 2 | total pnl $-25.93 | today $-25.94 | open 0 | rejected 95
 
 ## Open
-- SANTAPEPE entry 0.000111 last 0.000139 (+25%)
 
 ## Last 15 closed
 - 𝕏troverts stop_loss -46.6% $-9.32
@@ -13,3 +12,4 @@ closed 7 | wins 2 | total pnl $-5.35 | today $-5.36 | open 1 | rejected 91
 - WAVE rug_liq_drop -103.4% $-20.67
 - PIKACHU stop_loss -46.9% $-9.37
 - SixM stop_loss -35.0% $-7.0
+- SANTAPEPE rug_liq_drop -102.9% $-20.58

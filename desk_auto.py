@@ -10,6 +10,17 @@ CFG = dict(bankroll=200.0, size=20.0, max_open=5, daily_loss_pct=5.0, tp=1.0, sl
            rug_liq_drop=0.5, min_liq=15000, max_age_h=6, min_age_min=10, min_vol_liq=1.0, min_buy_ratio=0.45,
            max_top1=10.0, max_top10=40.0, max_impact=3.0, cost=0.04)  # cost = slippage+fees round trip
 
+# Agent-tunable params (data/params.json). Bounded; safety/size params are NOT tunable.
+BOUNDS = dict(tp=(0.3, 3.0), sl=(-0.5, -0.1), max_hold_h=(1, 12), rug_liq_drop=(0.3, 0.8), min_liq=(10000, 100000),
+              max_age_h=(1, 24), min_age_min=(5, 120), min_vol_liq=(0.3, 5.0), min_buy_ratio=(0.4, 0.7),
+              max_top1=(3.0, 15.0), max_top10=(15.0, 50.0), max_impact=(0.5, 3.0))
+def apply_overrides():
+    try: o = json.load(open(A + "/params.json"))
+    except Exception: return
+    for k, v in o.items():
+        if k in BOUNDS and isinstance(v, (int, float)):
+            CFG[k] = min(max(v, BOUNDS[k][0]), BOUNDS[k][1])
+
 def now(): return dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
 def get(u, data=None):
     req = urllib.request.Request(u, data, {"User-Agent": "desk", "Content-Type": "application/json"})
@@ -68,6 +79,7 @@ def main():
     lock = open(A + "/.lock", "w")
     try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except OSError: return
+    apply_overrides()
     S = load()
     if S["day"] != str(now().date()): S["day"], S["day_pnl"] = str(now().date()), 0.0
     # ---- manage open positions

@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-19 17:21:20Z)
+# Paper desk report (2026-12-19 17:31:22Z)
 
 closed 2 | wins 0 | total pnl $-16.80 | today $-16.80 | open 2 | rejected 39
 
 ## Open
-- INUTILITY entry 0.000175 last 0.000244 (+40%)
+- INUTILITY entry 0.000175 last 0.00023 (+32%)
 - WHOSRIGHT entry 0.000118 last 0.000155 (+32%)
 
 ## Last 15 closed

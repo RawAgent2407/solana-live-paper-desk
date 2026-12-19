@@ -4,7 +4,7 @@
    "mint": "JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump",
    "sym": "PIKACHU",
    "entry": 6.77586e-05,
-   "last": 7.67e-05,
+   "last": 6.864e-05,
    "size": 20.0,
    "t": 1797702687.4665754,
    "ts": "2026-12-19T17:51:27.466578",
@@ -76,6 +76,22 @@
    "pnl": 21.28,
    "ret": 106.4,
    "tx": "2026-12-19T17:51:26.861502"
+  },
+  {
+   "mint": "G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump",
+   "sym": "WAVE",
+   "entry": 0.00018319200000000002,
+   "last": 1.175e-06,
+   "size": 20.0,
+   "t": 1797704194.451496,
+   "ts": "2026-12-19T18:16:34.451500",
+   "liq0": 45266.97,
+   "pair": "6zb9hxaUp3YQgeajYAxhxexu7nfrqW7VAD7jESFZ6GtU",
+   "exit": 1.175e-06,
+   "why": "rug_liq_drop",
+   "pnl": -20.67,
+   "ret": -103.4,
+   "tx": "2026-12-19T18:19:04.568491"
   }
  ],
  "seen": {
@@ -145,7 +161,9 @@
   "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump": 1797702839.0740604,
   "g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump": 1797703139.7949545,
   "293PH4RTEskFVhvaBessrf66a4g4DkQ73eMtKVTapump": 1797703289.9440043,
-  "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump": 1797703892.0905383
+  "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump": 1797703892.0905383,
+  "G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump": 1797704193.9708107,
+  "Bh153bF55f9jnd7bQmpteqypJY22jvcEMw8bWTsHpump": 1797704494.7928433
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -209,8 +227,9 @@
   "J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump": "sell sim failed",
   "g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump": "liq 2887",
   "293PH4RTEskFVhvaBessrf66a4g4DkQ73eMtKVTapump": "liq 0",
-  "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump": "liq 0"
+  "9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump": "liq 0",
+  "Bh153bF55f9jnd7bQmpteqypJY22jvcEMw8bWTsHpump": "liq 0"
  },
  "day": "2026-12-19",
- "day_pnl": 31.682189240455724
+ "day_pnl": 11.010469951403799
 }

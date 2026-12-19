@@ -1,22 +1,19 @@
-# MANAGER (paper only)
-Updated 2026-12-19 18:20 UTC / 2026-12-19 23:50 IST
+# MANAGER
+Updated 2026-12-19 21:18 UTC / 2026-12-20 02:48 IST
 
-VERDICT: INCONCLUSIVE (4 closed trades, need 30+). Raw so far: +$31.69, but sample is far too small.
+VERDICT: INCONCLUSIVE (7 closed, need 30+). Currently net -$5.35 (paper).
+ALIVE: YES. state.json/report.md updated 21:17Z (<30 min). trades.log has 0 ERROR lines (it only logs enters/exits/freezes; last event 20:39Z).
 
-ALIVE: YES. Last state commit 18:11:32Z (~8 min old, within 30 min). 0 ERROR lines in trades.log.
-STATE: Was FROZEN by daily loss limit 13:30Z-17:51Z (104 FROZEN ticks); two take-profits at 17:51Z lifted day P&L to +$31.68 and trading resumed (PIKACHU entered 17:51Z).
+Stats: closed 7 | wins 2 (28.6%) | total P&L -$5.35 | today -$5.36 | open 0 | rejected 88
+Top rejections (state.killed): liq 0 (35), then assorted low-liq (liq 1235/1758/4483/14518), age 796m.
+Exit reasons: stop_loss x4 (-$33.17, avg -41%), rug_liq_drop x1 (-$20.67), take_profit x2 (+$48.49).
 
-Numbers (state.json):
-- closed 4 | wins 2 (50%) | total P&L +$31.69 | today +$31.68
-- open 1: PIKACHU (+13% last)
-- rejected 62. Top reasons: "liq ..." 51 (liquidity below threshold/missing), "age" 10, "sell sim failed" 1
-- exits: stop_loss 2 (-46.6%, -37.4%, -$16.80), take_profit 2 (+136%, +106%, +$48.49)
+Params: params.json = {} (no ANALYST change in effect, nothing to revert; changes.md reviewed).
 
-PROBLEMS NEEDING THE USER: NONE
+PROBLEMS NEEDING USER: NONE
+(Note: 104 FROZEN lines in trades.log = daily-loss freeze working as designed.)
 
-3 BIGGEST LEAKS:
-1. Stop-loss slippage: SL is -30% but fills were -46.6% and -37.4%; the ~2.5 min poll gap lets memecoins gap through the stop.
-2. Entry clustering: 4 positions opened within 5s at 12:54Z; correlated risk, and the daily cap ($10) was breached by the gap ($16.80 loss).
-3. ~5h idle: freeze lasted until winners hit TP; 82% of rejects are liquidity filters, so few candidates pass and trades are bursty.
-
-Params: params.json = {} (defaults). changes.md has only an ANALYST "no change" entry, so nothing to revert. No param changes (sample too small).
+3 biggest leaks:
+1. Stop-loss slippage: nominal -30% stop fills at -35% to -47% (poll cadence ~2.5 min); 4 stops = -$33.
+2. Rug/liq collapse: WAVE passed the gate (liq $45k, tiny top1/top10) and rugged -103% = -$20.67, the largest single loss.
+3. Wins depend on 2 TPs; low win rate (29%) and losers fire fast. Flat holder distribution (top1<1%, top10<6%) shows up in 3 of 5 losers (hypothesis only, n too small).

@@ -1,8 +1,9 @@
-# Paper desk report (2026-12-19 21:37:30Z)
+# Paper desk report (2026-12-19 21:47:33Z)
 
-closed 7 | wins 2 | total pnl $-5.35 | today $-5.36 | open 0 | rejected 90
+closed 7 | wins 2 | total pnl $-5.35 | today $-5.36 | open 1 | rejected 91
 
 ## Open
+- SANTAPEPE entry 0.000111 last 0.000139 (+25%)
 
 ## Last 15 closed
 - 𝕏troverts stop_loss -46.6% $-9.32

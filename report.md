@@ -1,10 +1,10 @@
-# Paper desk report (2026-12-19 15:31:00Z)
+# Paper desk report (2026-12-19 15:41:01Z)
 
 closed 2 | wins 0 | total pnl $-16.80 | today $-16.80 | open 2 | rejected 39
 
 ## Open
-- INUTILITY entry 0.000175 last 0.000209 (+20%)
-- WHOSRIGHT entry 0.000118 last 9.42e-05 (-20%)
+- INUTILITY entry 0.000175 last 0.000162 (-7%)
+- WHOSRIGHT entry 0.000118 last 0.000114 (-3%)
 
 ## Last 15 closed
 - 𝕏troverts stop_loss -46.6% $-9.32

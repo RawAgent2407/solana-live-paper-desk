@@ -4,7 +4,7 @@
    "mint": "595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8",
    "sym": "INUTILITY",
    "entry": 0.000174726,
-   "last": 0.0001598,
+   "last": 0.0002413,
    "size": 20.0,
    "t": 1797684888.401005,
    "ts": "2026-12-19T12:54:48.401022",
@@ -15,7 +15,7 @@
    "mint": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
    "sym": "WHOSRIGHT",
    "entry": 0.00011750399999999999,
-   "last": 0.0001548,
+   "last": 0.0001802,
    "size": 20.0,
    "t": 1797684889.962235,
    "ts": "2026-12-19T12:54:49.962255",
@@ -26,7 +26,7 @@
    "mint": "GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump",
    "sym": "SANTAMUS",
    "entry": 0.000180234,
-   "last": 0.0001614,
+   "last": 0.0001857,
    "size": 20.0,
    "t": 1797684891.7163782,
    "ts": "2026-12-19T12:54:51.716388",
@@ -92,7 +92,8 @@
   "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR": 1797684891.7168908,
   "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump": 1797684891.716894,
   "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797684891.716897,
-  "2Pahv4MaTZvqsxQ8igWQB21Xr6wvsT1Fug7aTojqpump": 1797685319.3420212
+  "2Pahv4MaTZvqsxQ8igWQB21Xr6wvsT1Fug7aTojqpump": 1797685319.3420212,
+  "5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump": 1797685832.2487617
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -130,7 +131,8 @@
   "xmraCcXf1qpZgkwaQn5myc7Q6SZ7He7sXQhXUBYNXMR": "liq 5586",
   "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump": "liq 8940",
   "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": "liq 2177",
-  "2Pahv4MaTZvqsxQ8igWQB21Xr6wvsT1Fug7aTojqpump": "liq 0"
+  "2Pahv4MaTZvqsxQ8igWQB21Xr6wvsT1Fug7aTojqpump": "liq 0",
+  "5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump": "liq 0"
  },
  "day": "2026-12-19",
  "day_pnl": -9.315589842494372

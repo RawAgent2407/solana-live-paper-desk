@@ -1,17 +1,5 @@
 {
- "open": [
-  {
-   "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
-   "sym": "SixM",
-   "entry": 0.000185334,
-   "last": 0.000141,
-   "size": 20.0,
-   "t": 1797710532.159253,
-   "ts": "2026-12-19T20:02:12.159260",
-   "liq0": 29194.81,
-   "pair": "5jUWCq5Z7RZGXuP6xt5cpPvwYB1zXPJPoii5fiNL7Kts"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -108,6 +96,22 @@
    "pnl": -9.37,
    "ret": -46.9,
    "tx": "2026-12-19T19:29:34.509815"
+  },
+  {
+   "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
+   "sym": "SixM",
+   "entry": 0.000185334,
+   "last": 0.0001279,
+   "size": 20.0,
+   "t": 1797710532.159253,
+   "ts": "2026-12-19T20:02:12.159260",
+   "liq0": 29194.81,
+   "pair": "5jUWCq5Z7RZGXuP6xt5cpPvwYB1zXPJPoii5fiNL7Kts",
+   "exit": 0.0001279,
+   "why": "stop_loss",
+   "pnl": -7.0,
+   "ret": -35.0,
+   "tx": "2026-12-19T20:39:51.061634"
   }
  ],
  "seen": {
@@ -200,7 +204,9 @@
   "HaxcfFDQcpD7aVtnv8bFyR8vDPXagpLtiPpXPtp7pump": 1797711134.5299137,
   "9edmK2fDRRfphdA3WxcaG4hK5eRWvLv1T6G5D88Npump": 1797711134.5299358,
   "7gYRrzuLgvCjWaLniuAEbNp4Z3RwQijrVLJ4gqCcpump": 1797712189.047697,
-  "D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump": 1797712189.0477226
+  "D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump": 1797712189.0477226,
+  "4sQQ89rPZHX643LdiWS3uZx5Vd1GNrSBpCpAJ5tApump": 1797713091.4539738,
+  "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1797713091.4539917
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -285,8 +291,10 @@
   "HaxcfFDQcpD7aVtnv8bFyR8vDPXagpLtiPpXPtp7pump": "liq 0",
   "9edmK2fDRRfphdA3WxcaG4hK5eRWvLv1T6G5D88Npump": "liq 0",
   "7gYRrzuLgvCjWaLniuAEbNp4Z3RwQijrVLJ4gqCcpump": "liq 0",
-  "D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump": "liq 11619"
+  "D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump": "liq 11619",
+  "4sQQ89rPZHX643LdiWS3uZx5Vd1GNrSBpCpAJ5tApump": "liq 0",
+  "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": "age 5738m"
  },
  "day": "2026-12-19",
- "day_pnl": 1.636325857517562
+ "day_pnl": -5.361565516973897
 }

@@ -1,9 +1,8 @@
-# Paper desk report (2026-12-19 20:37:19Z)
+# Paper desk report (2026-12-19 20:47:21Z)
 
-closed 6 | wins 2 | total pnl $+1.65 | today $+1.64 | open 1 | rejected 83
+closed 7 | wins 2 | total pnl $-5.35 | today $-5.36 | open 0 | rejected 85
 
 ## Open
-- SixM entry 0.000185 last 0.000141 (-24%)
 
 ## Last 15 closed
 - 𝕏troverts stop_loss -46.6% $-9.32
@@ -12,3 +11,4 @@ closed 6 | wins 2 | total pnl $+1.65 | today $+1.64 | open 1 | rejected 83
 - WHOSRIGHT take_profit +106.4% $+21.28
 - WAVE rug_liq_drop -103.4% $-20.67
 - PIKACHU stop_loss -46.9% $-9.37
+- SixM stop_loss -35.0% $-7.0

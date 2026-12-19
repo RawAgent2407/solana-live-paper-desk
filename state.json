@@ -4,7 +4,7 @@
    "mint": "JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump",
    "sym": "PIKACHU",
    "entry": 6.77586e-05,
-   "last": 6.662e-05,
+   "last": 5.396e-05,
    "size": 20.0,
    "t": 1797702687.4665754,
    "ts": "2026-12-19T17:51:27.466578",
@@ -168,7 +168,8 @@
   "2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump": 1797706013.0330935,
   "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797706315.3770115,
   "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump": 1797706465.681869,
-  "135pedVecbZsrWmxrxUwF7n4b8QjkU1VyL9QzaQupump": 1797706917.7832031
+  "135pedVecbZsrWmxrxUwF7n4b8QjkU1VyL9QzaQupump": 1797706917.7832031,
+  "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump": 1797707369.7548223
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -238,7 +239,8 @@
   "2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump": "liq 0",
   "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": "liq 13509",
   "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump": "age 72044m",
-  "135pedVecbZsrWmxrxUwF7n4b8QjkU1VyL9QzaQupump": "liq 0"
+  "135pedVecbZsrWmxrxUwF7n4b8QjkU1VyL9QzaQupump": "liq 0",
+  "FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump": "liq 12462"
  },
  "day": "2026-12-19",
  "day_pnl": 11.010469951403799

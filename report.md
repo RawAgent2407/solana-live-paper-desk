@@ -1,8 +1,9 @@
-# Paper desk report (2026-12-19 19:57:09Z)
+# Paper desk report (2026-12-19 20:07:12Z)
 
-closed 6 | wins 2 | total pnl $+1.65 | today $+1.64 | open 0 | rejected 78
+closed 6 | wins 2 | total pnl $+1.65 | today $+1.64 | open 1 | rejected 79
 
 ## Open
+- SixM entry 0.000185 last 0.000151 (-18%)
 
 ## Last 15 closed
 - 𝕏troverts stop_loss -46.6% $-9.32

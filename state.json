@@ -1,17 +1,5 @@
 {
- "open": [
-  {
-   "mint": "JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump",
-   "sym": "PIKACHU",
-   "entry": 6.77586e-05,
-   "last": 5.913e-05,
-   "size": 20.0,
-   "t": 1797702687.4665754,
-   "ts": "2026-12-19T17:51:27.466578",
-   "liq0": 16192.51,
-   "pair": "ADscF431XfpEWGYcyaT6hrrSGUjYA8WhDZHbBb1vjTRt"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -92,6 +80,22 @@
    "pnl": -20.67,
    "ret": -103.4,
    "tx": "2026-12-19T18:19:04.568491"
+  },
+  {
+   "mint": "JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump",
+   "sym": "PIKACHU",
+   "entry": 6.77586e-05,
+   "last": 3.871e-05,
+   "size": 20.0,
+   "t": 1797702687.4665754,
+   "ts": "2026-12-19T17:51:27.466578",
+   "liq0": 16192.51,
+   "pair": "ADscF431XfpEWGYcyaT6hrrSGUjYA8WhDZHbBb1vjTRt",
+   "exit": 3.871e-05,
+   "why": "stop_loss",
+   "pnl": -9.37,
+   "ret": -46.9,
+   "tx": "2026-12-19T19:29:34.509815"
   }
  ],
  "seen": {
@@ -173,7 +177,8 @@
   "96ZSmmN5WMdvwpdEBCyW6TcrB3dh3af1G3FgP2N3pump": 1797707972.0017428,
   "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1797707972.0017571,
   "HJBYhpWYxmSQHQjySRvZFDwpN98F9RQPn9tdBQmmpump": 1797708122.2980976,
-  "EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump": 1797708122.622793
+  "EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump": 1797708122.622793,
+  "GfD4fSTrtEnE4A3TExk3yH1j2AJLWPML8pdBvWaspump": 1797708724.909788
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -248,8 +253,9 @@
   "96ZSmmN5WMdvwpdEBCyW6TcrB3dh3af1G3FgP2N3pump": "liq 0",
   "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": "age 37328m",
   "HJBYhpWYxmSQHQjySRvZFDwpN98F9RQPn9tdBQmmpump": "top1 52.4%",
-  "EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump": "liq 4857"
+  "EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump": "liq 4857",
+  "GfD4fSTrtEnE4A3TExk3yH1j2AJLWPML8pdBvWaspump": "liq 0"
  },
  "day": "2026-12-19",
- "day_pnl": 11.010469951403799
+ "day_pnl": 1.636325857517562
 }

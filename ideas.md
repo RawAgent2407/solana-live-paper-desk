@@ -3,3 +3,6 @@
 
 ## 2026-12-19 (ANALYST)
 Testable at >=30 closed trades: compare avg pnl of entries with top1<1.5% AND top10<6% (flat-holder, possible bundled wallets) vs others, on the newer chronological half only after fitting threshold on older half. If flagged group loses net of 4% cost, tighten via max_top10 / min thresholds (max 2 keys). Also log stop_loss fill gaps (exit ret vs -30%) to see whether sl change is even meaningful.
+
+## 2026-12-20 (ANALYST)
+At >=30 closed trades: measure stop_loss fill gap (mean exit ret vs -30%) and rug_liq_drop share of total loss. If rug exits >40% of losses, fit min_liq on older half (candidates 30k/40k) and validate on newer half, net of 4% cost; only min_liq + one other key.

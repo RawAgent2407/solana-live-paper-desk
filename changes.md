@@ -17,3 +17,6 @@ No params changed.
 
 ## 2026-12-19 ANALYST (pass 3)
 no change: INCONCLUSIVE. 6 closed trades in state.json (<30 required for chronological fit/validate split). params.json left as {}.
+
+## 2026-12-20 ANALYST (pass 4)
+no change: INCONCLUSIVE. 9 closed trades (<30 required for fit/validate split). Net pnl -$33.43: stop_loss 5 trades -$40.67, rug_liq_drop 2 trades -$41.25, take_profit 2 trades +$48.49. Losses concentrate in stop_loss/rug exits, but n too small to tune. params.json left as {}.

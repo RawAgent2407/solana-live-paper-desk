@@ -1,17 +1,5 @@
 {
- "open": [
-  {
-   "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
-   "sym": "SANTABALLS",
-   "entry": 0.00016044600000000002,
-   "last": 0.0002179,
-   "size": 20.0,
-   "t": 1797724825.5496755,
-   "ts": "2026-12-20T00:00:25.549678",
-   "liq0": 25564.74,
-   "pair": "Dr1mJLGqasC82NzNiqtTikFPGiJEh4zLmquitie9qj6G"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -220,6 +208,22 @@
    "pnl": -16.64,
    "ret": -83.2,
    "tx": "2026-12-20T01:46:04.550780"
+  },
+  {
+   "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
+   "sym": "SANTABALLS",
+   "entry": 0.00016044600000000002,
+   "last": 0.0003424,
+   "size": 20.0,
+   "t": 1797724825.5496755,
+   "ts": "2026-12-20T00:00:25.549678",
+   "liq0": 25564.74,
+   "pair": "Dr1mJLGqasC82NzNiqtTikFPGiJEh4zLmquitie9qj6G",
+   "exit": 0.0003424,
+   "why": "take_profit",
+   "pnl": 21.88,
+   "ret": 109.4,
+   "tx": "2026-12-20T02:08:38.110001"
   }
  ],
  "seen": {
@@ -445,5 +449,5 @@
   "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump": "liq 1193"
  },
  "day": "2026-12-20",
- "day_pnl": -51.32648494411477
+ "day_pnl": -29.44545830586889
 }

@@ -31,3 +31,6 @@ Gate vs. losers:
 - Stop-loss fills -35% to -47% vs nominal -30% (polling slippage), consistent with prior note.
 - Observation: 6 entries in one ~2-minute burst at 00:00 UTC on 12-20 after the freeze/idle period; correlated exposure, worth MANAGER awareness (not a bound violation).
 No params changed.
+
+## 2026-12-20 ANALYST (pass 5)
+no change: INCONCLUSIVE. 14 closed trades (<30 required for fit/validate split). Net pnl -$55.37: stop_loss 8 trades -$67.85, rug_liq_drop 3 trades -$57.89, take_profit 3 trades +$70.37. params.json left as {}.

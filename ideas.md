@@ -6,3 +6,6 @@ Testable at >=30 closed trades: compare avg pnl of entries with top1<1.5% AND to
 
 ## 2026-12-20 (ANALYST)
 At >=30 closed trades: measure stop_loss fill gap (mean exit ret vs -30%) and rug_liq_drop share of total loss. If rug exits >40% of losses, fit min_liq on older half (candidates 30k/40k) and validate on newer half, net of 4% cost; only min_liq + one other key.
+
+## 2026-12-20 pass 5 (ANALYST)
+At >=30 closed: test whether entries with liq0 < $30k have lower net pnl than >= $30k (threshold fit on older half, validated on newer half, net of 4% cost). Rugs so far (3 of 14) all had liq0 < $46k. Change only min_liq (+ at most one other key).

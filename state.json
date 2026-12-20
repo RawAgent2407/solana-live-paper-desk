@@ -4,7 +4,7 @@
    "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
    "sym": "SANTANA",
    "entry": 0.00012495,
-   "last": 0.000133,
+   "last": 0.0001324,
    "size": 20.0,
    "t": 1797724825.208999,
    "ts": "2026-12-20T00:00:25.209002",
@@ -15,7 +15,7 @@
    "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
    "sym": "SANTABALLS",
    "entry": 0.00016044600000000002,
-   "last": 0.0002306,
+   "last": 0.0001902,
    "size": 20.0,
    "t": 1797724825.5496755,
    "ts": "2026-12-20T00:00:25.549678",
@@ -26,7 +26,7 @@
    "mint": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
    "sym": "OSTR",
    "entry": 0.000195432,
-   "last": 0.0001849,
+   "last": 0.0001621,
    "size": 20.0,
    "t": 1797724825.9205978,
    "ts": "2026-12-20T00:00:25.920601",
@@ -34,21 +34,10 @@
    "pair": "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc"
   },
   {
-   "mint": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-   "sym": "DECLAUDE",
-   "entry": 0.000224502,
-   "last": 0.0001575,
-   "size": 20.0,
-   "t": 1797724826.2391026,
-   "ts": "2026-12-20T00:00:26.239105",
-   "liq0": 31205.56,
-   "pair": "BgipFw4n815GdYPQr8RcRTAVS9TNAJcdN6PAqAQBvgDw"
-  },
-  {
    "mint": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump",
    "sym": "CA",
    "entry": 0.000175134,
-   "last": 0.0001797,
+   "last": 0.0001399,
    "size": 20.0,
    "t": 1797724977.1190326,
    "ts": "2026-12-20T00:02:57.119037",
@@ -200,6 +189,22 @@
    "pnl": -7.5,
    "ret": -37.5,
    "tx": "2026-12-20T00:02:56.444817"
+  },
+  {
+   "mint": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
+   "sym": "DECLAUDE",
+   "entry": 0.000224502,
+   "last": 9.393e-05,
+   "size": 20.0,
+   "t": 1797724826.2391026,
+   "ts": "2026-12-20T00:00:26.239105",
+   "liq0": 31205.56,
+   "pair": "BgipFw4n815GdYPQr8RcRTAVS9TNAJcdN6PAqAQBvgDw",
+   "exit": 9.393e-05,
+   "why": "stop_loss",
+   "pnl": -12.43,
+   "ret": -62.2,
+   "tx": "2026-12-20T00:45:51.702929"
   }
  ],
  "seen": {
@@ -425,5 +430,5 @@
   "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump": "liq 1193"
  },
  "day": "2026-12-20",
- "day_pnl": -7.50052461212189
+ "day_pnl": -19.932670428194797
 }

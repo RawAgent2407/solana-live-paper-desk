@@ -9,3 +9,6 @@ At >=30 closed trades: measure stop_loss fill gap (mean exit ret vs -30%) and ru
 
 ## 2026-12-20 pass 5 (ANALYST)
 At >=30 closed: test whether entries with liq0 < $30k have lower net pnl than >= $30k (threshold fit on older half, validated on newer half, net of 4% cost). Rugs so far (3 of 14) all had liq0 < $46k. Change only min_liq (+ at most one other key).
+
+## 2026-12-20 pass 6 (ANALYST)
+At >=30 closed: report stop_loss mean fill ret vs -30% (so far -35% to -47%) and test whether a tighter sl (e.g. -25%) improves newer-half net pnl after 4% cost, fitted on older half only. Also check clustering: entries within same 2-min burst vs isolated.

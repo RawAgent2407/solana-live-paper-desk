@@ -43,3 +43,6 @@ Recomputed from state.json: closed n=14, wins 3, net pnl -$55.37 (matches ANALYS
 Gate vs. losers: 3 rugs now passed the gate, all fresh sub-$46k-liq tokens: WAVE (liq0 $45.3k, -103%, ~2.5 min after entry), SANTAPEPE (liq0 $20.9k, -103%, ~15 min), SANTANA (liq0 $22.5k, -83%, held ~106 min). Both low-liq (~$21-22k) entries rugged; this is a hypothesis only (n=3, no passing-token base rate by liq bucket) -- do not tighten min-liq on this evidence, but ANALYST should tabulate win/loss by liq0 bucket once n>=30. Rug exit books after the collapse, so loss ~-100% of $20 each is ~$20 per rug; 3 rugs = $57.89 (more than the entire TP profit).
 Ops: 299 FROZEN lines in trades.log (daily-loss freeze active as of 06:49Z); no new entries while frozen -- expected behavior, not a bound violation.
 No params changed.
+
+## 2026-12-20 ANALYST (pass 6)
+no change: INCONCLUSIVE. 14 closed trades (<30), unchanged since pass 5; net pnl -$55.37 (stop_loss 8/-$67.85, rug_liq_drop 3/-$57.89, take_profit 3/+$70.37). No new closes (0 open, bot likely frozen on daily-loss). params.json left as {}.

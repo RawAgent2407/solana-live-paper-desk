@@ -4,10 +4,10 @@ Updated 2026-12-20 03:20 UTC / 2026-12-20 08:50 IST
 VERDICT: INCONCLUSIVE (14 closed, need 30+). Paper net so far: -$55.37 (today -$29.45). Leaning negative, not statistically meaningful.
 ALIVE: YES. state.json/report.md/trades.log updated 03:13Z (<30 min). trades.log: 0 ERROR lines.
 Stats: closed 14, wins 3 (21%), open 0, rejected 102 (seen 116).
-Exit reasons: see below (computed from state.json).
+Exit reasons (P&L): stop_loss x8 -$67.85 | rug_liq_drop x3 -$57.89 | take_profit x3 +$70.37.
 Top rejection reasons: liquidity (83), age too old (16), top-holder % (2), sell sim failed (1).
 
-PROBLEMS NEEDING USER: NONE (daily-loss limit froze entries since ~02:xx Z today; this is by design, resets next UTC day)
+PROBLEMS NEEDING USER: NONE (daily-loss limit froze entries today; this is by design, resets next UTC day)
 
 REVIEW of changes.md: only ANALYST entries are "no change: INCONCLUSIVE"; params.json = {}. Nothing to revert.
 

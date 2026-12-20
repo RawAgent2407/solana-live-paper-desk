@@ -4,7 +4,7 @@
    "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
    "sym": "SANTANA",
    "entry": 0.00012495,
-   "last": 0.0001324,
+   "last": 0.0001597,
    "size": 20.0,
    "t": 1797724825.208999,
    "ts": "2026-12-20T00:00:25.209002",
@@ -15,7 +15,7 @@
    "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
    "sym": "SANTABALLS",
    "entry": 0.00016044600000000002,
-   "last": 0.0001902,
+   "last": 0.0002014,
    "size": 20.0,
    "t": 1797724825.5496755,
    "ts": "2026-12-20T00:00:25.549678",
@@ -26,23 +26,12 @@
    "mint": "5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump",
    "sym": "OSTR",
    "entry": 0.000195432,
-   "last": 0.0001621,
+   "last": 0.0001739,
    "size": 20.0,
    "t": 1797724825.9205978,
    "ts": "2026-12-20T00:00:25.920601",
    "liq0": 29819.89,
    "pair": "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc"
-  },
-  {
-   "mint": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump",
-   "sym": "CA",
-   "entry": 0.000175134,
-   "last": 0.0001399,
-   "size": 20.0,
-   "t": 1797724977.1190326,
-   "ts": "2026-12-20T00:02:57.119037",
-   "liq0": 26811.89,
-   "pair": "9Qohqmc536KzTHcSkGSzaDbujwkq2B8HPgqdSKnyhCy6"
   }
  ],
  "closed": [
@@ -205,6 +194,22 @@
    "pnl": -12.43,
    "ret": -62.2,
    "tx": "2026-12-20T00:45:51.702929"
+  },
+  {
+   "mint": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump",
+   "sym": "CA",
+   "entry": 0.000175134,
+   "last": 0.0001166,
+   "size": 20.0,
+   "t": 1797724977.1190326,
+   "ts": "2026-12-20T00:02:57.119037",
+   "liq0": 26811.89,
+   "pair": "9Qohqmc536KzTHcSkGSzaDbujwkq2B8HPgqdSKnyhCy6",
+   "exit": 0.0001166,
+   "why": "stop_loss",
+   "pnl": -7.48,
+   "ret": -37.4,
+   "tx": "2026-12-20T01:03:24.454771"
   }
  ],
  "seen": {
@@ -430,5 +435,5 @@
   "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump": "liq 1193"
  },
  "day": "2026-12-20",
- "day_pnl": -19.932670428194797
+ "day_pnl": -27.417152025143416
 }

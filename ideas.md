@@ -16,3 +16,5 @@ At >=30 closed: report stop_loss mean fill ret vs -30% (so far -35% to -47%) and
 - (pass 7) Once n>=30: tabulate win rate and net P&L by liq0 bucket (<25k, 25-50k, >50k) and by exit reason; fit min_liq on the older half, validate on the newer half. Prior hypothesis: <$25k-liq entries rugged 2 of 2 (n too small). Also measure stop-loss slippage (exit ret vs -30%) as a share of total loss.
 
 - (pass 8) Once n>=30: tabulate win rate and net pnl by liq0 bucket (<30k, 30-60k, >=60k) on the older half, then check on the newer half whether raising min_liq to the best bucket edge improves net pnl (costs included). Hypothesis from 3 rugs: sub-$46k fresh tokens rug more.
+
+- (pass 9) Once n>=30: split chronologically and test whether entry liq0 < $46k (all 3 rugs: WAVE, SANTAPEPE, SANTANA) predicts rug_liq_drop/stop_loss; if the newer half's net pnl improves with min_liq raised, change only min_liq.

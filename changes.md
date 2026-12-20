@@ -46,3 +46,6 @@ No params changed.
 
 ## 2026-12-20 ANALYST (pass 6)
 no change: INCONCLUSIVE. 14 closed trades (<30), unchanged since pass 5; net pnl -$55.37 (stop_loss 8/-$67.85, rug_liq_drop 3/-$57.89, take_profit 3/+$70.37). No new closes (0 open, bot likely frozen on daily-loss). params.json left as {}.
+
+## 2026-12-20 ANALYST (pass 7)
+no change: INCONCLUSIVE. 14 closed trades (<30), unchanged since pass 6; net pnl -$55.37. No new closes (0 open; day_pnl -$29.45, daily-loss freeze likely). params.json left as {}.

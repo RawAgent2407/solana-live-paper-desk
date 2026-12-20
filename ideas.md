@@ -12,3 +12,5 @@ At >=30 closed: test whether entries with liq0 < $30k have lower net pnl than >=
 
 ## 2026-12-20 pass 6 (ANALYST)
 At >=30 closed: report stop_loss mean fill ret vs -30% (so far -35% to -47%) and test whether a tighter sl (e.g. -25%) improves newer-half net pnl after 4% cost, fitted on older half only. Also check clustering: entries within same 2-min burst vs isolated.
+
+- (pass 7) Once n>=30: tabulate win rate and net P&L by liq0 bucket (<25k, 25-50k, >50k) and by exit reason; fit min_liq on the older half, validate on the newer half. Prior hypothesis: <$25k-liq entries rugged 2 of 2 (n too small). Also measure stop-loss slippage (exit ret vs -30%) as a share of total loss.

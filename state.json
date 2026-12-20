@@ -1,21 +1,10 @@
 {
  "open": [
   {
-   "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-   "sym": "SANTANA",
-   "entry": 0.00012495,
-   "last": 0.0001048,
-   "size": 20.0,
-   "t": 1797724825.208999,
-   "ts": "2026-12-20T00:00:25.209002",
-   "liq0": 22462.53,
-   "pair": "DqxedS7YfCLYGbLrMYYgm3PHLFb3r31oUc98rPaLu27f"
-  },
-  {
    "mint": "GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump",
    "sym": "SANTABALLS",
    "entry": 0.00016044600000000002,
-   "last": 0.000224,
+   "last": 0.0001846,
    "size": 20.0,
    "t": 1797724825.5496755,
    "ts": "2026-12-20T00:00:25.549678",
@@ -215,6 +204,22 @@
    "pnl": -7.27,
    "ret": -36.4,
    "tx": "2026-12-20T01:43:33.057212"
+  },
+  {
+   "mint": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
+   "sym": "SANTANA",
+   "entry": 0.00012495,
+   "last": 2.6e-05,
+   "size": 20.0,
+   "t": 1797724825.208999,
+   "ts": "2026-12-20T00:00:25.209002",
+   "liq0": 22462.53,
+   "pair": "DqxedS7YfCLYGbLrMYYgm3PHLFb3r31oUc98rPaLu27f",
+   "exit": 2.6e-05,
+   "why": "rug_liq_drop",
+   "pnl": -16.64,
+   "ret": -83.2,
+   "tx": "2026-12-20T01:46:04.550780"
   }
  ],
  "seen": {
@@ -440,5 +445,5 @@
   "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump": "liq 1193"
  },
  "day": "2026-12-20",
- "day_pnl": -34.68814960998111
+ "day_pnl": -51.32648494411477
 }

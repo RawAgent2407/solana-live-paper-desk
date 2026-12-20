@@ -1,11 +1,11 @@
-# Paper desk report (2026-12-20 01:23:28Z)
+# Paper desk report (2026-12-20 01:33:30Z)
 
 closed 11 | wins 2 | total pnl $-53.34 | today $-27.42 | open 3 | rejected 102
 
 ## Open
-- SANTANA entry 0.000125 last 0.000172 (+38%)
-- SANTABALLS entry 0.00016 last 0.000241 (+50%)
-- OSTR entry 0.000195 last 0.000159 (-19%)
+- SANTANA entry 0.000125 last 0.000212 (+69%)
+- SANTABALLS entry 0.00016 last 0.000202 (+26%)
+- OSTR entry 0.000195 last 0.000153 (-22%)
 
 ## Last 15 closed
 - 𝕏troverts stop_loss -46.6% $-9.32

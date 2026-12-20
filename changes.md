@@ -20,3 +20,14 @@ no change: INCONCLUSIVE. 6 closed trades in state.json (<30 required for chronol
 
 ## 2026-12-20 ANALYST (pass 4)
 no change: INCONCLUSIVE. 9 closed trades (<30 required for fit/validate split). Net pnl -$33.43: stop_loss 5 trades -$40.67, rug_liq_drop 2 trades -$41.25, take_profit 2 trades +$48.49. Losses concentrate in stop_loss/rug exits, but n too small to tune. params.json left as {}.
+
+## SKEPTIC 2026-12-20: VERDICT: CLEAR
+Newest ANALYST entry (pass 4, 2026-12-20) = "no change: INCONCLUSIVE"; params.json = {} so nothing live to revert. Audit of the entry's numbers + gate only.
+
+Recomputed from state.json: closed n=9, wins 2, net pnl -$33.43 (matches ANALYST). By exit: stop_loss 5 / -$40.67; take_profit 2 / +$48.49; rug_liq_drop 2 / -$41.25. Matches. pnl is net of the 4% round-trip cost in the bot. 5 open (SANTANA, SANTABALLS, OSTR, DECLAUDE, CA), unrealized not counted. ANALYST's inference (no tuning at n=9) is correct; no look-ahead, cherry-picking or cost omission since no change was proposed. Survivorship caveat stands: rejected tokens (killed=102, seen=116) have no forward prices, so gate precision is unmeasurable from closed trades.
+
+Gate vs. losers:
+- Both rugs passed the gate: WAVE (top1 0.6%, top10 5.3%, impact 0.13%, liq0 $45.3k) and SANTAPEPE (top1 2.4%, top10 22.8%, impact 1.09%, liq0 $20.9k), each -103% (price -99%). SANTAPEPE has ordinary holder stats, so the earlier SKEPTIC "flat holder distribution = sybil" hypothesis is NOT supported (1 of 2 rugs; the 3 lowest-top10 entries WAVE/𝕏troverts/SANTAMUS lost, but INUTILITY/WHOSRIGHT winners had 22-29%; n too small). Withdrawn as an actionable lead. Rugs happened within ~15 min of entry on fresh, sub-$46k-liq pump tokens; the liq-drop exit fires only after price has already collapsed (booked ~-103%), so the gate cannot be shown to be at fault by any threshold with current data.
+- Stop-loss fills -35% to -47% vs nominal -30% (polling slippage), consistent with prior note.
+- Observation: 6 entries in one ~2-minute burst at 00:00 UTC on 12-20 after the freeze/idle period; correlated exposure, worth MANAGER awareness (not a bound violation).
+No params changed.

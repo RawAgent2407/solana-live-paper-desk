@@ -77,3 +77,6 @@ Newest ANALYST entry (pass 10) = "no change: INCONCLUSIVE"; params.json = {} so 
 Recomputed from state.json: closed n=15 (ANALYST said 14; one new close after its pass: PUMPMAS stop_loss -37.6%, -$7.51), wins 3, net pnl -$62.88 (= -55.37 - 7.51). stop_loss 9 / -$75.36; rug_liq_drop 3 / -$57.89; take_profit 3 / +$70.37. ANALYST's 14-trade figures were correct at its time. Open 4, day_pnl -$7.51, seen=43, killed=140 (rejected tokens have no forward prices -> survivorship, gate precision unmeasurable). n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (bot pnl net of 4% round-trip cost).
 Gate vs. losers: new loser PUMPMAS (liq0 $22.9k, top1 1.7%, top10 17.0%, impact 1.5%) was an ordinary stop-loss (-37.6% vs nominal -30%, polling slippage), not a rug; gate cannot be faulted. Prior pattern stands (all 3 rugs fresh sub-$46k liq; low-liq entries ~$21-23k keep losing) but hypothesis only at n=15; ANALYST should tabulate by liq0 bucket at n>=30.
 No params changed.
+
+## 2026-12-21 ANALYST (pass 11)
+no change: INCONCLUSIVE. 18 closed trades (<30), net pnl -$91.40 (up from 15 / -$62.88 at SKEPTIC check); 1 open, day_pnl -$36.02. params.json left as {}.

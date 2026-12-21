@@ -20,3 +20,6 @@ At >=30 closed: report stop_loss mean fill ret vs -30% (so far -35% to -47%) and
 - (pass 9) Once n>=30: split chronologically and test whether entry liq0 < $46k (all 3 rugs: WAVE, SANTAPEPE, SANTANA) predicts rug_liq_drop/stop_loss; if the newer half's net pnl improves with min_liq raised, change only min_liq.
 
 - (pass 10) Bot has resumed (5 open). Once n>=30, test whether time_stop exits lose net of costs; if they do on both halves, fit max_hold_h shorter on older half, validate on newer. Change only that one key.
+
+## 2026-12-21 (pass 11)
+At n>=30: tabulate closed trades by liq0 bucket (<25k, 25-35k, >35k) and exit reason; fit on older half, validate on newer half. Test: raising min_liq to the bucket boundary where older-half net pnl turns negative, then check it also improves newer-half net pnl (costs included). Only one key changed.

@@ -26,3 +26,6 @@ At n>=30: tabulate closed trades by liq0 bucket (<25k, 25-35k, >35k) and exit re
 
 ## 2026-12-21 (pass 12)
 At n>=30: stop-loss fills average well past -30% (12 stops, -$103.88 at n=19). Test whether the gap depends on liq0: compute mean stop-loss ret per liq0 bucket on older half, check the same ordering on newer half. If thin books gap worse on both halves, raise min_liq (one key); otherwise leave sl alone, since tightening sl cannot fix polling slippage.
+
+## 2026-12-21 (pass 13)
+At n>=30: test whether rug_liq_drop exits (3 so far, -$57.89) share a liq0/age signature: compare max_age_h/min_age_min buckets on older half, validate on newer half. Only adopt a single-key change if newer-half net pnl improves after 4% costs.

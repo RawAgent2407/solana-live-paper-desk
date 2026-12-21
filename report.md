@@ -1,11 +1,11 @@
-# Paper desk report (2026-12-21 00:58:39Z)
+# Paper desk report (2026-12-21 01:08:41Z)
 
 closed 16 | wins 3 | total pnl $-70.03 | today $-14.66 | open 3 | rejected 141
 
 ## Open
-- Dariowa entry 0.000188 last 0.000224 (+19%)
-- SCLAUDE entry 0.000293 last 0.00042 (+43%)
-- FROGBOY entry 0.000143 last 0.00015 (+5%)
+- Dariowa entry 0.000188 last 0.000216 (+15%)
+- SCLAUDE entry 0.000293 last 0.000245 (-16%)
+- FROGBOY entry 0.000143 last 0.000144 (+1%)
 
 ## Last 15 closed
 - SANTAMUS stop_loss -37.4% $-7.48

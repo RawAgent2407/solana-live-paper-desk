@@ -741,3 +741,5 @@
 2026-12-21 00:00:53Z ENTER FROGBOY 6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump @ 0.0001406 ok top1=2.8% top10=19.4% impact=1.66%
 2026-12-21 00:15:58Z ENTER PUMPMAS 5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump @ 0.0001322 ok top1=1.7% top10=17.0% impact=1.50%
 2026-12-21 00:48:35Z EXIT PUMPMAS stop_loss -37.6% pnl $-7.51
+2026-12-21 00:58:39Z EXIT MISANTHROPIC stop_loss -35.8% pnl $-7.15
+2026-12-21 00:58:39Z FROZEN daily loss limit

@@ -1,15 +1,13 @@
-# Paper desk report (2026-12-21 00:48:36Z)
+# Paper desk report (2026-12-21 00:58:39Z)
 
-closed 15 | wins 3 | total pnl $-62.88 | today $-7.51 | open 4 | rejected 140
+closed 16 | wins 3 | total pnl $-70.03 | today $-14.66 | open 3 | rejected 141
 
 ## Open
-- Dariowa entry 0.000188 last 0.000254 (+35%)
-- SCLAUDE entry 0.000293 last 0.000278 (-5%)
-- MISANTHROPIC entry 0.000689 last 0.000563 (-18%)
-- FROGBOY entry 0.000143 last 0.000152 (+6%)
+- Dariowa entry 0.000188 last 0.000224 (+19%)
+- SCLAUDE entry 0.000293 last 0.00042 (+43%)
+- FROGBOY entry 0.000143 last 0.00015 (+5%)
 
 ## Last 15 closed
-- 𝕏troverts stop_loss -46.6% $-9.32
 - SANTAMUS stop_loss -37.4% $-7.48
 - INUTILITY take_profit +136.0% $+27.21
 - WHOSRIGHT take_profit +106.4% $+21.28
@@ -24,3 +22,4 @@ closed 15 | wins 3 | total pnl $-62.88 | today $-7.51 | open 4 | rejected 140
 - SANTANA rug_liq_drop -83.2% $-16.64
 - SANTABALLS take_profit +109.4% $+21.88
 - PUMPMAS stop_loss -37.6% $-7.51
+- MISANTHROPIC stop_loss -35.8% $-7.15

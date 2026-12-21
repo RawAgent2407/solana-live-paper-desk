@@ -29,3 +29,6 @@ At n>=30: stop-loss fills average well past -30% (12 stops, -$103.88 at n=19). T
 
 ## 2026-12-21 (pass 13)
 At n>=30: test whether rug_liq_drop exits (3 so far, -$57.89) share a liq0/age signature: compare max_age_h/min_age_min buckets on older half, validate on newer half. Only adopt a single-key change if newer-half net pnl improves after 4% costs.
+
+## 2026-12-21 (pass 14)
+At n>=30: test whether stop-loss gap (ret below -30%) correlates with max_impact/min_vol_liq rather than liq0 alone: on older half bucket stops by vol/liq ratio, check same ordering on newer half; adopt one key only if newer-half net pnl improves after 4% costs.

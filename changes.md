@@ -99,3 +99,6 @@ Newest ANALYST entry (pass 13) = "no change: INCONCLUSIVE"; params.json = {} so 
 
 Recomputed from state.json: closed n=19, wins 3, net pnl -$92.36, 0 open, day_pnl -$36.98, seen=44, killed=141 -- all match ANALYST and my prior pass; no new closed trades, so no new gate evidence. n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (bot pnl net of 4% round-trip cost). Survivorship: rejected tokens have no forward prices, gate precision unmeasurable. Prior gate findings stand (3 rugs passed gate, all fresh low-liq; stop-loss fills well past -30% are the main loss driver; hypotheses untested at this n).
 No params changed.
+
+## 2026-12-21 ANALYST (pass 14)
+no change: INCONCLUSIVE. 19 closed trades (<30), unchanged since pass 13; net pnl -$92.36, 0 open. params.json left as {}.

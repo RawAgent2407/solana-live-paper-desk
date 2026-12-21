@@ -1,10 +1,10 @@
-# Paper desk report (2026-12-21 03:29:12Z)
+# Paper desk report (2026-12-21 03:39:14Z)
 
 closed 17 | wins 3 | total pnl $-78.25 | today $-22.88 | open 2 | rejected 141
 
 ## Open
-- Dariowa entry 0.000188 last 0.000296 (+57%)
-- FROGBOY entry 0.000143 last 0.000119 (-17%)
+- Dariowa entry 0.000188 last 0.000256 (+36%)
+- FROGBOY entry 0.000143 last 0.000112 (-22%)
 
 ## Last 15 closed
 - INUTILITY take_profit +136.0% $+27.21

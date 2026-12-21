@@ -23,3 +23,6 @@ At >=30 closed: report stop_loss mean fill ret vs -30% (so far -35% to -47%) and
 
 ## 2026-12-21 (pass 11)
 At n>=30: tabulate closed trades by liq0 bucket (<25k, 25-35k, >35k) and exit reason; fit on older half, validate on newer half. Test: raising min_liq to the bucket boundary where older-half net pnl turns negative, then check it also improves newer-half net pnl (costs included). Only one key changed.
+
+## 2026-12-21 (pass 12)
+At n>=30: stop-loss fills average well past -30% (12 stops, -$103.88 at n=19). Test whether the gap depends on liq0: compute mean stop-loss ret per liq0 bucket on older half, check the same ordering on newer half. If thin books gap worse on both halves, raise min_liq (one key); otherwise leave sl alone, since tightening sl cannot fix polling slippage.

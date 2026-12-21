@@ -4,7 +4,7 @@
    "mint": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
    "sym": "Dariowa",
    "entry": 0.00018819000000000003,
-   "last": 0.0002881,
+   "last": 0.0002955,
    "size": 20.0,
    "t": 1797811252.4434223,
    "ts": "2026-12-21T00:00:52.443426",
@@ -12,21 +12,10 @@
    "pair": "9Z7iu2bBjKNRLFLwdCWtNhL2tHzfwi2yaPbMTyYWR1m6"
   },
   {
-   "mint": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
-   "sym": "SCLAUDE",
-   "entry": 0.00029274,
-   "last": 0.000221,
-   "size": 20.0,
-   "t": 1797811252.8886695,
-   "ts": "2026-12-21T00:00:52.888674",
-   "liq0": 34925.09,
-   "pair": "YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF"
-  },
-  {
    "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
    "sym": "FROGBOY",
    "entry": 0.00014341200000000002,
-   "last": 0.0001235,
+   "last": 0.0001186,
    "size": 20.0,
    "t": 1797811253.9495125,
    "ts": "2026-12-21T00:00:53.949516",
@@ -290,6 +279,22 @@
    "pnl": -7.15,
    "ret": -35.8,
    "tx": "2026-12-21T00:58:39.017282"
+  },
+  {
+   "mint": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
+   "sym": "SCLAUDE",
+   "entry": 0.00029274,
+   "last": 0.0001842,
+   "size": 20.0,
+   "t": 1797811252.8886695,
+   "ts": "2026-12-21T00:00:52.888674",
+   "liq0": 34925.09,
+   "pair": "YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF",
+   "exit": 0.0001842,
+   "why": "stop_loss",
+   "pnl": -8.22,
+   "ret": -41.1,
+   "tx": "2026-12-21T03:29:12.902333"
   }
  ],
  "seen": {
@@ -482,5 +487,5 @@
   "HjdYCN1NYDuBUEox9XkBqQYLc9kMdiyYM9uqfyeHpump": "liq 0"
  },
  "day": "2026-12-21",
- "day_pnl": -14.662257010433432
+ "day_pnl": -22.877710996906067
 }

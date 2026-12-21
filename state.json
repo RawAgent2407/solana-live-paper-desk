@@ -1,17 +1,5 @@
 {
- "open": [
-  {
-   "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
-   "sym": "FROGBOY",
-   "entry": 0.00014341200000000002,
-   "last": 0.00014,
-   "size": 20.0,
-   "t": 1797811253.9495125,
-   "ts": "2026-12-21T00:00:53.949516",
-   "liq0": 26685.91,
-   "pair": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -300,6 +288,22 @@
    "pnl": -13.15,
    "ret": -65.7,
    "tx": "2026-12-21T03:41:46.460280"
+  },
+  {
+   "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+   "sym": "FROGBOY",
+   "entry": 0.00014341200000000002,
+   "last": 0.0001423,
+   "size": 20.0,
+   "t": 1797811253.9495125,
+   "ts": "2026-12-21T00:00:53.949516",
+   "liq0": 26685.91,
+   "pair": "F7pZFpTwLZRiH98sUHoS1BDLQduDJboNob5WFhpF2r6n",
+   "exit": 0.0001423,
+   "why": "time_stop",
+   "pnl": -0.96,
+   "ret": -4.8,
+   "tx": "2026-12-21T06:02:25.730875"
   }
  ],
  "seen": {
@@ -492,5 +496,5 @@
   "HjdYCN1NYDuBUEox9XkBqQYLc9kMdiyYM9uqfyeHpump": "liq 0"
  },
  "day": "2026-12-21",
- "day_pnl": -36.02374426116028
+ "day_pnl": -36.97882193945778
 }

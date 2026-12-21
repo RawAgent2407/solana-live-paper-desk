@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-21 05:54:53Z)
+# Paper desk report (2026-12-21 06:04:55Z)
 
-closed 18 | wins 3 | total pnl $-91.40 | today $-36.02 | open 1 | rejected 141
+closed 19 | wins 3 | total pnl $-92.36 | today $-36.98 | open 0 | rejected 141
 
 ## Open
-- FROGBOY entry 0.000143 last 0.00014 (-2%)
 
 ## Last 15 closed
-- WHOSRIGHT take_profit +106.4% $+21.28
 - WAVE rug_liq_drop -103.4% $-20.67
 - PIKACHU stop_loss -46.9% $-9.37
 - SixM stop_loss -35.0% $-7.0
@@ -21,3 +19,4 @@ closed 18 | wins 3 | total pnl $-91.40 | today $-36.02 | open 1 | rejected 141
 - MISANTHROPIC stop_loss -35.8% $-7.15
 - SCLAUDE stop_loss -41.1% $-8.22
 - Dariowa stop_loss -65.7% $-13.15
+- FROGBOY time_stop -4.8% $-0.96

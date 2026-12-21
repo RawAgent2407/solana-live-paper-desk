@@ -1,13 +1,13 @@
-# Paper desk report (2026-12-21 00:18:28Z)
+# Paper desk report (2026-12-21 00:28:30Z)
 
 closed 14 | wins 3 | total pnl $-55.37 | today $+0.00 | open 5 | rejected 134
 
 ## Open
-- Dariowa entry 0.000188 last 0.000275 (+46%)
-- SCLAUDE entry 0.000293 last 0.000309 (+6%)
-- MISANTHROPIC entry 0.000689 last 0.000657 (-5%)
-- FROGBOY entry 0.000143 last 0.000193 (+34%)
-- PUMPMAS entry 0.000135 last 0.000143 (+6%)
+- Dariowa entry 0.000188 last 0.00026 (+38%)
+- SCLAUDE entry 0.000293 last 0.00028 (-4%)
+- MISANTHROPIC entry 0.000689 last 0.000647 (-6%)
+- FROGBOY entry 0.000143 last 0.000168 (+17%)
+- PUMPMAS entry 0.000135 last 0.000126 (-7%)
 
 ## Last 15 closed
 - 𝕏troverts stop_loss -46.6% $-9.32

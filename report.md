@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-21 04:09:20Z)
+# Paper desk report (2026-12-21 04:14:22Z)
 
 closed 18 | wins 3 | total pnl $-91.40 | today $-36.02 | open 1 | rejected 141
 
 ## Open
-- FROGBOY entry 0.000143 last 0.000107 (-25%)
+- FROGBOY entry 0.000143 last 0.000122 (-15%)
 
 ## Last 15 closed
 - WHOSRIGHT take_profit +106.4% $+21.28

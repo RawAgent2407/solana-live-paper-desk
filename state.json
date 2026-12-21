@@ -1,21 +1,10 @@
 {
  "open": [
   {
-   "mint": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
-   "sym": "Dariowa",
-   "entry": 0.00018819000000000003,
-   "last": 0.0002558,
-   "size": 20.0,
-   "t": 1797811252.4434223,
-   "ts": "2026-12-21T00:00:52.443426",
-   "liq0": 27666.42,
-   "pair": "9Z7iu2bBjKNRLFLwdCWtNhL2tHzfwi2yaPbMTyYWR1m6"
-  },
-  {
    "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
    "sym": "FROGBOY",
    "entry": 0.00014341200000000002,
-   "last": 0.0001119,
+   "last": 0.0001063,
    "size": 20.0,
    "t": 1797811253.9495125,
    "ts": "2026-12-21T00:00:53.949516",
@@ -295,6 +284,22 @@
    "pnl": -8.22,
    "ret": -41.1,
    "tx": "2026-12-21T03:29:12.902333"
+  },
+  {
+   "mint": "Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump",
+   "sym": "Dariowa",
+   "entry": 0.00018819000000000003,
+   "last": 7.202e-05,
+   "size": 20.0,
+   "t": 1797811252.4434223,
+   "ts": "2026-12-21T00:00:52.443426",
+   "liq0": 27666.42,
+   "pair": "9Z7iu2bBjKNRLFLwdCWtNhL2tHzfwi2yaPbMTyYWR1m6",
+   "exit": 7.202e-05,
+   "why": "stop_loss",
+   "pnl": -13.15,
+   "ret": -65.7,
+   "tx": "2026-12-21T03:41:46.460280"
   }
  ],
  "seen": {
@@ -487,5 +492,5 @@
   "HjdYCN1NYDuBUEox9XkBqQYLc9kMdiyYM9uqfyeHpump": "liq 0"
  },
  "day": "2026-12-21",
- "day_pnl": -22.877710996906067
+ "day_pnl": -36.02374426116028
 }

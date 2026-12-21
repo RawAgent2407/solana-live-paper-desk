@@ -32,3 +32,5 @@ At n>=30: test whether rug_liq_drop exits (3 so far, -$57.89) share a liq0/age s
 
 ## 2026-12-21 (pass 14)
 At n>=30: test whether stop-loss gap (ret below -30%) correlates with max_impact/min_vol_liq rather than liq0 alone: on older half bucket stops by vol/liq ratio, check same ordering on newer half; adopt one key only if newer-half net pnl improves after 4% costs.
+
+- (pass 15) Once n>=30: test whether stop-loss exits with ret < -40% (gap fills) correlate with liq0 below median; if so, validate raising min_liq on the newer half (fit older half). Needs >=30 trades to be testable.

@@ -1,13 +1,11 @@
-# Paper desk report (2026-12-22 00:43:20Z)
+# Paper desk report (2026-12-22 01:46:15Z)
 
-closed 22 | wins 4 | total pnl $-69.34 | today $+23.02 | open 2 | rejected 186
+closed 23 | wins 4 | total pnl $-79.69 | today $+12.67 | open 1 | rejected 197
 
 ## Open
-- CLANKER entry 0.000459 last 0.000626 (+36%)
-- CC entry 0.000798 last 0.000666 (-17%)
+- CLANKER entry 0.000459 last 0.000634 (+38%)
 
 ## Last 15 closed
-- SANTAPEPE rug_liq_drop -102.9% $-20.58
 - BOOBILLIONS stop_loss -37.5% $-7.5
 - DECLAUDE stop_loss -62.2% $-12.43
 - CA stop_loss -37.4% $-7.48
@@ -22,3 +20,4 @@ closed 22 | wins 4 | total pnl $-69.34 | today $+23.02 | open 2 | rejected 186
 - Pilly take_profit +253.0% $+50.59
 - MEMEC stop_loss -35.4% $-7.08
 - StonksC rug_liq_drop -102.5% $-20.49
+- CC stop_loss -51.8% $-10.35

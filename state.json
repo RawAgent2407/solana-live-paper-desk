@@ -4,7 +4,7 @@
    "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
    "sym": "CLANKER",
    "entry": 0.000459408,
-   "last": 0.0007142,
+   "last": 0.0007094,
    "size": 20.0,
    "t": 1797897637.606073,
    "ts": "2026-12-22T00:00:37.606078",
@@ -450,7 +450,8 @@
   "GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump": 1797904879.8903825,
   "2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump": 1797905482.7631094,
   "AzqTF59Hi2TsCFaqAbSNqefkzboEeqNrXBFKzFfLpump": 1797905482.763125,
-  "2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump": 1797905632.9695396
+  "2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump": 1797905632.9695396,
+  "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump": 1797905934.89285
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -656,7 +657,8 @@
   "GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump": "sell sim failed",
   "2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump": "liq 10967",
   "AzqTF59Hi2TsCFaqAbSNqefkzboEeqNrXBFKzFfLpump": "liq 0",
-  "2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump": "liq 9991"
+  "2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump": "liq 9991",
+  "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump": "liq 0"
  },
  "day": "2026-12-22",
  "day_pnl": 12.669240712066506

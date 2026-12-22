@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-22 02:16:23Z)
+# Paper desk report (2026-12-22 02:26:25Z)
 
-closed 23 | wins 4 | total pnl $-79.69 | today $+12.67 | open 1 | rejected 204
+closed 23 | wins 4 | total pnl $-79.69 | today $+12.67 | open 1 | rejected 205
 
 ## Open
-- CLANKER entry 0.000459 last 0.000714 (+55%)
+- CLANKER entry 0.000459 last 0.000709 (+54%)
 
 ## Last 15 closed
 - BOOBILLIONS stop_loss -37.5% $-7.5

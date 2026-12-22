@@ -147,3 +147,6 @@ No params changed.
 
 ## MANAGER 2026-12-22 15:20Z
 30 closed reached. No ANALYST param change exists (params.json = {}), so nothing to revert. Verdict LOSS (-$51.33); no tuning done by MANAGER.
+
+## 2026-12-22 ANALYST pass 20
+no change: n=30 closed, net -$51.33 (fit older 15: -$68.52; validate newer 15: +$17.19, 4% cost included). Tested min_liq floor on liq0 (backtest filter, ts-ordered split): fit-half net by floor 0/20k/25k/30k = -68.52/-59.15/-35.71/-33.10 (30k best on fit but keeps only 2 of 15 trades); validate-half net = +17.19/+45.13/-22.31/-6.70. Best fit floor (30k) makes validation worse than baseline (+17.19 -> -6.70); 20k looks better (+45.13) but fit gain is small and it is not the fit-selected value, and excluding the top 2 winners it is still -$36.90 vs baseline -$64.84 (both losing; winners PILLY/Pilly/SANTABALLS sit at liq0 20-26k so floors above ~25k delete winners and rugs equally). Outlier-driven result (top winner Pilly +$50.59). No param qualifies; params.json = {} unchanged, nothing to roll back. Main leak remains stop_loss fills (17 trades, avg ~-40%, worst CC -51.8%) = polling slippage, not tunable via allowed keys with n=30.

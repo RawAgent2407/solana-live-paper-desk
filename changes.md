@@ -144,3 +144,6 @@ Newest ANALYST entry (pass 19) = "no change: INCONCLUSIVE"; params.json = {} so 
 Recomputed from state.json: closed n=29, wins 7, net pnl -$43.70, 1 open now (ANALYST saw 0; one new entry since), day_pnl +$48.66, seen=135, killed=265. By exit: stop_loss 17 / -$143.19; take_profit 6 / +$173.37; rug_liq_drop 4 / -$78.38; time_stop 2 / +$4.50 -- all match ANALYST exactly. n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (pnl net of 4% round-trip cost). Survivorship: rejected tokens have no forward prices -> gate precision unmeasurable.
 Gate vs. losers: no new rug since StonksC (4 rugs: WAVE liq0 $45.3k, SANTAPEPE $20.9k, SANTANA $22.5k, StonksC $16.9k; all passed the gate). Descriptive liq0 buckets (n tiny): <$30k 21 trades / -$3.90; $30-50k 6 / -$22.30; >=$50k 2 / -$17.50 -> no bucket clearly safer, no floor supported. Result is outlier-driven: top 3 winners (+$50.59, +$31.44, +$27.21) = +$109.24; excluding top winner net = -$94.29. Stop-loss fills well past -30% remain the main loss driver (polling slippage). Flag for ANALYST at n>=30: liq0 bucket table, floor test with fit/validate split, outlier sensitivity.
 No params changed.
+
+## MANAGER 2026-12-22 15:20Z
+30 closed reached. No ANALYST param change exists (params.json = {}), so nothing to revert. Verdict LOSS (-$51.33); no tuning done by MANAGER.

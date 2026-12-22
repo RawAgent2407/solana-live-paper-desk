@@ -36,3 +36,5 @@ At n>=30: test whether stop-loss gap (ret below -30%) correlates with max_impact
 - (pass 15) Once n>=30: test whether stop-loss exits with ret < -40% (gap fills) correlate with liq0 below median; if so, validate raising min_liq on the newer half (fit older half). Needs >=30 trades to be testable.
 
 - (2026-12-22) At n>=30: split chronologically, test whether stop_loss exit returns worse than -40% cluster at low liq0 (<30k); if so validate raising min_liq on the newer half.
+
+- (2026-12-22 pass 17) At n>=30: bucket closed trades by liq0 (<25k vs >=25k); fit on older half, validate on newer half incl. 4% costs, and report results with and without the single +253% Pilly outlier before touching min_liq.

@@ -1,15 +1,11 @@
-# Paper desk report (2026-12-22 14:45:51Z)
+# Paper desk report (2026-12-22 17:06:14Z)
 
-closed 30 | wins 7 | total pnl $-51.33 | today $+41.03 | open 2 | rejected 282
+closed 33 | wins 7 | total pnl $-88.98 | today $+3.38 | open 1 | rejected 298
 
 ## Open
-- PURRLO entry 0.000124 last 0.0001 (-19%)
-- KESTREL entry 0.000178 last 0.000185 (+4%)
+- SGRINCH entry 0.000132 last 0.000155 (+18%)
 
 ## Last 15 closed
-- MISANTHROPIC stop_loss -35.8% $-7.15
-- SCLAUDE stop_loss -41.1% $-8.22
-- Dariowa stop_loss -65.7% $-13.15
 - FROGBOY time_stop -4.8% $-0.96
 - Pilly take_profit +253.0% $+50.59
 - MEMEC stop_loss -35.4% $-7.08
@@ -22,3 +18,6 @@ closed 30 | wins 7 | total pnl $-51.33 | today $+41.03 | open 2 | rejected 282
 - Light stop_loss -35.1% $-7.02
 - PILLY take_profit +157.2% $+31.44
 - Grinch stop_loss -38.2% $-7.63
+- PURRLO rug_liq_drop -103.0% $-20.6
+- KESTREL stop_loss -38.0% $-7.59
+- GRINCH stop_loss -47.3% $-9.46

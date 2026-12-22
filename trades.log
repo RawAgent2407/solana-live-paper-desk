@@ -1230,3 +1230,8 @@
 2026-12-22 13:28:03Z EXIT Grinch stop_loss -38.2% pnl $-7.63
 2026-12-22 14:18:14Z ENTER PURRLO eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump @ 0.0001213 ok top1=0.5% top10=2.9% impact=0.76%
 2026-12-22 14:35:48Z ENTER KESTREL G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump @ 0.0001746 ok top1=1.3% top10=6.4% impact=0.12%
+2026-12-22 16:58:42Z EXIT PURRLO rug_liq_drop -103.0% pnl $-20.60
+2026-12-22 16:58:42Z EXIT KESTREL stop_loss -38.0% pnl $-7.59
+2026-12-22 16:58:42Z ENTER GRINCH 6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump @ 9.23e-05 ok top1=4.3% top10=24.3% impact=0.34%
+2026-12-22 16:58:43Z ENTER SGRINCH 49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump @ 0.0001292 ok top1=0.6% top10=5.6% impact=1.43%
+2026-12-22 17:01:13Z EXIT GRINCH stop_loss -47.3% pnl $-9.46

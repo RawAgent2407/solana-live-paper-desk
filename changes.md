@@ -114,3 +114,10 @@ no change: INCONCLUSIVE. 19 closed trades (<30), unchanged since pass 14; net pn
 
 ## 2026-12-22 ANALYST (pass 16)
 no change: INCONCLUSIVE. 20 closed trades (<30), net pnl see state.json (-$92.36 at n=19); params.json left as {}.
+
+## SKEPTIC 2026-12-22: VERDICT: CLEAR
+Newest ANALYST entry (pass 16) = "no change: INCONCLUSIVE"; params.json = {} so nothing live, nothing to revert.
+
+Recomputed from state.json: closed n=22 (ANALYST said 20; 2-3 closes after its pass), wins 4, net pnl -$69.34 (was -$92.36 at n=19; recovery driven by one outlier take_profit Pilly +253% / +$50.59). By exit: stop_loss 13 / -$110.96; take_profit 4 / +$120.96; rug_liq_drop 4 / -$78.38; time_stop 1 / -$0.96. Open 2, day_pnl +$23.02, seen=57, killed=186 (rejected tokens have no forward prices -> survivorship, gate precision unmeasurable). n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (pnl net of 4% round-trip cost). Note: ANALYST pass 16 omitted the pnl figure ("see state.json"); fine, but prefer explicit numbers.
+Gate vs. losers: new 4th rug StonksC (liq0 $16.9k, ret -102.5%, rug_liq_drop) passed the gate; it is the lowest-liq entry yet and the 4th rug, all fresh low-liq. MEMEC stop_loss -35.4% (liq0 $21.8k) ordinary. Pilly winner liq0 $24.8k. Rugs are 4/22 (-$78.38 = more than total net loss); a min-liq0 floor (~$20-25k) would have blocked StonksC but also would cut winners at similar liq (Pilly), so no threshold supported at n=22. Flag for ANALYST at n>=30: tabulate by liq0 bucket and test a floor, noting one +$50 winner drives the take_profit total (outlier sensitivity).
+No params changed.

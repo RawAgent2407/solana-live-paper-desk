@@ -1,8 +1,9 @@
-# Paper desk report (2026-12-22 12:40:22Z)
+# Paper desk report (2026-12-22 12:50:24Z)
 
-closed 29 | wins 7 | total pnl $-43.70 | today $+48.66 | open 0 | rejected 263
+closed 29 | wins 7 | total pnl $-43.70 | today $+48.66 | open 1 | rejected 265
 
 ## Open
+- Grinch entry 0.000156 last 0.000151 (-3%)
 
 ## Last 15 closed
 - PUMPMAS stop_loss -37.6% $-7.51

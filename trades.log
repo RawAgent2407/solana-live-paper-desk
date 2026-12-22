@@ -1220,3 +1220,4 @@
 2026-12-22 04:26:54Z EXIT J*B stop_loss -37.1% pnl $-7.41
 2026-12-22 05:07:04Z ENTER Loom 31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT @ 9.202e-05 ok top1=3.6% top10=21.7% impact=1.52%
 2026-12-22 05:24:39Z EXIT Loom stop_loss -37.3% pnl $-7.45
+2026-12-22 05:32:11Z EXIT SOLCASH take_profit +104.9% pnl $+20.97

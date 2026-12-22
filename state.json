@@ -4,23 +4,12 @@
    "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
    "sym": "CLANKER",
    "entry": 0.000459408,
-   "last": 0.0006026,
+   "last": 0.0006409,
    "size": 20.0,
    "t": 1797897637.606073,
    "ts": "2026-12-22T00:00:37.606078",
    "liq0": 44093.43,
    "pair": "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8"
-  },
-  {
-   "mint": "7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump",
-   "sym": "SOLCASH",
-   "entry": 0.000376278,
-   "last": 0.0007151,
-   "size": 20.0,
-   "t": 1797910754.1999993,
-   "ts": "2026-12-22T03:39:14.200005",
-   "liq0": 38287.19,
-   "pair": "2QJ4QEjARH7HMqCFe2teM5Rzd9HYevwurhcxiuBy24VK"
   }
  ],
  "closed": [
@@ -423,6 +412,22 @@
    "pnl": -7.45,
    "ret": -37.3,
    "tx": "2026-12-22T05:24:39.158258"
+  },
+  {
+   "mint": "7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump",
+   "sym": "SOLCASH",
+   "entry": 0.000376278,
+   "last": 0.0007859,
+   "size": 20.0,
+   "t": 1797910754.1999993,
+   "ts": "2026-12-22T03:39:14.200005",
+   "liq0": 38287.19,
+   "pair": "2QJ4QEjARH7HMqCFe2teM5Rzd9HYevwurhcxiuBy24VK",
+   "exit": 0.0007859,
+   "why": "take_profit",
+   "pnl": 20.97,
+   "ret": 104.9,
+   "tx": "2026-12-22T05:32:11.310426"
   }
  ],
  "seen": {
@@ -747,5 +752,5 @@
   "HorUCSj2waTxbCegjaXRMfPap6yNrrtGVs7ekM7zpump": "liq 0"
  },
  "day": "2026-12-22",
- "day_pnl": -2.1971272889001865
+ "day_pnl": 18.7751793567182
 }

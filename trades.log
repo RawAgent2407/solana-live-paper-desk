@@ -1225,3 +1225,4 @@
 2026-12-22 09:12:10Z ENTER Light C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump @ 0.0001508 ok top1=3.7% top10=18.2% impact=0.25%
 2026-12-22 09:24:42Z EXIT Light stop_loss -35.1% pnl $-7.02
 2026-12-22 09:57:19Z ENTER PILLY 83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump @ 6.482e-05 ok top1=3.3% top10=21.4% impact=0.59%
+2026-12-22 10:09:51Z EXIT PILLY take_profit +157.2% pnl $+31.44

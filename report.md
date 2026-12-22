@@ -1,8 +1,12 @@
-# Paper desk report (2026-12-21 23:53:04Z)
+# Paper desk report (2026-12-22 00:03:09Z)
 
-closed 19 | wins 3 | total pnl $-92.36 | today $-36.98 | open 0 | rejected 141
+closed 19 | wins 3 | total pnl $-92.36 | today $+0.00 | open 4 | rejected 180
 
 ## Open
+- CLANKER entry 0.000459 last 0.000499 (+9%)
+- MEMEC entry 0.000124 last 8.83e-05 (-29%)
+- StonksC entry 7.41e-05 last 7.03e-05 (-5%)
+- CC entry 0.000798 last 0.000738 (-8%)
 
 ## Last 15 closed
 - WAVE rug_liq_drop -103.4% $-20.67

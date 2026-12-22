@@ -1,17 +1,5 @@
 {
- "open": [
-  {
-   "mint": "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump",
-   "sym": "Light",
-   "entry": 0.000153816,
-   "last": 0.0001395,
-   "size": 20.0,
-   "t": 1797930730.1709712,
-   "ts": "2026-12-22T09:12:10.170977",
-   "liq0": 25064.63,
-   "pair": "Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -444,6 +432,22 @@
    "pnl": 5.46,
    "ret": 27.3,
    "tx": "2026-12-22T06:02:17.882237"
+  },
+  {
+   "mint": "C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump",
+   "sym": "Light",
+   "entry": 0.000153816,
+   "last": 0.000106,
+   "size": 20.0,
+   "t": 1797930730.1709712,
+   "ts": "2026-12-22T09:12:10.170977",
+   "liq0": 25064.63,
+   "pair": "Bj2ofzArimjCQXo932V8B2fmHUtJnBdqVwdp1vPH3c2u",
+   "exit": 0.000106,
+   "why": "stop_loss",
+   "pnl": -7.02,
+   "ret": -35.1,
+   "tx": "2026-12-22T09:24:42.610912"
   }
  ],
  "seen": {
@@ -811,5 +815,5 @@
   "49wqbLPkX9XP3Hj22mwQNB3wjpEEZVYocnfNSPFXg9Td": "liq 5122"
  },
  "day": "2026-12-22",
- "day_pnl": 24.235061640004517
+ "day_pnl": 17.217763049480773
 }

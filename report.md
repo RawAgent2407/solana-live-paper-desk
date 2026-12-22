@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-22 09:19:40Z)
+# Paper desk report (2026-12-22 09:29:42Z)
 
-closed 27 | wins 6 | total pnl $-68.12 | today $+24.24 | open 1 | rejected 246
+closed 28 | wins 6 | total pnl $-75.14 | today $+17.22 | open 0 | rejected 246
 
 ## Open
-- Light entry 0.000154 last 0.00014 (-9%)
 
 ## Last 15 closed
-- SANTANA rug_liq_drop -83.2% $-16.64
 - SANTABALLS take_profit +109.4% $+21.88
 - PUMPMAS stop_loss -37.6% $-7.51
 - MISANTHROPIC stop_loss -35.8% $-7.15
@@ -21,3 +19,4 @@ closed 27 | wins 6 | total pnl $-68.12 | today $+24.24 | open 1 | rejected 246
 - Loom stop_loss -37.3% $-7.45
 - SOLCASH take_profit +104.9% $+20.97
 - CLANKER time_stop +27.3% $+5.46
+- Light stop_loss -35.1% $-7.02

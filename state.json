@@ -1,17 +1,5 @@
 {
- "open": [
-  {
-   "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
-   "sym": "Grinch",
-   "entry": 0.00015554999999999999,
-   "last": 0.0001621,
-   "size": 20.0,
-   "t": 1797943674.5944512,
-   "ts": "2026-12-22T12:47:54.594453",
-   "liq0": 25407.49,
-   "pair": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -476,6 +464,22 @@
    "pnl": 31.44,
    "ret": 157.2,
    "tx": "2026-12-22T10:09:51.511458"
+  },
+  {
+   "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+   "sym": "Grinch",
+   "entry": 0.00015554999999999999,
+   "last": 0.0001024,
+   "size": 20.0,
+   "t": 1797943674.5944512,
+   "ts": "2026-12-22T12:47:54.594453",
+   "liq0": 25407.49,
+   "pair": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN",
+   "exit": 0.0001024,
+   "why": "stop_loss",
+   "pnl": -7.63,
+   "ret": -38.2,
+   "tx": "2026-12-22T13:28:03.573330"
   }
  ],
  "seen": {
@@ -619,7 +623,9 @@
   "3UVQUx6YojfzJ1ncSwZfYaWeUunKPdx96zyPtYVppump": 1797945181.0932834,
   "3LzU35fT7f1kQ8GH8e9uLsa21SCSVohznz2KrTGcpump": 1797945181.0933008,
   "J9Ro2TVQT9Q6yWBMVRkmKPNaAKy99uQmCuFtLZoJpump": 1797945481.482926,
-  "DAMGPkzikNLfc4mEKip26PykhxqBzSxAMZX3LdWtV3dD": 1797945481.4829452
+  "DAMGPkzikNLfc4mEKip26PykhxqBzSxAMZX3LdWtV3dD": 1797945481.4829452,
+  "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump": 1797945783.3388283,
+  "EtPoLHbkmoFEXv967c2jCc5cccR7aYdJCoqH3dPWc6gQ": 1797946233.791657
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -892,8 +898,10 @@
   "3UVQUx6YojfzJ1ncSwZfYaWeUunKPdx96zyPtYVppump": "liq 0",
   "3LzU35fT7f1kQ8GH8e9uLsa21SCSVohznz2KrTGcpump": "liq 0",
   "J9Ro2TVQT9Q6yWBMVRkmKPNaAKy99uQmCuFtLZoJpump": "liq 9307",
-  "DAMGPkzikNLfc4mEKip26PykhxqBzSxAMZX3LdWtV3dD": "liq 0"
+  "DAMGPkzikNLfc4mEKip26PykhxqBzSxAMZX3LdWtV3dD": "liq 0",
+  "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump": "age 28586m",
+  "EtPoLHbkmoFEXv967c2jCc5cccR7aYdJCoqH3dPWc6gQ": "liq 7425"
  },
  "day": "2026-12-22",
- "day_pnl": 48.65896190483284
+ "day_pnl": 41.02514641142237
 }

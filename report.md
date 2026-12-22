@@ -1,14 +1,12 @@
-# Paper desk report (2026-12-22 04:16:51Z)
+# Paper desk report (2026-12-22 04:26:54Z)
 
-closed 23 | wins 4 | total pnl $-79.69 | today $+12.67 | open 3 | rejected 215
+closed 24 | wins 4 | total pnl $-87.10 | today $+5.26 | open 2 | rejected 220
 
 ## Open
-- CLANKER entry 0.000459 last 0.000639 (+39%)
-- J*B entry 0.000146 last 0.000152 (+4%)
-- SOLCASH entry 0.000376 last 0.000545 (+45%)
+- CLANKER entry 0.000459 last 0.000652 (+42%)
+- SOLCASH entry 0.000376 last 0.000508 (+35%)
 
 ## Last 15 closed
-- BOOBILLIONS stop_loss -37.5% $-7.5
 - DECLAUDE stop_loss -62.2% $-12.43
 - CA stop_loss -37.4% $-7.48
 - OSTR stop_loss -36.4% $-7.27
@@ -23,3 +21,4 @@ closed 23 | wins 4 | total pnl $-79.69 | today $+12.67 | open 3 | rejected 215
 - MEMEC stop_loss -35.4% $-7.08
 - StonksC rug_liq_drop -102.5% $-20.49
 - CC stop_loss -51.8% $-10.35
+- J*B stop_loss -37.1% $-7.41

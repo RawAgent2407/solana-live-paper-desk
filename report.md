@@ -1,8 +1,9 @@
-# Paper desk report (2026-12-22 14:10:41Z)
+# Paper desk report (2026-12-22 14:20:44Z)
 
-closed 30 | wins 7 | total pnl $-51.33 | today $+41.03 | open 0 | rejected 276
+closed 30 | wins 7 | total pnl $-51.33 | today $+41.03 | open 1 | rejected 278
 
 ## Open
+- PURRLO entry 0.000124 last 0.000124 (+0%)
 
 ## Last 15 closed
 - MISANTHROPIC stop_loss -35.8% $-7.15

@@ -1,10 +1,10 @@
-# Paper desk report (2026-12-22 17:26:21Z)
+# Paper desk report (2026-12-22 17:36:24Z)
 
 closed 33 | wins 7 | total pnl $-88.98 | today $+3.38 | open 2 | rejected 301
 
 ## Open
-- SGRINCH entry 0.000132 last 0.000144 (+9%)
-- USERZERO entry 0.000126 last 0.000132 (+5%)
+- SGRINCH entry 0.000132 last 0.00012 (-9%)
+- USERZERO entry 0.000126 last 0.000118 (-6%)
 
 ## Last 15 closed
 - FROGBOY time_stop -4.8% $-0.96

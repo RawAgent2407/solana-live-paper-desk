@@ -1,8 +1,9 @@
-# Paper desk report (2026-12-22 07:12:32Z)
+# Paper desk report (2026-12-22 09:19:40Z)
 
-closed 27 | wins 6 | total pnl $-68.12 | today $+24.24 | open 0 | rejected 236
+closed 27 | wins 6 | total pnl $-68.12 | today $+24.24 | open 1 | rejected 246
 
 ## Open
+- Light entry 0.000154 last 0.00014 (-9%)
 
 ## Last 15 closed
 - SANTANA rug_liq_drop -83.2% $-16.64

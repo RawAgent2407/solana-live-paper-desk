@@ -1,13 +1,11 @@
-# Paper desk report (2026-12-22 17:36:24Z)
+# Paper desk report (2026-12-22 17:46:27Z)
 
-closed 33 | wins 7 | total pnl $-88.98 | today $+3.38 | open 2 | rejected 301
+closed 34 | wins 7 | total pnl $-96.18 | today $-3.82 | open 1 | rejected 304
 
 ## Open
-- SGRINCH entry 0.000132 last 0.00012 (-9%)
-- USERZERO entry 0.000126 last 0.000118 (-6%)
+- SGRINCH entry 0.000132 last 0.0001 (-24%)
 
 ## Last 15 closed
-- FROGBOY time_stop -4.8% $-0.96
 - Pilly take_profit +253.0% $+50.59
 - MEMEC stop_loss -35.4% $-7.08
 - StonksC rug_liq_drop -102.5% $-20.49
@@ -22,3 +20,4 @@ closed 33 | wins 7 | total pnl $-88.98 | today $+3.38 | open 2 | rejected 301
 - PURRLO rug_liq_drop -103.0% $-20.6
 - KESTREL stop_loss -38.0% $-7.59
 - GRINCH stop_loss -47.3% $-9.46
+- USERZERO stop_loss -36.0% $-7.2

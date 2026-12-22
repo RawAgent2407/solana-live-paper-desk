@@ -4,12 +4,23 @@
    "mint": "eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump",
    "sym": "PURRLO",
    "entry": 0.000123726,
-   "last": 0.000155,
+   "last": 0.00014,
    "size": 20.0,
    "t": 1797949094.0378177,
    "ts": "2026-12-22T14:18:14.037822",
    "liq0": 21442.82,
    "pair": "2PU9dbr349LzJTMT6m2xWfQLQRVJekG9H91MFPkfAjRg"
+  },
+  {
+   "mint": "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump",
+   "sym": "KESTREL",
+   "entry": 0.000178092,
+   "last": 0.0001767,
+   "size": 20.0,
+   "t": 1797950148.6720026,
+   "ts": "2026-12-22T14:35:48.672008",
+   "liq0": 25763.72,
+   "pair": "3cVeuBrGu4bMQeZDK41GnwJQxSMETaNmzqr3xndtXdju"
   }
  ],
  "closed": [
@@ -645,7 +656,10 @@
   "eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump": 1797949093.7322826,
   "gn8cX9SbTv3EsHm5UJpL7uqHZPiYMY3TpH2NMXNjMZS": 1797949244.2071064,
   "A5fxZCnZ6zxNLcyts8naZUpe6CYKL7vtdVPkejEupump": 1797949396.017004,
-  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797949696.336395
+  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797949696.336395,
+  "G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump": 1797950148.401889,
+  "HgF4Dw4MiatUB6ov7wDBHmz3t9pUjGSCZ3dvYgvLKoPG": 1797950298.9514143,
+  "Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump": 1797950449.2532067
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -927,7 +941,9 @@
   "7bEb8AZ2rxuBhf73jMXPvAQz39jk4WzLb3HDnizJpump": "liq 0",
   "gn8cX9SbTv3EsHm5UJpL7uqHZPiYMY3TpH2NMXNjMZS": "liq 0",
   "A5fxZCnZ6zxNLcyts8naZUpe6CYKL7vtdVPkejEupump": "liq 0",
-  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "age 498m"
+  "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": "age 498m",
+  "HgF4Dw4MiatUB6ov7wDBHmz3t9pUjGSCZ3dvYgvLKoPG": "liq 0",
+  "Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump": "liq 11901"
  },
  "day": "2026-12-22",
  "day_pnl": 41.02514641142237

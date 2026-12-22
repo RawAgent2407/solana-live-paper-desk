@@ -1,16 +1,12 @@
-# Paper desk report (2026-12-22 00:33:17Z)
+# Paper desk report (2026-12-22 00:43:20Z)
 
-closed 20 | wins 4 | total pnl $-41.77 | today $+50.59 | open 4 | rejected 184
+closed 22 | wins 4 | total pnl $-69.34 | today $+23.02 | open 2 | rejected 186
 
 ## Open
-- CLANKER entry 0.000459 last 0.000648 (+41%)
-- MEMEC entry 0.000124 last 9.75e-05 (-21%)
-- StonksC entry 7.41e-05 last 9.46e-05 (+28%)
-- CC entry 0.000798 last 0.000597 (-25%)
+- CLANKER entry 0.000459 last 0.000626 (+36%)
+- CC entry 0.000798 last 0.000666 (-17%)
 
 ## Last 15 closed
-- PIKACHU stop_loss -46.9% $-9.37
-- SixM stop_loss -35.0% $-7.0
 - SANTAPEPE rug_liq_drop -102.9% $-20.58
 - BOOBILLIONS stop_loss -37.5% $-7.5
 - DECLAUDE stop_loss -62.2% $-12.43
@@ -24,3 +20,5 @@ closed 20 | wins 4 | total pnl $-41.77 | today $+50.59 | open 4 | rejected 184
 - Dariowa stop_loss -65.7% $-13.15
 - FROGBOY time_stop -4.8% $-0.96
 - Pilly take_profit +253.0% $+50.59
+- MEMEC stop_loss -35.4% $-7.08
+- StonksC rug_liq_drop -102.5% $-20.49

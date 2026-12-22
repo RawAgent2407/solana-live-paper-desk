@@ -4,7 +4,7 @@
    "mint": "49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump",
    "sym": "SGRINCH",
    "entry": 0.000131784,
-   "last": 0.0001552,
+   "last": 0.0001561,
    "size": 20.0,
    "t": 1797958723.51078,
    "ts": "2026-12-22T16:58:43.510784",
@@ -714,7 +714,8 @@
   "DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump": 1797958723.5109723,
   "CibNdvsjUKzofNQnTDWLoFRDLhq3duLdZYhbn4iBpump": 1797958723.5109758,
   "sEWnQbVaS5tabf2cDMPsgTTU6Xofw3XdyQdTiDHpump": 1797958723.5109785,
-  "296ajhUjvmSc3Qq7P4uk9w8jgDsDo8rFywijqeDYpump": 1797958874.033687
+  "296ajhUjvmSc3Qq7P4uk9w8jgDsDo8rFywijqeDYpump": 1797958874.033687,
+  "2pudBzDPamjabJXd2sKmjZdPSDDtHQcPHNgFJjbRpump": 1797959477.4546127
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1014,7 +1015,8 @@
   "DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump": "liq 1604",
   "CibNdvsjUKzofNQnTDWLoFRDLhq3duLdZYhbn4iBpump": "liq 0",
   "sEWnQbVaS5tabf2cDMPsgTTU6Xofw3XdyQdTiDHpump": "liq 2403",
-  "296ajhUjvmSc3Qq7P4uk9w8jgDsDo8rFywijqeDYpump": "liq 0"
+  "296ajhUjvmSc3Qq7P4uk9w8jgDsDo8rFywijqeDYpump": "liq 0",
+  "2pudBzDPamjabJXd2sKmjZdPSDDtHQcPHNgFJjbRpump": "liq 8329"
  },
  "day": "2026-12-22",
  "day_pnl": 3.375821269139827

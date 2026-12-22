@@ -1,8 +1,9 @@
-# Paper desk report (2026-12-22 09:49:46Z)
+# Paper desk report (2026-12-22 09:59:49Z)
 
-closed 28 | wins 6 | total pnl $-75.14 | today $+17.22 | open 0 | rejected 246
+closed 28 | wins 6 | total pnl $-75.14 | today $+17.22 | open 1 | rejected 247
 
 ## Open
+- PILLY entry 6.61e-05 last 6.69e-05 (+1%)
 
 ## Last 15 closed
 - SANTABALLS take_profit +109.4% $+21.88

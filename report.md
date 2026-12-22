@@ -1,14 +1,12 @@
-# Paper desk report (2026-12-22 05:17:06Z)
+# Paper desk report (2026-12-22 05:27:09Z)
 
-closed 24 | wins 4 | total pnl $-87.10 | today $+5.26 | open 3 | rejected 224
+closed 25 | wins 4 | total pnl $-94.55 | today $-2.20 | open 2 | rejected 225
 
 ## Open
-- CLANKER entry 0.000459 last 0.000634 (+38%)
-- SOLCASH entry 0.000376 last 0.000613 (+63%)
-- Loom entry 9.39e-05 last 7.55e-05 (-20%)
+- CLANKER entry 0.000459 last 0.000603 (+31%)
+- SOLCASH entry 0.000376 last 0.000715 (+90%)
 
 ## Last 15 closed
-- DECLAUDE stop_loss -62.2% $-12.43
 - CA stop_loss -37.4% $-7.48
 - OSTR stop_loss -36.4% $-7.27
 - SANTANA rug_liq_drop -83.2% $-16.64
@@ -23,3 +21,4 @@ closed 24 | wins 4 | total pnl $-87.10 | today $+5.26 | open 3 | rejected 224
 - StonksC rug_liq_drop -102.5% $-20.49
 - CC stop_loss -51.8% $-10.35
 - J*B stop_loss -37.1% $-7.41
+- Loom stop_loss -37.3% $-7.45

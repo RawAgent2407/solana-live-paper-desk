@@ -4,7 +4,7 @@
    "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
    "sym": "CLANKER",
    "entry": 0.000459408,
-   "last": 0.0006342,
+   "last": 0.0006026,
    "size": 20.0,
    "t": 1797897637.606073,
    "ts": "2026-12-22T00:00:37.606078",
@@ -15,23 +15,12 @@
    "mint": "7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump",
    "sym": "SOLCASH",
    "entry": 0.000376278,
-   "last": 0.000613,
+   "last": 0.0007151,
    "size": 20.0,
    "t": 1797910754.1999993,
    "ts": "2026-12-22T03:39:14.200005",
    "liq0": 38287.19,
    "pair": "2QJ4QEjARH7HMqCFe2teM5Rzd9HYevwurhcxiuBy24VK"
-  },
-  {
-   "mint": "31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT",
-   "sym": "Loom",
-   "entry": 9.38604e-05,
-   "last": 7.548e-05,
-   "size": 20.0,
-   "t": 1797916024.718793,
-   "ts": "2026-12-22T05:07:04.718798",
-   "liq0": 18753.09,
-   "pair": "C97JarrVWJQ7xzuZnF3PD6hRwKZVU7gjyj3iMJfkJFFU"
   }
  ],
  "closed": [
@@ -418,6 +407,22 @@
    "pnl": -7.41,
    "ret": -37.1,
    "tx": "2026-12-22T04:26:54.360575"
+  },
+  {
+   "mint": "31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT",
+   "sym": "Loom",
+   "entry": 9.38604e-05,
+   "last": 6.264e-05,
+   "size": 20.0,
+   "t": 1797916024.718793,
+   "ts": "2026-12-22T05:07:04.718798",
+   "liq0": 18753.09,
+   "pair": "C97JarrVWJQ7xzuZnF3PD6hRwKZVU7gjyj3iMJfkJFFU",
+   "exit": 6.264e-05,
+   "why": "stop_loss",
+   "pnl": -7.45,
+   "ret": -37.3,
+   "tx": "2026-12-22T05:24:39.158258"
   }
  ],
  "seen": {
@@ -511,7 +516,8 @@
   "CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump": 1797916024.3364089,
   "31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT": 1797916024.3364236,
   "6JzYqBER9cBhroA4ipVX6oR7JJAgnGdR9Es8YDakRuqS": 1797916326.5505486,
-  "7J8fHG9GdM9ApPNkuHFDFcDjmJbYubRV2epbfSBCpump": 1797916326.5505664
+  "7J8fHG9GdM9ApPNkuHFDFcDjmJbYubRV2epbfSBCpump": 1797916326.5505664,
+  "HorUCSj2waTxbCegjaXRMfPap6yNrrtGVs7ekM7zpump": 1797917079.3068144
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -737,8 +743,9 @@
   "8FqAJPVu7w8LinVrv6ePjviQjqiwrJEoncJtDLkWpump": "liq 0",
   "CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump": "liq 0",
   "6JzYqBER9cBhroA4ipVX6oR7JJAgnGdR9Es8YDakRuqS": "liq 0",
-  "7J8fHG9GdM9ApPNkuHFDFcDjmJbYubRV2epbfSBCpump": "liq 8845"
+  "7J8fHG9GdM9ApPNkuHFDFcDjmJbYubRV2epbfSBCpump": "liq 8845",
+  "HorUCSj2waTxbCegjaXRMfPap6yNrrtGVs7ekM7zpump": "liq 0"
  },
  "day": "2026-12-22",
- "day_pnl": 5.255390705909126
+ "day_pnl": -2.1971272889001865
 }

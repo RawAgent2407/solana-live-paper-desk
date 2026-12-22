@@ -44,3 +44,5 @@ At n>=30: test whether stop-loss gap (ret below -30%) correlates with max_impact
 - (2026-12-22 pass 19) At n>=30 (next close): chronological 15/15 split; fit min_liq in {20k,25k,30k} on older half only, validate on newer half net of 4% cost, report with and without top 2 take_profit winners. Change only if validation net P&L improves in both views; single key.
 
 - (2026-12-22 pass 20) At n>=45: re-test min_liq=20k only (pure single-key), fit on oldest 2/3, validate on newest 1/3 net of 4% cost, report with and without top 2 winners; also check whether tightening sl (-0.30 -> -0.25) reduces avg stop fill given fills overshoot to ~-37..-47%.
+
+- (2026-12-22 pass 21) At n>=45: with 2/3 fit / 1/3 validate, test min_liq=20k vs 22k as single key; require validate gain to survive removal of top 2 winners AND to be monotonic (floor 25k must not reverse sign). Also test sl -0.30 -> -0.25 only by measuring avg stop fill vs -30% on the newest 15 stops.

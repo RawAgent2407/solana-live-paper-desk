@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-22 05:47:13Z)
+# Paper desk report (2026-12-22 05:57:16Z)
 
-closed 26 | wins 5 | total pnl $-73.58 | today $+18.78 | open 1 | rejected 225
+closed 26 | wins 5 | total pnl $-73.58 | today $+18.78 | open 1 | rejected 227
 
 ## Open
-- CLANKER entry 0.000459 last 0.000708 (+54%)
+- CLANKER entry 0.000459 last 0.000697 (+52%)
 
 ## Last 15 closed
 - OSTR stop_loss -36.4% $-7.27

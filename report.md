@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-22 05:57:16Z)
+# Paper desk report (2026-12-22 06:07:18Z)
 
-closed 26 | wins 5 | total pnl $-73.58 | today $+18.78 | open 1 | rejected 227
+closed 27 | wins 6 | total pnl $-68.12 | today $+24.24 | open 0 | rejected 228
 
 ## Open
-- CLANKER entry 0.000459 last 0.000697 (+52%)
 
 ## Last 15 closed
-- OSTR stop_loss -36.4% $-7.27
 - SANTANA rug_liq_drop -83.2% $-16.64
 - SANTABALLS take_profit +109.4% $+21.88
 - PUMPMAS stop_loss -37.6% $-7.51
@@ -21,3 +19,4 @@ closed 26 | wins 5 | total pnl $-73.58 | today $+18.78 | open 1 | rejected 227
 - J*B stop_loss -37.1% $-7.41
 - Loom stop_loss -37.3% $-7.45
 - SOLCASH take_profit +104.9% $+20.97
+- CLANKER time_stop +27.3% $+5.46

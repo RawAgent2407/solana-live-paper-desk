@@ -1,12 +1,12 @@
-# Paper desk report (2026-12-22 00:23:14Z)
+# Paper desk report (2026-12-22 00:33:17Z)
 
 closed 20 | wins 4 | total pnl $-41.77 | today $+50.59 | open 4 | rejected 184
 
 ## Open
-- CLANKER entry 0.000459 last 0.00062 (+35%)
-- MEMEC entry 0.000124 last 0.000101 (-19%)
-- StonksC entry 7.41e-05 last 8.26e-05 (+11%)
-- CC entry 0.000798 last 0.000658 (-18%)
+- CLANKER entry 0.000459 last 0.000648 (+41%)
+- MEMEC entry 0.000124 last 9.75e-05 (-21%)
+- StonksC entry 7.41e-05 last 9.46e-05 (+28%)
+- CC entry 0.000798 last 0.000597 (-25%)
 
 ## Last 15 closed
 - PIKACHU stop_loss -46.9% $-9.37

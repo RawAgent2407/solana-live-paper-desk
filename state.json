@@ -4,7 +4,7 @@
    "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
    "sym": "CLANKER",
    "entry": 0.000459408,
-   "last": 0.0006726,
+   "last": 0.0006704,
    "size": 20.0,
    "t": 1797897637.606073,
    "ts": "2026-12-22T00:00:37.606078",
@@ -15,7 +15,7 @@
    "mint": "9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump",
    "sym": "J*B",
    "entry": 0.00014616599999999998,
-   "last": 0.0001924,
+   "last": 0.0002021,
    "size": 20.0,
    "t": 1797909096.9034655,
    "ts": "2026-12-22T03:11:36.903472",
@@ -26,7 +26,7 @@
    "mint": "7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump",
    "sym": "SOLCASH",
    "entry": 0.000376278,
-   "last": 0.0003459,
+   "last": 0.0003983,
    "size": 20.0,
    "t": 1797910754.1999993,
    "ts": "2026-12-22T03:39:14.200005",
@@ -484,7 +484,8 @@
   "7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump": 1797910753.841876,
   "5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump": 1797911204.9794872,
   "4UcGieZuAxdsYGMATu3kGmq6tBxFcfgRiq2fhQSLpump": 1797911356.712083,
-  "2Mi82XwREuPGai2duH5T8rxUr3yxfxoBHpXoRVTppump": 1797911356.712096
+  "2Mi82XwREuPGai2duH5T8rxUr3yxfxoBHpXoRVTppump": 1797911356.712096,
+  "7ThpuSGX32NiXaWfPqTA7Tjjx6SC5qA7cft2TNHupump": 1797911959.0063689
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -700,7 +701,8 @@
   "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": "age 5m",
   "5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump": "liq 9041",
   "4UcGieZuAxdsYGMATu3kGmq6tBxFcfgRiq2fhQSLpump": "liq 0",
-  "2Mi82XwREuPGai2duH5T8rxUr3yxfxoBHpXoRVTppump": "liq 5663"
+  "2Mi82XwREuPGai2duH5T8rxUr3yxfxoBHpXoRVTppump": "liq 5663",
+  "7ThpuSGX32NiXaWfPqTA7Tjjx6SC5qA7cft2TNHupump": "liq 0"
  },
  "day": "2026-12-22",
  "day_pnl": 12.669240712066506

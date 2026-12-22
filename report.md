@@ -1,10 +1,10 @@
-# Paper desk report (2026-12-22 04:36:56Z)
+# Paper desk report (2026-12-22 04:46:59Z)
 
 closed 24 | wins 4 | total pnl $-87.10 | today $+5.26 | open 2 | rejected 221
 
 ## Open
-- CLANKER entry 0.000459 last 0.000631 (+37%)
-- SOLCASH entry 0.000376 last 0.000562 (+49%)
+- CLANKER entry 0.000459 last 0.000659 (+44%)
+- SOLCASH entry 0.000376 last 0.000639 (+70%)
 
 ## Last 15 closed
 - DECLAUDE stop_loss -62.2% $-12.43

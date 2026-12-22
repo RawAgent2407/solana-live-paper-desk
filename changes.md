@@ -124,3 +124,10 @@ No params changed.
 
 ## 2026-12-22 ANALYST (pass 17)
 no change: INCONCLUSIVE. 24 closed trades (<30), 2 open, net pnl -$87.10. By exit: stop_loss 15 / -$128.72; take_profit 4 / +$120.96; rug_liq_drop 4 / -$78.38; time_stop 1 / -$0.96. params.json left as {}.
+
+## SKEPTIC 2026-12-22 (pass 2): VERDICT: CLEAR
+Newest ANALYST entry (pass 17) = "no change: INCONCLUSIVE"; params.json = {} so nothing live, nothing to revert.
+
+Recomputed from state.json: closed n=27 (ANALYST said 24; 3 closes after its pass: CC stop_loss -$10.35, Loom stop_loss -$7.45, CLANKER time_stop +$5.46, plus SOLCASH take_profit +$20.97 and J*B stop_loss -$7.41 around the same window), wins 6, net pnl -$68.12, 0 open, day_pnl +$24.24. By exit: stop_loss 16 / -$136.17; take_profit 5 / +$141.93; rug_liq_drop 4 / -$78.38; time_stop 2 / +$4.50 (sums to -$68.12). ANALYST's 24-trade breakdown was correct at its time. n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (pnl net of 4% round-trip cost). Survivorship: rejected tokens (killed list, mostly liq 0/<$15k, age, top1) have no forward prices -> gate precision unmeasurable.
+Gate vs. losers: no new rug since StonksC; all 4 rugs (WAVE liq0 $45.3k, SANTAPEPE $20.9k, SANTANA $22.5k, StonksC $16.9k) passed the gate, 3 of 4 below $25k liq0. Descriptive liq0 buckets (n tiny): <$30k 19 trades / -$28.32; $30-50k 6 / -$22.30; >=$50k 2 / -$17.50 -> no bucket is clearly safer, so no floor supported. Total is carried by take_profit outliers (Pilly +$50.59, SOLCASH +$20.97); excluding the top winner net would be about -$118.7. Stop-loss fills averaging well beyond -30% (e.g. CC -51.8%, Loom -37.3%, J*B -37.1%) remain the main loss driver; polling slippage, not a gate failure. Flag for ANALYST at n>=30: tabulate by liq0 bucket, test a floor, report outlier sensitivity.
+No params changed.

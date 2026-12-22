@@ -1,10 +1,11 @@
-# Paper desk report (2026-12-22 03:36:42Z)
+# Paper desk report (2026-12-22 03:46:44Z)
 
-closed 23 | wins 4 | total pnl $-79.69 | today $+12.67 | open 2 | rejected 211
+closed 23 | wins 4 | total pnl $-79.69 | today $+12.67 | open 3 | rejected 212
 
 ## Open
-- CLANKER entry 0.000459 last 0.000837 (+82%)
-- J*B entry 0.000146 last 0.000188 (+28%)
+- CLANKER entry 0.000459 last 0.00064 (+39%)
+- J*B entry 0.000146 last 0.000143 (-2%)
+- SOLCASH entry 0.000376 last 0.000374 (-1%)
 
 ## Last 15 closed
 - BOOBILLIONS stop_loss -37.5% $-7.5

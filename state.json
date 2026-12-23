@@ -1,21 +1,10 @@
 {
  "open": [
   {
-   "mint": "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
-   "sym": "FRAUDE",
-   "entry": 0.000170442,
-   "last": 0.0001551,
-   "size": 20.0,
-   "t": 1797984024.2058375,
-   "ts": "2026-12-23T00:00:24.205840",
-   "liq0": 26576.57,
-   "pair": "GjrjfYsPFC6SXUT9aivNKHwZza5JuDysPyM4NsKLW1sQ"
-  },
-  {
    "mint": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
    "sym": "SYRUP",
    "entry": 0.000147492,
-   "last": 0.0001352,
+   "last": 0.0001277,
    "size": 20.0,
    "t": 1797984025.0857236,
    "ts": "2026-12-23T00:00:25.085727",
@@ -599,10 +588,25 @@
    "pnl": -9.51,
    "ret": -47.5,
    "tx": "2026-12-23T00:15:29.676538"
+  },
+  {
+   "mint": "E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump",
+   "sym": "FRAUDE",
+   "entry": 0.000170442,
+   "last": 0.0001102,
+   "size": 20.0,
+   "t": 1797984024.2058375,
+   "ts": "2026-12-23T00:00:24.205840",
+   "liq0": 26576.57,
+   "pair": "GjrjfYsPFC6SXUT9aivNKHwZza5JuDysPyM4NsKLW1sQ",
+   "exit": 0.0001102,
+   "why": "stop_loss",
+   "pnl": -7.87,
+   "ret": -39.3,
+   "tx": "2026-12-23T00:30:33.079632"
   }
  ],
  "seen": {
-  "AcwSjJSVbCHaVfVxxkmBNFseE7dcg7jWQzxU7d3wpump": 1797898994.7002606,
   "CpSYTM7JKS3DbwxdeRWJiEW5oTTBkQCoJN1xKzFMpump": 1797900049.8792028,
   "HEY9ZzGKYXoHmG4bgh3zuJNVqKT939FKNYN2VrMqsu2H": 1797900200.1975641,
   "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump": 1797903524.7903192,
@@ -767,7 +771,9 @@
   "296dmNfnqjR5fgMKfFBdhn4WTZAhTV6vU9rHasWNpump": 1797984025.0859134,
   "Bojm636PprEXB5TCTLTMX15XsWnng1kwNH7Y9jBbaeuu": 1797984627.7149796,
   "4yY9TZCLBxYzFH61sxetJQEeN9ncE7ynbNT1LnEWpump": 1797985230.3329222,
-  "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": 1797985230.3329432
+  "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": 1797985230.3329432,
+  "DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS": 1797985682.860559,
+  "8KacjbxvutoKAv6x2rFwsK4nUDWUY1VpeA6KjV4apump": 1797985682.8605802
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1104,8 +1110,10 @@
   "296dmNfnqjR5fgMKfFBdhn4WTZAhTV6vU9rHasWNpump": "liq 0",
   "Bojm636PprEXB5TCTLTMX15XsWnng1kwNH7Y9jBbaeuu": "liq 5871",
   "4yY9TZCLBxYzFH61sxetJQEeN9ncE7ynbNT1LnEWpump": "liq 6719",
-  "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": "age 27452m"
+  "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": "age 27452m",
+  "DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS": "liq 13688",
+  "8KacjbxvutoKAv6x2rFwsK4nUDWUY1VpeA6KjV4apump": "liq 0"
  },
  "day": "2026-12-23",
- "day_pnl": -9.507334785766158
+ "day_pnl": -17.37624972457232
 }

@@ -1,13 +1,11 @@
-# Paper desk report (2026-12-23 00:23:00Z)
+# Paper desk report (2026-12-23 00:33:03Z)
 
-closed 36 | wins 7 | total pnl $-113.13 | today $-9.51 | open 2 | rejected 335
+closed 37 | wins 7 | total pnl $-121.00 | today $-17.38 | open 1 | rejected 337
 
 ## Open
-- FRAUDE entry 0.00017 last 0.000155 (-9%)
-- SYRUP entry 0.000147 last 0.000135 (-8%)
+- SYRUP entry 0.000147 last 0.000128 (-13%)
 
 ## Last 15 closed
-- StonksC rug_liq_drop -102.5% $-20.49
 - CC stop_loss -51.8% $-10.35
 - J*B stop_loss -37.1% $-7.41
 - Loom stop_loss -37.3% $-7.45
@@ -22,3 +20,4 @@ closed 36 | wins 7 | total pnl $-113.13 | today $-9.51 | open 2 | rejected 335
 - USERZERO stop_loss -36.0% $-7.2
 - SGRINCH stop_loss -37.2% $-7.44
 - QPM stop_loss -47.5% $-9.51
+- FRAUDE stop_loss -39.3% $-7.87

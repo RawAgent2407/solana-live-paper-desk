@@ -48,3 +48,5 @@ At n>=30: test whether stop-loss gap (ret below -30%) correlates with max_impact
 - (2026-12-22 pass 21) At n>=45: with 2/3 fit / 1/3 validate, test min_liq=20k vs 22k as single key; require validate gain to survive removal of top 2 winners AND to be monotonic (floor 25k must not reverse sign). Also test sl -0.30 -> -0.25 only by measuring avg stop fill vs -30% on the newest 15 stops.
 
 - (2026-12-23 pass 22) At n>=45: pre-registered single-key test min_liq=22k vs 20k on oldest 2/3 fit / newest 1/3 validate, net of 4% cost, with and without top 2 winners; require 25k not to reverse. Also report whether the 5 rugs (liq0 $16.9-45.3k) plus sl gap fills (24/24 beyond -30%, avg ~-42%) are concentrated in liq0 <25k in the newest 15 trades.
+
+- (2026-12-23 pass 23) At n>=45: pre-registered single-key min_liq=22k test (oldest 2/3 fit, newest 1/3 validate, 4% cost, with/without top 2 winners; 25k must not reverse sign). Also: measure whether stop_loss gap size (ret below -30%) correlates with liq0 or entry-to-exit hold time on all 27+ stops, to see if any allowed key (e.g. max_impact, min_vol_liq) could proxy for fast-moving tokens.

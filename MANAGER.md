@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2026-12-23 03:20 UTC / 2026-12-23 08:50 IST
+Updated 2026-12-23 06:20 UTC / 2026-12-23 11:50 IST
 
 VERDICT: LOSS (41 closed, threshold met). Paper net -$125.55 after costs; 8 wins / 33 losses = 19.5% win rate. Today (UTC) -$21.93.
-ALIVE: YES. state.json/trades.log last committed 03:13Z (<30 min), 0 ERROR lines. 0 open positions. Bot is in "FROZEN daily loss limit" (by design, today's loss cap hit; clears at UTC rollover).
+ALIVE: YES. state.json/trades.log last committed 06:09Z (<30 min), 0 ERROR lines. 0 open positions. Bot is in "FROZEN daily loss limit" (by design, today's loss cap hit; clears at UTC rollover).
 PROBLEMS NEEDING USER: NONE
 PARAMS: params.json = {} (no ANALYST change live; nothing to revert). changes.md has no param-changing entry, so no forward-P&L comparison applies.
 

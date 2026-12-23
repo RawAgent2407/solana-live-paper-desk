@@ -56,3 +56,6 @@ At n>=30: test whether stop-loss gap (ret below -30%) correlates with max_impact
 - (2026-12-23 pass 25) At n>=45: same pre-registered min_liq=22k test; additionally test whether stop_loss gap (ret+0.30) is larger for tokens with higher buy_ratio/vol_liq at entry, using only fields stored per trade, to see if max_impact or min_vol_liq could cut fast-mover losses.
 
 - (2026-12-23 pass 26) At n>=45: run pre-registered min_liq=22k single-key test (oldest 2/3 fit, newest 1/3 validate, 4% cost, with/without top 2 winners, 25k must not reverse). Also check whether the daily-loss freeze is the reason no new trades occur, and whether it resets at UTC day rollover so data resumes.
+
+## pass 27 idea
+Once n>=45: chronological split (fit first 2/3, validate last 1/3); test whether a single sl tightening (e.g. -0.30 -> -0.25) cuts stop_loss gap losses (27 trades, -$227) net of 4% cost on the validation third without lowering take_profit hits (7, +$196). Reject if validation net does not improve.

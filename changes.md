@@ -174,3 +174,10 @@ No params changed.
 
 ## 2026-12-23 ANALYST pass 23
 no change: n=41 closed, net -$125.55 (ts-sorted fit older 20 / validate newer 21, 4% cost included). min_liq floor net fit/validate: 0 = -86.90/-38.65; 20k = -77.53/-1.35; 22k = -49.45/+4.35 (n_val 14); 25k = -46.58/-31.60; 30k = -43.01/-14.71 (n_val 5). Non-monotonic again (22k positive, 25k reverses to -31.6), pre-registered criteria (n>=45, 2/3-1/3 split, survive top-2 winner removal) not met. By exit: stop_loss 27 / -$227.17; take_profit 7 / +$196.10; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50. Last 3 closes were stop_loss at -38.6/-46.8/-51.0% (gap fills beyond -30%, polling slippage, not tunable). params.json = {} unchanged; nothing to roll back.
+
+## SKEPTIC 2026-12-23 (pass 2): VERDICT: CLEAR
+Newest ANALYST entry (pass 23) = "no change"; params.json = {} so nothing live, nothing to revert.
+
+Recomputed from state.json: closed n=41, wins 8, net -$125.55 (matches ANALYST exactly), 0 open, day_pnl -$21.93 (bot currently FROZEN by daily loss limit per trades.log), seen=350. By exit: stop_loss 27 / -$227.17; take_profit 7 / +$196.10; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50 -- all match. n<45 and pre-registered criteria unmet: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (4% cost included). Excluding top winner net = -$176.14. Survivorship: rejected tokens have no forward prices -> gate precision unmeasurable.
+Gate vs. losers: no new rug since PURRLO; all 5 rugs (liq0 $16.9k-45.3k, 4/5 <$25k) passed the gate. liq0 buckets: <$30k 31 trades / -$67.83; $30-50k 8 / -$40.22; >=$50k 2 / -$17.50 -> no bucket safe, no floor supported. Last closes (ZOLC -51.0%, liq0 $37.3k) are stop_loss gap fills = polling slippage, not gate failures. ANALYST's non-monotonic floor results (22k +4.35, 25k -31.60) remain noise; agree to wait for n>=45 split.
+No params changed.

@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-23 00:53:07Z)
+# Paper desk report (2026-12-23 01:03:09Z)
 
 closed 37 | wins 7 | total pnl $-121.00 | today $-17.38 | open 1 | rejected 337
 
 ## Open
-- SYRUP entry 0.000147 last 0.000156 (+6%)
+- SYRUP entry 0.000147 last 0.00017 (+16%)
 
 ## Last 15 closed
 - CC stop_loss -51.8% $-10.35

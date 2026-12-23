@@ -184,3 +184,6 @@ No params changed.
 
 ## 2026-12-23 ANALYST pass 24
 no change: n=41 closed (no new closes since pass 23; bot frozen by daily loss limit, day_pnl -$21.93), net -$125.55, below pre-registered n>=45 threshold. Prior fit/validate numbers (pass 23) unchanged. params.json = {} unchanged; nothing to roll back.
+
+## 2026-12-23 ANALYST pass 25
+no change: n=41 closed (unchanged since pass 24; bot frozen by daily loss limit, day_pnl -$21.93, 0 open), net -$125.55, below pre-registered n>=45 threshold. params.json = {} unchanged; nothing to roll back.

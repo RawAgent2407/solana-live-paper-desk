@@ -164,3 +164,10 @@ no change: n=35 closed, ts-sorted fit older 17 / validate newer 18 (4% cost incl
 
 ## 2026-12-23 ANALYST pass 22
 no change: n=37 closed, net -$121.00 (ts-sorted fit older 18 / validate newer 19, 4% cost included). min_liq floor net fit/validate: 0 = -84.85/-36.15; 20k = -75.48/-8.21; 22k = -47.40/-2.51; 25k = -52.04/-30.95; 30k = -48.47/+8.67 (n_val 4). 20k/22k improve both halves but gain is non-monotonic (25k reverses toward baseline on validate), mostly from dropping 2-6 validate trades, and the pre-registered criteria (n>=45, 2/3-1/3 split, survive top-2 winner removal) are not yet met. By exit: stop_loss 24 / -$199.89 (avg fill ~-42%, 24/24 beyond -30%, worst -65.7%); rug_liq_drop 5 / -$98.98; take_profit 6 / +$173.37; time_stop 2 / +$4.50. Stop gap fills are polling slippage; tightening sl would not cap them. params.json = {} unchanged; nothing to roll back.
+
+## SKEPTIC 2026-12-23: VERDICT: CLEAR
+Newest ANALYST entry (pass 22) = "no change"; params.json = {} so nothing live, nothing to revert.
+
+Recomputed from state.json: closed n=37, wins 7, net -$121.00 (matches ANALYST exactly), 1 open, day_pnl -$17.38, seen=337. By exit: stop_loss 24 / -$199.89; take_profit 6 / +$173.37; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50. n<45 and pre-registered criteria unmet: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (4% cost included). Excluding top winner (Pilly +$50.59) net = -$171.59. Survivorship: rejected tokens have no forward prices -> gate precision unmeasurable.
+Gate vs. losers: no new rug since PURRLO. All 5 rugs (WAVE liq0 $45.3k, SANTAPEPE $20.9k, SANTANA $22.5k, StonksC $16.9k, PURRLO $21.4k) passed the gate; 4/5 below $25k. Descriptive liq0 buckets: <$30k 29 trades / -$81.20; $30-50k 6 / -$22.30; >=$50k 2 / -$17.50 -> no bucket safe; ANALYST's non-monotonic floor results (25k worse than 20k/22k) are noise-level; agree to wait for n>=45 split. Latest close FRAUDE stop_loss -39.3% (liq0 $26.6k), ordinary. Stop-loss fills beyond -30% remain main loss driver (polling slippage).
+No params changed.

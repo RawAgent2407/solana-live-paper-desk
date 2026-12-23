@@ -4,7 +4,7 @@
    "mint": "R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp",
    "sym": "SYRUP",
    "entry": 0.000147492,
-   "last": 0.0002211,
+   "last": 0.000265,
    "size": 20.0,
    "t": 1797984025.0857236,
    "ts": "2026-12-23T00:00:25.085727",
@@ -607,9 +607,6 @@
   }
  ],
  "seen": {
-  "CktmocpCDS5M95ySimtkdiDB2kWLLeJxqaTX1CtXhS9t": 1797904427.9458704,
-  "Huv9WKj7QjCtwHnbWV1Lw5xRpWw8n5qB7uxE3Pspump": 1797904729.671569,
-  "GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump": 1797904879.8903825,
   "2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump": 1797905482.7631094,
   "AzqTF59Hi2TsCFaqAbSNqefkzboEeqNrXBFKzFfLpump": 1797905482.763125,
   "2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump": 1797905632.9695396,

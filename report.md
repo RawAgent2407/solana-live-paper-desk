@@ -1,11 +1,11 @@
-# Paper desk report (2026-12-23 00:02:55Z)
+# Paper desk report (2026-12-23 00:12:57Z)
 
-closed 35 | wins 7 | total pnl $-103.62 | today $+0.00 | open 3 | rejected 332
+closed 35 | wins 7 | total pnl $-103.62 | today $+0.00 | open 3 | rejected 333
 
 ## Open
-- FRAUDE entry 0.00017 last 0.000136 (-20%)
-- QPM entry 0.000171 last 0.000179 (+5%)
-- SYRUP entry 0.000147 last 0.000154 (+4%)
+- FRAUDE entry 0.00017 last 0.000155 (-9%)
+- QPM entry 0.000171 last 0.000143 (-16%)
+- SYRUP entry 0.000147 last 0.000141 (-4%)
 
 ## Last 15 closed
 - MEMEC stop_loss -35.4% $-7.08

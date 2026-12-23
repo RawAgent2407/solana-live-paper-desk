@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-23 02:13:26Z)
+# Paper desk report (2026-12-23 02:23:28Z)
 
-closed 40 | wins 8 | total pnl $-115.35 | today $-11.73 | open 1 | rejected 350
+closed 41 | wins 8 | total pnl $-125.55 | today $-21.93 | open 0 | rejected 350
 
 ## Open
-- ZOLC entry 0.000328 last 0.000451 (+37%)
 
 ## Last 15 closed
-- SOLCASH take_profit +104.9% $+20.97
 - CLANKER time_stop +27.3% $+5.46
 - Light stop_loss -35.1% $-7.02
 - PILLY take_profit +157.2% $+31.44
@@ -21,3 +19,4 @@ closed 40 | wins 8 | total pnl $-115.35 | today $-11.73 | open 1 | rejected 350
 - SYRUP take_profit +113.6% $+22.73
 - ZECC stop_loss -38.6% $-7.72
 - YELPE stop_loss -46.8% $-9.36
+- ZOLC stop_loss -51.0% $-10.2

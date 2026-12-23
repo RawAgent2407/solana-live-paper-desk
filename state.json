@@ -1,17 +1,5 @@
 {
- "open": [
-  {
-   "mint": "9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump",
-   "sym": "ZOLC",
-   "entry": 0.000328338,
-   "last": 0.000451,
-   "size": 20.0,
-   "t": 1797991555.8342984,
-   "ts": "2026-12-23T02:05:55.834301",
-   "liq0": 37264.13,
-   "pair": "8vdgzpoVB1DyMzz7iKpHEzMAXGKVthcnsUyjojZc27yb"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -652,11 +640,25 @@
    "pnl": -9.36,
    "ret": -46.8,
    "tx": "2026-12-23T02:13:26.879354"
+  },
+  {
+   "mint": "9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump",
+   "sym": "ZOLC",
+   "entry": 0.000328338,
+   "last": 0.000174,
+   "size": 20.0,
+   "t": 1797991555.8342984,
+   "ts": "2026-12-23T02:05:55.834301",
+   "liq0": 37264.13,
+   "pair": "8vdgzpoVB1DyMzz7iKpHEzMAXGKVthcnsUyjojZc27yb",
+   "exit": 0.000174,
+   "why": "stop_loss",
+   "pnl": -10.2,
+   "ret": -51.0,
+   "tx": "2026-12-23T02:20:58.784633"
   }
  ],
  "seen": {
-  "2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump": 1797905632.9695396,
-  "6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump": 1797905934.89285,
   "67fSUJzr6HZw9fYZYJBUSzYZbXYj3agjG4NG94Tpump": 1797907741.9315724,
   "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump": 1797908494.2316628,
   "5zSFVru9WPMmPWpeH929PHzCqXHH5fAkPYYuKJMdpump": 1797908946.303822,
@@ -1173,5 +1175,5 @@
   "7Ha1YRDEfUUPYN4LMUn4ASLizU9p1GpQurokibVapump": "liq 0"
  },
  "day": "2026-12-23",
- "day_pnl": -11.729265769032265
+ "day_pnl": -21.930431640786374
 }

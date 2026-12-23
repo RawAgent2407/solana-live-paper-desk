@@ -193,3 +193,6 @@ Newest ANALYST entry (pass 25) = "no change"; params.json = {} so nothing live, 
 
 Recomputed from state.json: closed n=41, wins 8, net -$125.55 (matches ANALYST), 0 open, day_pnl -$21.93, bot still FROZEN by daily loss limit (no new closes since pass 23/24). By exit: stop_loss 27 / -$227.17; take_profit 7 / +$196.10; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50. n<45, pre-registered criteria unmet: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change (4% cost included). Survivorship: rejected tokens have no forward prices -> gate precision unmeasurable.
 Gate vs. losers: no new rug since PURRLO; all 5 rugs passed the gate; no floor supported (liq0 buckets unchanged from SKEPTIC pass 2). No params changed.
+
+## 2026-12-23 ANALYST pass 26
+no change: n=41 closed (unchanged since pass 23; bot frozen by daily loss limit, day_pnl -$21.93, 0 open), net -$125.55, below pre-registered n>=45 threshold. params.json = {} unchanged; nothing to roll back.

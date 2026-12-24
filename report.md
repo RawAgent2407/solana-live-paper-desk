@@ -1,14 +1,13 @@
-# Paper desk report (2026-12-24 00:22:27Z)
+# Paper desk report (2026-12-24 00:32:30Z)
 
-closed 42 | wins 9 | total pnl $-105.31 | today $+20.24 | open 3 | rejected 388
+closed 43 | wins 9 | total pnl $-113.02 | today $+12.53 | open 3 | rejected 389
 
 ## Open
-- GIVEMAS entry 0.000122 last 0.000122 (+0%)
-- SC entry 0.000119 last 0.00013 (+9%)
-- PLEDGY entry 0.000161 last 0.000163 (+1%)
+- SC entry 0.000119 last 0.000116 (-2%)
+- PLEDGY entry 0.000161 last 0.000144 (-11%)
+- BRO entry 6.49e-05 last 5.46e-05 (-16%)
 
 ## Last 15 closed
-- Light stop_loss -35.1% $-7.02
 - PILLY take_profit +157.2% $+31.44
 - Grinch stop_loss -38.2% $-7.63
 - PURRLO rug_liq_drop -103.0% $-20.6
@@ -23,3 +22,4 @@ closed 42 | wins 9 | total pnl $-105.31 | today $+20.24 | open 3 | rejected 388
 - YELPE stop_loss -46.8% $-9.36
 - ZOLC stop_loss -51.0% $-10.2
 - XMAS take_profit +101.2% $+20.24
+- GIVEMAS stop_loss -38.5% $-7.71

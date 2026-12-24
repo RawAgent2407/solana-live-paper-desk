@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-24 01:52:50Z)
+# Paper desk report (2026-12-24 02:02:52Z)
 
-closed 45 | wins 10 | total pnl $-102.97 | today $+22.57 | open 1 | rejected 407
+closed 45 | wins 10 | total pnl $-102.97 | today $+22.57 | open 1 | rejected 409
 
 ## Open
-- PLEDGY entry 0.000161 last 0.000167 (+3%)
+- PLEDGY entry 0.000161 last 0.000155 (-4%)
 
 ## Last 15 closed
 - PURRLO rug_liq_drop -103.0% $-20.6

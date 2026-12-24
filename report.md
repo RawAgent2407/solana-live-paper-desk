@@ -1,11 +1,11 @@
-# Paper desk report (2026-12-24 00:02:23Z)
+# Paper desk report (2026-12-24 00:12:25Z)
 
-closed 41 | wins 8 | total pnl $-125.55 | today $+0.00 | open 4 | rejected 385
+closed 41 | wins 8 | total pnl $-125.55 | today $+0.00 | open 4 | rejected 388
 
 ## Open
-- GIVEMAS entry 0.000122 last 0.00012 (-2%)
-- SC entry 0.000119 last 0.000116 (-2%)
-- XMAS entry 0.000164 last 0.00016 (-2%)
+- GIVEMAS entry 0.000122 last 8.83e-05 (-28%)
+- SC entry 0.000119 last 9.71e-05 (-18%)
+- XMAS entry 0.000164 last 0.000299 (+83%)
 - PLEDGY entry 0.000161 last 0.000158 (-2%)
 
 ## Last 15 closed

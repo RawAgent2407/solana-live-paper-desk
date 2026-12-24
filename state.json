@@ -4,7 +4,7 @@
    "mint": "G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump",
    "sym": "JESUS",
    "entry": 0.000169218,
-   "last": 0.0002931,
+   "last": 0.0002861,
    "size": 20.0,
    "t": 1798085900.3401217,
    "ts": "2026-12-24T04:18:20.340125",
@@ -860,7 +860,9 @@
   "Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump": 1798086200.6841002,
   "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH": 1798086200.684119,
   "5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump": 1798087404.6306274,
-  "9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump": 1798087556.2730007
+  "9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump": 1798087556.2730007,
+  "2PNMik21dre1Z7VMu7WFzbNzFrNwm1XFPecr1cv8pump": 1798088608.669795,
+  "CFYCTqsdQ5w2YGXTMgx6GCf1pFmfvrpBqVB7nu2759wy": 1798088608.669807
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1299,7 +1301,9 @@
   "Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump": "age 6m",
   "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH": "liq 0",
   "5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump": "liq 10190",
-  "9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump": "age 8m"
+  "9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump": "age 8m",
+  "2PNMik21dre1Z7VMu7WFzbNzFrNwm1XFPecr1cv8pump": "liq 0",
+  "CFYCTqsdQ5w2YGXTMgx6GCf1pFmfvrpBqVB7nu2759wy": "liq 0"
  },
  "day": "2026-12-24",
  "day_pnl": -2.175234229971643

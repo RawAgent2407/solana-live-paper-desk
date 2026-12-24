@@ -1,17 +1,5 @@
 {
- "open": [
-  {
-   "mint": "FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump",
-   "sym": "thitcho",
-   "entry": 0.000109038,
-   "last": 0.0001618,
-   "size": 20.0,
-   "t": 1798082889.8768635,
-   "ts": "2026-12-24T03:28:09.876866",
-   "liq0": 20339.74,
-   "pair": "hA9DPo6pe4LFMjz6dGqzUM6bvaeDX72ihscZBL78qus"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -748,6 +736,22 @@
    "pnl": -12.5,
    "ret": -62.5,
    "tx": "2026-12-24T02:43:00.152293"
+  },
+  {
+   "mint": "FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump",
+   "sym": "thitcho",
+   "entry": 0.000109038,
+   "last": 4.664e-05,
+   "size": 20.0,
+   "t": 1798082889.8768635,
+   "ts": "2026-12-24T03:28:09.876866",
+   "liq0": 20339.74,
+   "pair": "hA9DPo6pe4LFMjz6dGqzUM6bvaeDX72ihscZBL78qus",
+   "exit": 4.664e-05,
+   "why": "stop_loss",
+   "pnl": -12.25,
+   "ret": -61.2,
+   "tx": "2026-12-24T04:13:18.282263"
   }
  ],
  "seen": {
@@ -834,7 +838,10 @@
   "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump": 1798083792.3194654,
   "6onVeT29XvQQjsyv9XAAYv8C2MZho2T6BqA8W6SzEcho": 1798084394.2914214,
   "CDnHFEL2c4vYMTHPcxB6EHDVLbCsibx1qJ6sxvRtx3XP": 1798084996.3743606,
-  "6tpaSFHDGvJMi9z2tvwQLwXRy1S88KEjkBayAuJWpump": 1798084996.3743713
+  "6tpaSFHDGvJMi9z2tvwQLwXRy1S88KEjkBayAuJWpump": 1798084996.3743713,
+  "6CkoQJ7BQgs7yhoZ44Q1ALWyvveoUPTLX1gMDBQnpump": 1798085147.9162729,
+  "HdN2DCGJkmTxM9Joeg35HpQTEbPgKUDfNeupnWiGBAGS": 1798085298.0611145,
+  "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": 1798085598.3436043
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1264,8 +1271,11 @@
   "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump": "liq 14070",
   "6onVeT29XvQQjsyv9XAAYv8C2MZho2T6BqA8W6SzEcho": "liq 5490",
   "CDnHFEL2c4vYMTHPcxB6EHDVLbCsibx1qJ6sxvRtx3XP": "liq 472",
-  "6tpaSFHDGvJMi9z2tvwQLwXRy1S88KEjkBayAuJWpump": "liq 6303"
+  "6tpaSFHDGvJMi9z2tvwQLwXRy1S88KEjkBayAuJWpump": "liq 6303",
+  "6CkoQJ7BQgs7yhoZ44Q1ALWyvveoUPTLX1gMDBQnpump": "liq 0",
+  "HdN2DCGJkmTxM9Joeg35HpQTEbPgKUDfNeupnWiGBAGS": "liq 0",
+  "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": "buy ratio"
  },
  "day": "2026-12-24",
- "day_pnl": 10.069950017721823
+ "day_pnl": -2.175234229971643
 }

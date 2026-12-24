@@ -222,3 +222,12 @@ No params changed.
 - Exact change: params.json {} -> {"min_liq": 22000} (code bound 10000-100000; only 1 key changed).
 - Rollback: set params.json back to {} (default min_liq=15000).
 - Risks: fewer trades/less data; liq floor may not generalise; reassess after >=15 new closed trades — revert if net per trade on post-change closes is below the pre-change baseline (-$2.72/trade).
+
+## SKEPTIC 2026-12-24 (pass 2): VERDICT: CLEAR (with caveats)
+Audited ANALYST pass 29 (min_liq 15000 -> 22000, live in params.json since commit 5d7cb85 at 04:34Z). Not reverted.
+
+Recomputed from state.json (ts-sorted): closed n=48 (ANALYST audited first 47; +JESUS rug_liq_drop -$20.58 closed 04:18Z, BEFORE the change went live), 0 open, day_pnl -$22.76, bot FROZEN by daily loss limit. First-47 net -$127.72 (matches). Fit31 baseline -71.93 / 22k -10.30 (n23); val16 baseline -55.79 / 22k -27.06 (n10); all-47 22k n33 -$37.36 (matches). Minus top-2 winners: all-47 22k -115.16 vs baseline -209.75; val 22k -70.03 (matches). All match ANALYST exactly. Current n=48 net -$148.30; by exit: stop_loss 31 / -269.23, take_profit 9 / +235.99, rug_liq_drop 6 / -119.56, time_stop 2 / +4.50.
+Checks: look-ahead: none (liq0 is entry-time field; split is by ts, floor chosen on fit where 22k is best). Cost: 4% included in pnl. Cherry-picking: real risk (6 candidate floors tried; 18k/20k fail validation; ANALYST disclosed this) but 22k and 25k both beat baseline on validation and fit, pre-registered n>=45 / 2:1 split / top-2 removal criteria are met. Tiny sample: validation n=10, so evidence is weak, not misleading; the improvement is mostly from skipping trades (14 of 47 dropped, net -$90.36), i.e. selection, not edge: absolute P&L stays negative. Survivorship: rejected tokens (killed) have no forward prices, so a higher floor's effect on missed winners is unmeasurable (the dropped set does include winner BRO +$19.65 at liq0 $16.1k).
+Gate vs. losers: new rug JESUS (liq0 $26.0k, ret -102.9%) passed the gate and would also pass a 22k floor. Rugs now 6; liq0 <22k: 3 (SANTAPEPE, StonksC, PURRLO), >=22k: 3 (WAVE 45.3k, SANTANA 22.5k, JESUS 26.0k) -> floor catches half of rugs; liquidity alone is not a rug filter. thitcho stop_loss -61% (liq0 $20.3k) would have been skipped.
+Low-risk (one bounded key, reversible, no post-change closes yet) so no revert. Enforce ANALYST's rule: after >=15 post-change closes, revert to {} if net/trade < -$2.72 (baseline). Post-change closes so far: 0.
+No params changed.

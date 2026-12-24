@@ -72,3 +72,4 @@ Using only stored fields on the existing 48 closes, test whether stop_loss gap s
 - (pass 31) Once >=15 post-change closes exist, test on that fresh set only: net/trade vs -$2.72 baseline; if worse, revert min_liq to {}. Separately, test whether rug exits (6, -$119.56) correlate with top10 holder share or buy_ratio at entry (fields on closed trades if logged) — candidate for max_top10 on a held-out split.
 
 - (pass 32) Fresh-data gate only: when post-change closes >=15, compute net/trade vs -$2.72 baseline and the stop_loss gap (ret+30) split by liq0 <22k / >=22k; no analysis on the existing 48 until then.
+- (pass 33) Unchanged gate: do nothing until >=15 post-change closes. Then, pre-registered on that fresh set: net/trade (4% cost) vs -$2.72 baseline; revert min_liq to {} if worse. Also flag to human: daily-loss freeze means no new data accrues until the next UTC day rolls state.day; verify the bot unfreezes.

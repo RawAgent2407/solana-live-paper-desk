@@ -254,3 +254,5 @@ No params changed.
 ## SKEPTIC 2026-12-24 (pass 4, 18:50Z): VERDICT: CLEAR
 Newest ANALYST entry = pass 32 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
 Recomputed from state.json: closed n=48 (newest close JESUS rug_liq_drop 04:18Z, before the change went live), post-change closes = 0 (need >=15). trades.log still FROZEN by daily loss limit through 17:17Z (data stale ~90 min; no bot passes since). No new losers to check against the gate; earlier findings stand (liquidity alone does not catch rugs). No params changed.
+
+## 2026-12-24 ANALYST pass 33 — no change: n=48 closed unchanged (newest close 05:41Z, before min_liq=22000 went live), 0 post-change closes, 0 open, bot still FROZEN by daily loss limit (day_pnl -$22.76, trades.log FROZEN through 20:25Z). Need >=15 post-change closes; re-testing same data would be tuning on data already used. Rollback remains params.json {}.

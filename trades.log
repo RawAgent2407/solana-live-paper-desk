@@ -1907,3 +1907,8 @@
 2026-12-24 03:28:09Z ENTER thitcho FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump @ 0.0001069 ok top1=0.7% top10=7.2% impact=0.97%
 2026-12-24 04:13:18Z EXIT thitcho stop_loss -61.2% pnl $-12.25
 2026-12-24 04:18:20Z ENTER JESUS G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump @ 0.0001659 ok top1=3.2% top10=20.1% impact=1.36%
+2026-12-24 05:41:20Z EXIT JESUS rug_liq_drop -102.9% pnl $-20.58
+2026-12-24 05:41:20Z FROZEN daily loss limit
+2026-12-24 05:43:50Z FROZEN daily loss limit
+2026-12-24 05:46:20Z FROZEN daily loss limit
+2026-12-24 05:48:50Z FROZEN daily loss limit

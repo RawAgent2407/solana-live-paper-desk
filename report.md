@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-24 05:38:48Z)
+# Paper desk report (2026-12-24 05:48:50Z)
 
-closed 47 | wins 10 | total pnl $-127.72 | today $-2.18 | open 1 | rejected 440
+closed 48 | wins 10 | total pnl $-148.30 | today $-22.76 | open 0 | rejected 440
 
 ## Open
-- JESUS entry 0.000169 last 0.000132 (-22%)
 
 ## Last 15 closed
-- GRINCH stop_loss -47.3% $-9.46
 - USERZERO stop_loss -36.0% $-7.2
 - SGRINCH stop_loss -37.2% $-7.44
 - QPM stop_loss -47.5% $-9.51
@@ -21,3 +19,4 @@ closed 47 | wins 10 | total pnl $-127.72 | today $-2.18 | open 1 | rejected 440
 - SC stop_loss -48.0% $-9.6
 - PLEDGY stop_loss -62.5% $-12.5
 - thitcho stop_loss -61.2% $-12.25
+- JESUS rug_liq_drop -102.9% $-20.58

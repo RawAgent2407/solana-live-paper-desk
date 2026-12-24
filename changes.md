@@ -204,3 +204,6 @@ Recomputed from state.json: closed n=41, wins 8, net -$125.55 (matches ANALYST),
 
 ## 2026-12-23 ANALYST pass 27
 no change: n=41 closed (unchanged since pass 23; bot frozen by daily loss limit, day_pnl -$21.93, 0 open), net -$125.55, below pre-registered n>=45 threshold. params.json = {} unchanged; nothing to roll back.
+
+## 2026-12-24 ANALYST pass 28
+no change: n=43 closed (+2 since pass 27; bot resumed after UTC day rollover, 3 open), net -$113.02, below pre-registered n>=45 threshold. By exit: stop_loss 28 / -$234.88; take_profit 8 / +$216.34; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50. params.json = {} unchanged; nothing to roll back.

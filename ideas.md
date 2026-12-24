@@ -59,3 +59,6 @@ At n>=30: test whether stop-loss gap (ret below -30%) correlates with max_impact
 
 ## pass 27 idea
 Once n>=45: chronological split (fit first 2/3, validate last 1/3); test whether a single sl tightening (e.g. -0.30 -> -0.25) cuts stop_loss gap losses (27 trades, -$227) net of 4% cost on the validation third without lowering take_profit hits (7, +$196). Reject if validation net does not improve.
+
+## pass 28 idea
+Freeze resets at UTC rollover (confirmed: trades resumed 2026-12-24 00:02). At n>=45 run the pre-registered min_liq=22k single-key test (fit oldest 2/3, validate newest 1/3, 4% cost, with/without top 2 winners; 25k must not reverse). Note newest winner XMAS liq0=26.1k and loser GIVEMAS liq0=21.8k are consistent with it but are n=2, not evidence.

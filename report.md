@@ -1,10 +1,10 @@
-# Paper desk report (2026-12-24 00:52:36Z)
+# Paper desk report (2026-12-24 01:02:39Z)
 
-closed 44 | wins 10 | total pnl $-93.37 | today $+32.18 | open 2 | rejected 395
+closed 44 | wins 10 | total pnl $-93.37 | today $+32.18 | open 2 | rejected 396
 
 ## Open
-- SC entry 0.000119 last 0.000106 (-10%)
-- PLEDGY entry 0.000161 last 0.000173 (+7%)
+- SC entry 0.000119 last 9.45e-05 (-20%)
+- PLEDGY entry 0.000161 last 0.000169 (+4%)
 
 ## Last 15 closed
 - Grinch stop_loss -38.2% $-7.63

@@ -1,14 +1,16 @@
 # MANAGER
-Updated 2026-12-24 00:20 UTC / 2026-12-24 05:50 IST
+Updated 2026-12-24 03:20 UTC / 2026-12-24 08:50 IST
 
-VERDICT: LOSS (41 closed, threshold met). Paper net -$125.55 after costs; 8 wins / 33 losses = 19.5% win rate. Today (UTC) $0.00 so far (new day just started).
-ALIVE: YES. Last state commit 00:12Z (<30 min), report.md 00:12Z, trades.log last write 00:02Z; 0 ERROR lines. Daily-loss freeze cleared at UTC rollover; bot reopened 4 positions at 00:02Z (GIVEMAS -28%, SC -18%, XMAS +83%, PLEDGY -2% unrealized).
-PROBLEMS NEEDING USER: NONE
-PARAMS: params.json = {} (no ANALYST param change live; nothing to revert). Latest ANALYST entries (pass 26/27) are "no change", so no forward-P&L comparison applies.
+VERDICT: LOSS (46 closed, threshold met). Paper net -$115.47 after costs; 10 wins / 36 losses = 21.7% win rate. Today (UTC) +$10.07.
+ALIVE: YES. Last state commit 03:13Z, report.md 03:13Z (<30 min); 0 ERROR lines in trades.log (last event 02:43Z PLEDGY stop). 0 open positions, 421 rejected.
+PROBLEMS NEEDING USER: NONE (paper only; strategy is losing but no operational fault).
 
-Exit breakdown: stop_loss 27 / -$227.17; take_profit 7 / +$196.10; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50.
-Top rejections (state.killed, 388 total): liq gate 334, age 34, top1 holder 9, low volume 6, sell sim failed 5.
+Exit reasons: stop_loss 30 / -$256.98; take_profit 9 / +$235.99; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50.
+Top rejections (killed): liq filter ~364 (mostly "liq 0"), age 37, top1 holder 9, low volume 6, sell-sim failed 5.
+
 3 biggest leaks:
-1. Stop-loss fills: 27 trades, -$227.17 (avg -$8.41, ~-40% vs -30% target). Polling slippage past the stop; not tunable with allowed keys.
-2. Rug/liquidity-drop exits: 5 trades, -$98.98 (~full loss each). All passed the gate; no liq floor held up in validation.
-3. 19.5% win rate; profit rests on a few outliers (7 take-profits +$196; ex-top winner net -$176). No demonstrated edge; daily-loss freeze idles the bot for much of a session.
+1. Stop-losses: 30 trades, -$257, avg -$8.6; gross wins barely offset them at a 22% win rate.
+2. Rug liquidity drops: 5 trades, -$99 (~$20 each); all passed the gate, no liq floor bucket was safe.
+3. Stop slippage: recent stops fill at -47% to -62% (PLEDGY -62.5%) vs. intended stop, plus 4% cost per trade.
+
+CHANGES REVIEW: changes.md shows ANALYST passes 26-28 = "no change"; params.json = {} so nothing to revert. No param change has >=15 closed trades after it. Next ANALYST pre-registered split is due at n>=45 (now met, n=46).

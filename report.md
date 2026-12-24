@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-24 04:33:22Z)
+# Paper desk report (2026-12-24 04:43:24Z)
 
-closed 47 | wins 10 | total pnl $-127.72 | today $-2.18 | open 1 | rejected 435
+closed 47 | wins 10 | total pnl $-127.72 | today $-2.18 | open 1 | rejected 436
 
 ## Open
-- JESUS entry 0.000169 last 0.000275 (+63%)
+- JESUS entry 0.000169 last 0.000315 (+86%)
 
 ## Last 15 closed
 - GRINCH stop_loss -47.3% $-9.46

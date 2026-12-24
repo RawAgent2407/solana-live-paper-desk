@@ -4,7 +4,7 @@
    "mint": "G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump",
    "sym": "JESUS",
    "entry": 0.000169218,
-   "last": 0.0002753,
+   "last": 0.000315,
    "size": 20.0,
    "t": 1798085900.3401217,
    "ts": "2026-12-24T04:18:20.340125",
@@ -858,7 +858,8 @@
   "G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump": 1798085899.9784102,
   "88dJCtsYuGreUqhC4K4J3yZBhvNSwr1esHLkxZbhBAGS": 1798086050.5364287,
   "Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump": 1798086200.6841002,
-  "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH": 1798086200.684119
+  "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH": 1798086200.684119,
+  "5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump": 1798087404.6306274
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1295,7 +1296,8 @@
   "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": "low volume",
   "88dJCtsYuGreUqhC4K4J3yZBhvNSwr1esHLkxZbhBAGS": "liq 4790",
   "Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump": "age 6m",
-  "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH": "liq 0"
+  "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH": "liq 0",
+  "5ns2K3814GNu8wpGMiiUbTtsiA365wRnmGNzwrWSpump": "liq 10190"
  },
  "day": "2026-12-24",
  "day_pnl": -2.175234229971643

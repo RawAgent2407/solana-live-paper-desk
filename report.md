@@ -1,6 +1,6 @@
-# Paper desk report (2026-12-24 03:33:10Z)
+# Paper desk report (2026-12-24 03:43:12Z)
 
-closed 46 | wins 10 | total pnl $-115.47 | today $+10.07 | open 1 | rejected 422
+closed 46 | wins 10 | total pnl $-115.47 | today $+10.07 | open 1 | rejected 425
 
 ## Open
 - thitcho entry 0.000109 last 0.000137 (+26%)

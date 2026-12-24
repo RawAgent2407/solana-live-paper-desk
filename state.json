@@ -4,7 +4,7 @@
    "mint": "FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump",
    "sym": "thitcho",
    "entry": 0.000109038,
-   "last": 0.0001374,
+   "last": 0.0001372,
    "size": 20.0,
    "t": 1798082889.8768635,
    "ts": "2026-12-24T03:28:09.876866",
@@ -828,7 +828,10 @@
   "8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump": 1798081986.0917654,
   "JE6wRZbjTM5BYDZ35PHpFtyaGHSALLZEc6xMSX7Lpump": 1798081986.0917876,
   "FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump": 1798082889.5816355,
-  "8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump": 1798083040.0723379
+  "8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump": 1798083040.0723379,
+  "DoBWiJywoFR4Czo4JuRHjNF9dtpuxmfYXBn17acvpump": 1798083491.9579475,
+  "fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump": 1798083792.3194528,
+  "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump": 1798083792.3194654
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1252,7 +1255,10 @@
   "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": "age 6m",
   "8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump": "age 5m",
   "JE6wRZbjTM5BYDZ35PHpFtyaGHSALLZEc6xMSX7Lpump": "liq 0",
-  "8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump": "age 7m"
+  "8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump": "age 7m",
+  "DoBWiJywoFR4Czo4JuRHjNF9dtpuxmfYXBn17acvpump": "liq 0",
+  "fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump": "liq 8725",
+  "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump": "liq 14070"
  },
  "day": "2026-12-24",
  "day_pnl": 10.069950017721823

@@ -70,3 +70,5 @@ After >=15 closes under min_liq=22k: compare per-trade net of post-change closes
 Using only stored fields on the existing 48 closes, test whether stop_loss gap severity (ret+30, i.e. how far below -30%) correlates with liq0 (<22k vs >=22k) and hold duration (tx-ts). If gap is worse for short holds/low liq, propose max_impact or min_age_min as a second key, validated on the newer third only AFTER >=15 post-change closes. Pre-register: split by ts, 4% cost included, <=2 keys.
 
 - (pass 31) Once >=15 post-change closes exist, test on that fresh set only: net/trade vs -$2.72 baseline; if worse, revert min_liq to {}. Separately, test whether rug exits (6, -$119.56) correlate with top10 holder share or buy_ratio at entry (fields on closed trades if logged) — candidate for max_top10 on a held-out split.
+
+- (pass 32) Fresh-data gate only: when post-change closes >=15, compute net/trade vs -$2.72 baseline and the stop_loss gap (ret+30) split by liq0 <22k / >=22k; no analysis on the existing 48 until then.

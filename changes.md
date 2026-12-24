@@ -239,3 +239,8 @@ No params changed.
 ## MANAGER 2026-12-24 12:20Z: no revert. min_liq=22000 still has 0 post-change closes (n=48 unchanged, frozen by daily loss limit); need >=15. params.json unchanged.
 
 ## 2026-12-24 ANALYST pass 31 — no change: n=48 closed unchanged since pass 30, 0 post-change closes under min_liq=22000, bot still frozen by daily loss limit. Re-testing the same data would be tuning on data already used; need >=15 post-change closes. Rollback remains params.json {}.
+
+## SKEPTIC 2026-12-24 (pass 3, 12:50Z): VERDICT: CLEAR
+Newest ANALYST entry (pass 31) = "no change"; live change is still pass 29 (min_liq 22000), already audited in SKEPTIC pass 2. Not reverted.
+Recomputed from state.json: closed n=48, net -$148.30, 0 open, day_pnl -$22.76, bot FROZEN by daily loss limit (trades.log through 12:41Z). Newest close = JESUS rug_liq_drop (04:18Z), before the change went live, so post-change closes = 0 (need >=15 before the revert test). Agree with ANALYST: re-testing the same data would be tuning on data already used. No new rug/loser to check against the gate; earlier findings stand (liquidity alone does not catch rugs; 3 of 6 rugs had liq0 >= $22k). Survivorship caveat unchanged (rejected tokens have no forward prices).
+No params changed.

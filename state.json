@@ -4,7 +4,7 @@
    "mint": "3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump",
    "sym": "GIVEMAS",
    "entry": 0.00012189,
-   "last": 8.828e-05,
+   "last": 0.0001222,
    "size": 20.0,
    "t": 1798070542.575395,
    "ts": "2026-12-24T00:02:22.575399",
@@ -15,7 +15,7 @@
    "mint": "5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump",
    "sym": "SC",
    "entry": 0.00011872799999999999,
-   "last": 9.713e-05,
+   "last": 0.0001297,
    "size": 20.0,
    "t": 1798070542.826,
    "ts": "2026-12-24T00:02:22.826003",
@@ -23,21 +23,10 @@
    "pair": "BUcKnrRcmUqE88Gaj9gMCeuZihq9WnhCWAt3cQA1cq5m"
   },
   {
-   "mint": "8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump",
-   "sym": "XMAS",
-   "entry": 0.000163608,
-   "last": 0.0002988,
-   "size": 20.0,
-   "t": 1798070543.0723133,
-   "ts": "2026-12-24T00:02:23.072317",
-   "liq0": 26098.5,
-   "pair": "8CuDaYokkLv6gGYt6G1j5DpieXHNezyTx566WQNnTnuH"
-  },
-  {
    "mint": "E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ",
    "sym": "PLEDGY",
    "entry": 0.000161466,
-   "last": 0.0001577,
+   "last": 0.0001635,
    "size": 20.0,
    "t": 1798070543.2445865,
    "ts": "2026-12-24T00:02:23.244591",
@@ -701,11 +690,25 @@
    "pnl": -10.2,
    "ret": -51.0,
    "tx": "2026-12-23T02:20:58.784633"
+  },
+  {
+   "mint": "8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump",
+   "sym": "XMAS",
+   "entry": 0.000163608,
+   "last": 0.0003357,
+   "size": 20.0,
+   "t": 1798070543.0723133,
+   "ts": "2026-12-24T00:02:23.072317",
+   "liq0": 26098.5,
+   "pair": "8CuDaYokkLv6gGYt6G1j5DpieXHNezyTx566WQNnTnuH",
+   "exit": 0.0003357,
+   "why": "take_profit",
+   "pnl": 20.24,
+   "ret": 101.2,
+   "tx": "2026-12-24T00:17:27.307184"
   }
  ],
  "seen": {
-  "4yY9TZCLBxYzFH61sxetJQEeN9ncE7ynbNT1LnEWpump": 1797985230.3329222,
-  "2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": 1797985230.3329432,
   "DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS": 1797985682.860559,
   "8KacjbxvutoKAv6x2rFwsK4nUDWUY1VpeA6KjV4apump": 1797985682.8605802,
   "HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump": 1797991554.5667658,
@@ -1158,5 +1161,5 @@
   "GZjEvTYqkYjCEHqFiv4qRkq35GxnMBhYTx4FALhfkzHn": "liq 10838"
  },
  "day": "2026-12-24",
- "day_pnl": 0.0
+ "day_pnl": 20.23711309960393
 }

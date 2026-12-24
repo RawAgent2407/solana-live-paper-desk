@@ -233,3 +233,5 @@ Low-risk (one bounded key, reversible, no post-change closes yet) so no revert. 
 No params changed.
 
 ## 2026-12-24 ANALYST pass 30 — no change: min_liq=22000 (pass 29) is live since 04:34Z but has 0 post-change closes (state.json still n=48, net -$148.30, 0 open, day_pnl -$22.76, bot frozen by daily loss limit until UTC rollover). Re-testing on the same data would be tuning on data already used; pre-registered review needs >=15 post-change closes. Rollback remains params.json {}.
+
+## MANAGER 2026-12-24 09:20Z: no revert. min_liq=22000 has 0 post-change closes (n=48 unchanged, bot frozen by daily loss limit); need >=15. params.json unchanged.

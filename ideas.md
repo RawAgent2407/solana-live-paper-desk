@@ -62,3 +62,6 @@ Once n>=45: chronological split (fit first 2/3, validate last 1/3); test whether
 
 ## pass 28 idea
 Freeze resets at UTC rollover (confirmed: trades resumed 2026-12-24 00:02). At n>=45 run the pre-registered min_liq=22k single-key test (fit oldest 2/3, validate newest 1/3, 4% cost, with/without top 2 winners; 25k must not reverse). Note newest winner XMAS liq0=26.1k and loser GIVEMAS liq0=21.8k are consistent with it but are n=2, not evidence.
+
+## pass 29 idea
+After >=15 closes under min_liq=22k: compare per-trade net of post-change closes vs pre-change baseline (-$2.72/trade on n=47) and check whether rugs still occur with liq0 >= 22k. Revert to {} if worse. Separately test (on stored fields only) whether stop_loss gap (ret+0.30) correlates with liq0 or age to justify a second key (min_age_min or max_impact).

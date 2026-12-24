@@ -4,7 +4,7 @@
    "mint": "E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ",
    "sym": "PLEDGY",
    "entry": 0.000161466,
-   "last": 0.0001994,
+   "last": 0.0001817,
    "size": 20.0,
    "t": 1798070543.2445865,
    "ts": "2026-12-24T00:02:23.244591",
@@ -804,7 +804,9 @@
   "9FhuiaBi31Az11cML9dmSjevgTE69pZ7wC4xuoeMpump": 1798074159.3344715,
   "9DHDa352gxsKVkEXLRspWJnSjX3dQE2DLqVcZfcTA8wQ": 1798074310.8543181,
   "56F6n6JazRvrMt81qjn6d8yDGBiV6rwsWhTMc2r7pump": 1798074310.8543293,
-  "5ax5qwZbhNnsfvR2HgaULJWssXjxUddfQitWy1tDpump": 1798074611.2591205
+  "5ax5qwZbhNnsfvR2HgaULJWssXjxUddfQitWy1tDpump": 1798074611.2591205,
+  "2oDo36eCTkvgseumFvaxhJJyLzMxbw49bhhNTxNsETCH": 1798074913.039038,
+  "AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump": 1798075213.4520838
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1205,7 +1207,9 @@
   "9FhuiaBi31Az11cML9dmSjevgTE69pZ7wC4xuoeMpump": "liq 0",
   "9DHDa352gxsKVkEXLRspWJnSjX3dQE2DLqVcZfcTA8wQ": "liq 12690",
   "56F6n6JazRvrMt81qjn6d8yDGBiV6rwsWhTMc2r7pump": "liq 0",
-  "5ax5qwZbhNnsfvR2HgaULJWssXjxUddfQitWy1tDpump": "liq 0"
+  "5ax5qwZbhNnsfvR2HgaULJWssXjxUddfQitWy1tDpump": "liq 0",
+  "2oDo36eCTkvgseumFvaxhJJyLzMxbw49bhhNTxNsETCH": "liq 8141",
+  "AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump": "liq 0"
  },
  "day": "2026-12-24",
  "day_pnl": 22.57346654751757

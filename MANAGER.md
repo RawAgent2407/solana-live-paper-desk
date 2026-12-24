@@ -1,9 +1,9 @@
 # MANAGER
-Updated 2026-12-24 18:20 UTC / 2026-12-24 23:50 IST
+Updated 2026-12-24 21:20 UTC / 2026-12-25 02:50 IST
 
 VERDICT: LOSS (48 closed, threshold of 30 met). Paper net -$148.30 after 4% costs; 10 wins / 38 losses = 20.8% win rate. Today (UTC) -$22.76.
-ALIVE: NO / STALE. Last data commit, trades.log line and report.md = 17:17-17:20Z; now 18:20Z = ~60 min with no update (limit 30 min). 0 ERROR lines. Before that the bot was FROZEN by the daily loss limit (day_pnl -$22.76, 0 open, no new closes since 04:18Z).
-PROBLEMS NEEDING USER: Bot stopped writing ~17:20Z. The Actions loop (hourly keeper cron at :23, 335-min job) may have died, been cancelled, or is queued. Check the Actions tab for paper-desk and re-run via workflow_dispatch if no run is active; also check data/STOP does not exist.
+ALIVE: YES (loop running, but idle). state/trades.log/report.md updated 21:15Z (<30 min). 0 ERROR lines. Bot is FROZEN by daily loss limit (day_pnl -$22.76, 0 open); no new close since 05:41Z. Resumes at UTC rollover (00:00Z). The 18:20Z stall (~60 min) recovered by itself.
+PROBLEMS NEEDING USER: NONE (the earlier stall resolved; the freeze is a designed safety limit).
 
 Closed stats (from state.json)
 - By exit: stop_loss 31 / -$269.23; take_profit 9 / +$235.99; rug_liq_drop 6 / -$119.56; time_stop 2 / +$4.50.
@@ -17,4 +17,4 @@ Params / ANALYST review
 3 biggest leaks
 1. stop_loss: 31 trades / -$269.23. Fills gap past the stop (-35..-66%) from polling slippage.
 2. rug_liq_drop: 6 trades / -$119.56. All passed the gate; half had liq0 >= $22k, so the liq floor misses them.
-3. Win rate 20.8%: take_profit +$236 cannot cover ~$389 of stop+rug losses; the daily-loss freeze idles the bot for the rest of each day, so data accrues slowly (now also stalled).
+3. Win rate 20.8%: take_profit +$236 cannot cover ~$389 of stop+rug losses; the daily-loss freeze idles the bot most of each day, so data accrues slowly.

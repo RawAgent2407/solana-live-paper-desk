@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-24 03:53:14Z)
+# Paper desk report (2026-12-24 04:03:16Z)
 
-closed 46 | wins 10 | total pnl $-115.47 | today $+10.07 | open 1 | rejected 426
+closed 46 | wins 10 | total pnl $-115.47 | today $+10.07 | open 1 | rejected 428
 
 ## Open
-- thitcho entry 0.000109 last 0.000139 (+27%)
+- thitcho entry 0.000109 last 0.000162 (+48%)
 
 ## Last 15 closed
 - KESTREL stop_loss -38.0% $-7.59

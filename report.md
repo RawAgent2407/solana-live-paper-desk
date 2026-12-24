@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-24 02:32:58Z)
+# Paper desk report (2026-12-24 02:43:00Z)
 
-closed 45 | wins 10 | total pnl $-102.97 | today $+22.57 | open 1 | rejected 414
+closed 46 | wins 10 | total pnl $-115.47 | today $+10.07 | open 0 | rejected 416
 
 ## Open
-- PLEDGY entry 0.000161 last 0.000133 (-17%)
 
 ## Last 15 closed
-- PURRLO rug_liq_drop -103.0% $-20.6
 - KESTREL stop_loss -38.0% $-7.59
 - GRINCH stop_loss -47.3% $-9.46
 - USERZERO stop_loss -36.0% $-7.2
@@ -21,3 +19,4 @@ closed 45 | wins 10 | total pnl $-102.97 | today $+22.57 | open 1 | rejected 414
 - GIVEMAS stop_loss -38.5% $-7.71
 - BRO take_profit +98.2% $+19.65
 - SC stop_loss -48.0% $-9.6
+- PLEDGY stop_loss -62.5% $-12.5

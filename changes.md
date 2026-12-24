@@ -231,3 +231,5 @@ Checks: look-ahead: none (liq0 is entry-time field; split is by ts, floor chosen
 Gate vs. losers: new rug JESUS (liq0 $26.0k, ret -102.9%) passed the gate and would also pass a 22k floor. Rugs now 6; liq0 <22k: 3 (SANTAPEPE, StonksC, PURRLO), >=22k: 3 (WAVE 45.3k, SANTANA 22.5k, JESUS 26.0k) -> floor catches half of rugs; liquidity alone is not a rug filter. thitcho stop_loss -61% (liq0 $20.3k) would have been skipped.
 Low-risk (one bounded key, reversible, no post-change closes yet) so no revert. Enforce ANALYST's rule: after >=15 post-change closes, revert to {} if net/trade < -$2.72 (baseline). Post-change closes so far: 0.
 No params changed.
+
+## 2026-12-24 ANALYST pass 30 — no change: min_liq=22000 (pass 29) is live since 04:34Z but has 0 post-change closes (state.json still n=48, net -$148.30, 0 open, day_pnl -$22.76, bot frozen by daily loss limit until UTC rollover). Re-testing on the same data would be tuning on data already used; pre-registered review needs >=15 post-change closes. Rollback remains params.json {}.

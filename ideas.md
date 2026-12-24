@@ -65,3 +65,6 @@ Freeze resets at UTC rollover (confirmed: trades resumed 2026-12-24 00:02). At n
 
 ## pass 29 idea
 After >=15 closes under min_liq=22k: compare per-trade net of post-change closes vs pre-change baseline (-$2.72/trade on n=47) and check whether rugs still occur with liq0 >= 22k. Revert to {} if worse. Separately test (on stored fields only) whether stop_loss gap (ret+0.30) correlates with liq0 or age to justify a second key (min_age_min or max_impact).
+
+## pass 30 idea
+Using only stored fields on the existing 48 closes, test whether stop_loss gap severity (ret+30, i.e. how far below -30%) correlates with liq0 (<22k vs >=22k) and hold duration (tx-ts). If gap is worse for short holds/low liq, propose max_impact or min_age_min as a second key, validated on the newer third only AFTER >=15 post-change closes. Pre-register: split by ts, 4% cost included, <=2 keys.

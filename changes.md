@@ -248,3 +248,5 @@ No params changed.
 ## MANAGER 2026-12-24 15:20Z: no revert. min_liq=22000 still has 0 post-change closes (n=48 unchanged, frozen by daily loss limit); need >=15. params.json unchanged.
 
 ## 2026-12-24 ANALYST pass 32 — no change: n=48 closed unchanged, 0 post-change closes under min_liq=22000, bot still frozen by daily loss limit (state day_pnl -$22.76). Need >=15 post-change closes; re-testing same data would be tuning on data already used. Rollback remains params.json {}.
+
+## MANAGER 2026-12-24 18:20Z: no revert. min_liq=22000 has 0 post-change closes (n=48); need >=15. params.json unchanged. NOTE: bot data stale ~60 min (last update 17:20Z).

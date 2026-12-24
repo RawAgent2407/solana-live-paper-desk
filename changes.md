@@ -207,3 +207,10 @@ no change: n=41 closed (unchanged since pass 23; bot frozen by daily loss limit,
 
 ## 2026-12-24 ANALYST pass 28
 no change: n=43 closed (+2 since pass 27; bot resumed after UTC day rollover, 3 open), net -$113.02, below pre-registered n>=45 threshold. By exit: stop_loss 28 / -$234.88; take_profit 8 / +$216.34; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50. params.json = {} unchanged; nothing to roll back.
+
+## SKEPTIC 2026-12-24: VERDICT: CLEAR
+Newest ANALYST entry (pass 28) = "no change"; params.json = {} so nothing live, nothing to revert.
+
+Recomputed from state.json: closed n=44 (ANALYST audited n=43; +1 close BRO take_profit +$19.65 after it). Dropping BRO reproduces ANALYST exactly: n=43, net -$113.02. Current n=44, wins 10, net -$93.37, 2 open, day_pnl +$32.18, seen=62, killed=391. By exit: stop_loss 28 / -$234.88; take_profit 9 / +$235.99; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50 (stop_loss/rug/time match ANALYST). n<45 so pre-registered criteria still unmet: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (4% cost included in pnl). Excluding top winner net = -$143.96 (still losing). Survivorship: rejected tokens (killed=391) have no forward prices -> gate precision unmeasurable.
+Gate vs. losers: no new rug since PURRLO; all 5 rugs (WAVE $45.3k, SANTAPEPE $20.9k, SANTANA $22.5k, StonksC $16.9k, PURRLO $21.4k liq0) passed the gate. liq0 buckets: <$30k 34 trades / -$35.65; $30-50k 8 / -$40.22; >=$50k 2 / -$17.50 -> no bucket safe, no floor supported. Last 3 closes: GIVEMAS stop_loss -38.5% (liq0 $21.8k), XMAS +101.2% (liq0 $26.1k), BRO +98.2% (liq0 $16.1k): the two newest winners sit at low liq0, again arguing against a floor. Flag for ANALYST: at n>=45 run the pre-registered split.
+No params changed.

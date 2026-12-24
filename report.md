@@ -1,8 +1,12 @@
-# Paper desk report (2026-12-23 23:52:20Z)
+# Paper desk report (2026-12-24 00:02:23Z)
 
-closed 41 | wins 8 | total pnl $-125.55 | today $-21.93 | open 0 | rejected 350
+closed 41 | wins 8 | total pnl $-125.55 | today $+0.00 | open 4 | rejected 385
 
 ## Open
+- GIVEMAS entry 0.000122 last 0.00012 (-2%)
+- SC entry 0.000119 last 0.000116 (-2%)
+- XMAS entry 0.000164 last 0.00016 (-2%)
+- PLEDGY entry 0.000161 last 0.000158 (-2%)
 
 ## Last 15 closed
 - CLANKER time_stop +27.3% $+5.46

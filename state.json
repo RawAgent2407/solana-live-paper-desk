@@ -1,5 +1,17 @@
 {
- "open": [],
+ "open": [
+  {
+   "mint": "G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump",
+   "sym": "JESUS",
+   "entry": 0.000169218,
+   "last": 0.0002477,
+   "size": 20.0,
+   "t": 1798085900.3401217,
+   "ts": "2026-12-24T04:18:20.340125",
+   "liq0": 26042.38,
+   "pair": "Fa2tGPebAx924cqfF8djgAwBgtgeVJbQuys6xygqJvF1"
+  }
+ ],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -841,7 +853,12 @@
   "6tpaSFHDGvJMi9z2tvwQLwXRy1S88KEjkBayAuJWpump": 1798084996.3743713,
   "6CkoQJ7BQgs7yhoZ44Q1ALWyvveoUPTLX1gMDBQnpump": 1798085147.9162729,
   "HdN2DCGJkmTxM9Joeg35HpQTEbPgKUDfNeupnWiGBAGS": 1798085298.0611145,
-  "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": 1798085598.3436043
+  "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": 1798085598.3436043,
+  "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": 1798085899.9783938,
+  "G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump": 1798085899.9784102,
+  "88dJCtsYuGreUqhC4K4J3yZBhvNSwr1esHLkxZbhBAGS": 1798086050.5364287,
+  "Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump": 1798086200.6841002,
+  "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH": 1798086200.684119
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1274,7 +1291,11 @@
   "6tpaSFHDGvJMi9z2tvwQLwXRy1S88KEjkBayAuJWpump": "liq 6303",
   "6CkoQJ7BQgs7yhoZ44Q1ALWyvveoUPTLX1gMDBQnpump": "liq 0",
   "HdN2DCGJkmTxM9Joeg35HpQTEbPgKUDfNeupnWiGBAGS": "liq 0",
-  "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": "buy ratio"
+  "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": "buy ratio",
+  "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": "low volume",
+  "88dJCtsYuGreUqhC4K4J3yZBhvNSwr1esHLkxZbhBAGS": "liq 4790",
+  "Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump": "age 6m",
+  "BKFMsP97T1BtUAHHW6VRtHdzNiDW6jPUhg67ebLbETCH": "liq 0"
  },
  "day": "2026-12-24",
  "day_pnl": -2.175234229971643

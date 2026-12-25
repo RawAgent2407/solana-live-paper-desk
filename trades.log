@@ -2288,3 +2288,6 @@
 2026-12-25 00:01:18Z ENTER CEPE 3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump @ 0.000122 ok top1=1.4% top10=13.9% impact=1.55%
 2026-12-25 00:01:19Z ENTER SA 7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump @ 0.0003886 ok top1=0.7% top10=6.9% impact=2.06%
 2026-12-25 00:13:51Z EXIT CEPE stop_loss -43.0% pnl $-8.61
+2026-12-25 01:39:26Z EXIT SA rug_liq_drop -103.2% pnl $-20.65
+2026-12-25 01:39:26Z FROZEN daily loss limit
+2026-12-25 01:41:56Z FROZEN daily loss limit

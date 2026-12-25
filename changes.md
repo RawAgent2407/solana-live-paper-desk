@@ -292,3 +292,5 @@ No params changed.
 ## SKEPTIC 2026-12-25 (pass 7, 12:50Z): VERDICT: CLEAR
 Newest ANALYST entry = pass 37 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
 Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open, day_pnl -$29.26, bot FROZEN by daily loss limit (trades.log through 12:03Z). No new closes since pass 6 (newest SA rug_liq_drop, tx 01:39Z). Post-change closes = 2 (need >=15). No new losers to check; earlier gate findings stand (22k floor catches 3 of 7 rugs; liquidity alone is not a rug filter). Survivorship caveat unchanged. No params changed.
+
+## MANAGER 2026-12-25 15:20Z: no revert. min_liq=22000 has 2 post-change closes (n=50, net -$177.56); need >=15. params.json unchanged. Bot alive (15:12Z), frozen by daily loss limit.

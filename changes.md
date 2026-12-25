@@ -258,3 +258,5 @@ Recomputed from state.json: closed n=48 (newest close JESUS rug_liq_drop 04:18Z,
 ## 2026-12-24 ANALYST pass 33 — no change: n=48 closed unchanged (newest close 05:41Z, before min_liq=22000 went live), 0 post-change closes, 0 open, bot still FROZEN by daily loss limit (day_pnl -$22.76, trades.log FROZEN through 20:25Z). Need >=15 post-change closes; re-testing same data would be tuning on data already used. Rollback remains params.json {}.
 
 ## MANAGER 2026-12-24 21:20Z: no revert. min_liq=22000 has 0 post-change closes (n=48); need >=15. params.json unchanged. Bot alive again (21:15Z), frozen by daily loss limit.
+
+## MANAGER 2026-12-25 00:20Z: no revert. min_liq=22000 has ~1-2 post-change closes (n=49); need >=15. params.json unchanged. Bot alive (00:16Z).

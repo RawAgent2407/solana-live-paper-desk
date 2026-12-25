@@ -81,3 +81,5 @@ Using only stored fields on the existing 48 closes, test whether stop_loss gap s
 - (pass 36) Same gate (>=15 post-change closes). Testable on fresh set: rug_liq_drop = 7 trades/-$140.21 (79% of loss); compare rug rate for tokens with age <X h (use max_age_h/min_age_min one key only) once age at entry is logged. Pre-register before looking.
 
 - (pass 37) Same gate (>=15 post-change closes). Pre-register: on fresh closes, compare mean pnl of trades with liq0 in [22k,30k) vs >=30k (cost-included); only act if validate-half net improves and n>=30 total fresh+old split chronologically.
+
+- (pass 38) Bot is frozen by daily loss limit with no new closes; check whether day rollover resumes trading. Once >=15 post-change closes exist, pre-register: compare rug_liq_drop rate (rugs/closes) before vs after min_liq=22000, cost-included; revert only if post-change net per trade is worse AND n>=15.

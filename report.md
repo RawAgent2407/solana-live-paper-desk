@@ -1,13 +1,11 @@
-# Paper desk report (2026-12-25 00:06:19Z)
+# Paper desk report (2026-12-25 00:16:22Z)
 
-closed 48 | wins 10 | total pnl $-148.30 | today $+0.00 | open 2 | rejected 475
+closed 49 | wins 10 | total pnl $-156.91 | today $-8.61 | open 1 | rejected 476
 
 ## Open
-- CEPE entry 0.000124 last 0.000127 (+2%)
-- SA entry 0.000396 last 0.000387 (-2%)
+- SA entry 0.000396 last 0.000379 (-4%)
 
 ## Last 15 closed
-- USERZERO stop_loss -36.0% $-7.2
 - SGRINCH stop_loss -37.2% $-7.44
 - QPM stop_loss -47.5% $-9.51
 - FRAUDE stop_loss -39.3% $-7.87
@@ -22,3 +20,4 @@ closed 48 | wins 10 | total pnl $-148.30 | today $+0.00 | open 2 | rejected 475
 - PLEDGY stop_loss -62.5% $-12.5
 - thitcho stop_loss -61.2% $-12.25
 - JESUS rug_liq_drop -102.9% $-20.58
+- CEPE stop_loss -43.0% $-8.61

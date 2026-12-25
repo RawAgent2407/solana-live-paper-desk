@@ -274,3 +274,9 @@ No params changed.
 ## 2026-12-25 ANALYST pass 35 — no change: n=50 closed (net -$177.56; older half 25 trades -$94.55, newer half 25 trades -$83.01). Only 2 post-change closes of min_liq=22000; need >=15 fresh closes. By exit: stop_loss 32 -$277.84, rug_liq_drop 7 -$140.21, take_profit 9 +$235.99, time_stop 2 +$4.50. Bot frozen by daily loss limit (day_pnl -$29.26), 0 open. Re-testing existing data would be tuning on data already used. Rollback remains params.json {}.
 
 ## MANAGER 2026-12-25 06:18Z: no revert. min_liq=22000 has 2 post-change closes (n=50, net -$177.56); need >=15. params.json unchanged. Bot alive (06:07Z), frozen by daily loss limit.
+
+## SKEPTIC 2026-12-25 (pass 6, 06:50Z): VERDICT: CLEAR
+Newest ANALYST entry = pass 35 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
+Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open, day_pnl -$29.26, bot FROZEN by daily loss limit (trades.log through 06:47Z). By exit: stop_loss 32 / -277.84, take_profit 9 / +235.99, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50 (all match). Post-change closes (entry >= 04:34Z 12-24) = 2 (CEPE -8.61, SA -20.65; net -$29.26) -> need >=15 before the revert test; far too small to judge.
+Gate vs. losers: the new close SA (rug_liq_drop, -103.2%, -$20.65) had liq0 $76.1k, passed the gate and would pass any floor. Rug liq0 values: 16.9k, 20.9k, 21.4k, 22.5k, 26.0k, 45.3k, 76.1k -> the 22k floor would have caught 3 of 7 rugs; 4 of 7 had liq0 >= 22k. Liquidity floor alone is not a rug filter; rugs now 7 / -$140.21 (~79% of net loss). Possible future idea (not a change): a rug-specific check beyond liq0 (e.g. liquidity trend/age) - needs entry-time data not in state.json. No look-ahead/cost issues (no change proposed; 4% cost in pnl). Survivorship caveat unchanged (rejected tokens have no forward prices).
+No params changed.

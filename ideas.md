@@ -73,3 +73,5 @@ Using only stored fields on the existing 48 closes, test whether stop_loss gap s
 
 - (pass 32) Fresh-data gate only: when post-change closes >=15, compute net/trade vs -$2.72 baseline and the stop_loss gap (ret+30) split by liq0 <22k / >=22k; no analysis on the existing 48 until then.
 - (pass 33) Unchanged gate: do nothing until >=15 post-change closes. Then, pre-registered on that fresh set: net/trade (4% cost) vs -$2.72 baseline; revert min_liq to {} if worse. Also flag to human: daily-loss freeze means no new data accrues until the next UTC day rolls state.day; verify the bot unfreezes.
+
+- (pass 34) Same gate: wait for >=15 post-change closes. Observation to test then: CEPE stop_loss exited -43% (13pts gap below -30% sl) with liq0 just above gate; check if stop-loss gap (ret+30) is larger for liq0 in [22k,30k) vs >=30k on the fresh set.

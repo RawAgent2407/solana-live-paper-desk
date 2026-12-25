@@ -1,8 +1,10 @@
-# Paper desk report (2026-12-24 23:56:16Z)
+# Paper desk report (2026-12-25 00:06:19Z)
 
-closed 48 | wins 10 | total pnl $-148.30 | today $-22.76 | open 0 | rejected 440
+closed 48 | wins 10 | total pnl $-148.30 | today $+0.00 | open 2 | rejected 475
 
 ## Open
+- CEPE entry 0.000124 last 0.000127 (+2%)
+- SA entry 0.000396 last 0.000387 (-2%)
 
 ## Last 15 closed
 - USERZERO stop_loss -36.0% $-7.2

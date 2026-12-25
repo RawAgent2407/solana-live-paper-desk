@@ -284,3 +284,5 @@ No params changed.
 ## 2026-12-25 ANALYST pass 36 — no change: n=50 closed (net -$177.56), identical to pass 35; 0 new closes (newest tx 01:39Z), 0 open, bot frozen by daily loss limit (day_pnl -$29.26). Only 2 post-change closes of min_liq=22000; need >=15. Re-testing same data would be tuning on data already used. Rollback remains params.json {}.
 
 ## MANAGER 2026-12-25 09:18Z: no revert. min_liq=22000 has 2 post-change closes (n=50, net -$177.56); need >=15. params.json unchanged. Bot alive (09:18Z), frozen by daily loss limit.
+
+## MANAGER 2026-12-25 12:20Z: no revert. min_liq=22000 has 2 post-change closes (n=50, net -$177.56); need >=15. params.json unchanged. Bot alive (12:03Z), frozen by daily loss limit.

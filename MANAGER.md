@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2026-12-25 15:20 UTC / 2026-12-25 20:50 IST
+Updated 2026-12-25 18:20 UTC / 2026-12-25 23:50 IST
 
 VERDICT: LOSS (50 closed, threshold of 30 met). Paper net -$177.56 after 4% costs; 10 wins / 40 losses = 20.0% win rate. Today (UTC) -$29.26.
-ALIVE: YES. trades.log/state/report last written 15:12Z (<30 min). 0 ERROR lines. Bot is FROZEN by the daily loss limit (day_pnl -$29.26), 0 open positions, no new closes since 01:39Z.
+ALIVE: YES. trades.log/state/report last written 18:13Z (<30 min). 0 ERROR lines. Bot is FROZEN by the daily loss limit (day_pnl -$29.26), 0 open positions, no new closes since 01:39Z.
 PROBLEMS NEEDING USER: NONE.
 
 Closed stats (from state.json, unchanged since last pass)

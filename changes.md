@@ -268,3 +268,5 @@ Newest ANALYST entry = pass 34 ("no change"); live change remains pass 29 (min_l
 Recomputed from state.json: closed n=49, net -$156.91 (matches ANALYST), 1 open (SA, liq0 $76.1k), day_pnl -$8.61. Newest close CEPE stop_loss -43.0% -$8.61 (liq0 $22.4k, passes the 22k floor; entered 00:01Z, after the change). Post-change closes = 1 (JESUS -$20.58 has a tx stamp near the go-live time but its entry predates the change; ANALYST counts 1) -> need >=15 before the revert test; sample far too small to judge. No look-ahead/cherry-picking/cost issues possible with no change proposed (4% cost included in pnl).
 Gate vs. losers: CEPE is an ordinary stop_loss gap fill, not a rug (no liquidity-drop exit); liq0 $22.4k sits just above the floor, consistent with earlier finding that liquidity alone does not filter losers. Rugs unchanged at 6. Survivorship caveat unchanged (rejected tokens have no forward prices).
 No params changed.
+
+## MANAGER 2026-12-25 03:20Z: no revert. min_liq=22000 has 2 post-change closes (n=50, net -$177.56); need >=15. params.json unchanged. Bot alive (03:12Z), frozen by daily loss limit.

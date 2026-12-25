@@ -7,7 +7,7 @@ PROBLEMS NEEDING USER: NONE.
 
 Closed stats (from state.json, unchanged since last pass)
 - By exit: stop_loss 32 / -$277.84; take_profit 9 / +$235.99; rug_liq_drop 7 / -$140.21; time_stop 2 / +$4.50.
-- Seen 54 tokens today, 492 rejected. Rejections: "liq <N>" ~460 (liq 0 = 233), age ~25, low volume 7, sell sim failed 5, top1 holder 8.
+- Seen 54 tokens today, 492 rejected. Rejections: "liq <N>" 424 (liq 0 = 233), age 45, top1 holder 10, low volume 7, sell sim failed 5.
 
 Params / ANALYST review
 - params.json = {"min_liq": 22000} (ANALYST pass 29). Post-change closes = 2 (CEPE -$8.61, SA -$20.65 rug); need >=15. No revert; params unchanged.

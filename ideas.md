@@ -77,3 +77,5 @@ Using only stored fields on the existing 48 closes, test whether stop_loss gap s
 - (pass 34) Same gate: wait for >=15 post-change closes. Observation to test then: CEPE stop_loss exited -43% (13pts gap below -30% sl) with liq0 just above gate; check if stop-loss gap (ret+30) is larger for liq0 in [22k,30k) vs >=30k on the fresh set.
 
 - (pass 35) Same gate (>=15 post-change closes). On that fresh set, test pre-registered: does a looser sl (e.g. -25%) reduce stop_loss gap loss (32 stops = -$277.84 on old data, avg -$8.68) vs missed recoveries? Only evaluate on fresh closes, 1 key at a time.
+
+- (pass 36) Same gate (>=15 post-change closes). Testable on fresh set: rug_liq_drop = 7 trades/-$140.21 (79% of loss); compare rug rate for tokens with age <X h (use max_age_h/min_age_min one key only) once age at entry is logged. Pre-register before looking.

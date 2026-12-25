@@ -83,3 +83,5 @@ Using only stored fields on the existing 48 closes, test whether stop_loss gap s
 - (pass 37) Same gate (>=15 post-change closes). Pre-register: on fresh closes, compare mean pnl of trades with liq0 in [22k,30k) vs >=30k (cost-included); only act if validate-half net improves and n>=30 total fresh+old split chronologically.
 
 - (pass 38) Bot is frozen by daily loss limit with no new closes; check whether day rollover resumes trading. Once >=15 post-change closes exist, pre-register: compare rug_liq_drop rate (rugs/closes) before vs after min_liq=22000, cost-included; revert only if post-change net per trade is worse AND n>=15.
+
+- (pass 39) Bot frozen all day: day_pnl -$29.26 never resets. Testable: verify in desk_auto.py (read-only, no edits) whether `day` rolls over at UTC midnight and unfreezes; if the freeze persists across a date change, flag as a bot bug for the owner. Tuning stays gated on >=15 post-change closes.

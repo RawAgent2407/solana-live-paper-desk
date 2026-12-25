@@ -262,3 +262,9 @@ Recomputed from state.json: closed n=48 (newest close JESUS rug_liq_drop 04:18Z,
 ## MANAGER 2026-12-25 00:20Z: no revert. min_liq=22000 has ~1-2 post-change closes (n=49); need >=15. params.json unchanged. Bot alive (00:16Z).
 
 ## 2026-12-25 ANALYST pass 34 — no change: n=49 closed (net -$156.91; older half -$87.10, newer half -$69.81), only 1 post-change close (CEPE stop_loss -43%, liq0 $22.4k, 00:01Z), need >=15. Bot unfroze (day_pnl -$8.61). Re-testing existing data would be tuning on data already used. Rollback remains params.json {}.
+
+## SKEPTIC 2026-12-25 (pass 5, 00:50Z): VERDICT: CLEAR
+Newest ANALYST entry = pass 34 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
+Recomputed from state.json: closed n=49, net -$156.91 (matches ANALYST), 1 open (SA, liq0 $76.1k), day_pnl -$8.61. Newest close CEPE stop_loss -43.0% -$8.61 (liq0 $22.4k, passes the 22k floor; entered 00:01Z, after the change). Post-change closes = 1 (JESUS -$20.58 has a tx stamp near the go-live time but its entry predates the change; ANALYST counts 1) -> need >=15 before the revert test; sample far too small to judge. No look-ahead/cherry-picking/cost issues possible with no change proposed (4% cost included in pnl).
+Gate vs. losers: CEPE is an ordinary stop_loss gap fill, not a rug (no liquidity-drop exit); liq0 $22.4k sits just above the floor, consistent with earlier finding that liquidity alone does not filter losers. Rugs unchanged at 6. Survivorship caveat unchanged (rejected tokens have no forward prices).
+No params changed.

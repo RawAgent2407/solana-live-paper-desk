@@ -4,7 +4,7 @@
    "mint": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
    "sym": "SA",
    "entry": 0.00039637200000000003,
-   "last": 0.0003187,
+   "last": 0.0003893,
    "size": 20.0,
    "t": 1798156879.602713,
    "ts": "2026-12-25T00:01:19.602717",
@@ -799,8 +799,6 @@
   }
  ],
  "seen": {
-  "2oDo36eCTkvgseumFvaxhJJyLzMxbw49bhhNTxNsETCH": 1798074913.039038,
-  "AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump": 1798075213.4520838,
   "2CRkQyAbUyYttKbrYRoQbS1BVHdikYBBsGjbcNDC7pWc": 1798075665.6118534,
   "BgERAUnLDqm96sJtpiHdYULSeLrszSpYunLGpjrXpump": 1798075815.8082724,
   "AEq7H6BXZDuWJ87RxREk4AKz9wxyDG4y2sfaXUcQpump": 1798075815.8082907,

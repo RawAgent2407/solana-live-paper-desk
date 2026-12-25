@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-25 01:11:50Z)
+# Paper desk report (2026-12-25 01:21:52Z)
 
 closed 49 | wins 10 | total pnl $-156.91 | today $-8.61 | open 1 | rejected 489
 
 ## Open
-- SA entry 0.000396 last 0.000319 (-20%)
+- SA entry 0.000396 last 0.000389 (-2%)
 
 ## Last 15 closed
 - SGRINCH stop_loss -37.2% $-7.44

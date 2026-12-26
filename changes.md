@@ -320,3 +320,9 @@ Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open,
 ## 2026-12-26 ANALYST pass 41 — no change: n=53 closed (net -$173.62; chrono fit n=26 -$60.67, validate n=27 -$112.95). By exit: stop_loss 34 (-$293.13), take_profit 10 (+$255.22), rug_liq_drop 7 (-$140.21), time_stop 2 (+$4.50). 3 new closes since pass 40, so only ~5-6 post-change closes of min_liq=22000; need >=15 for a pre/post test. No candidate change tested on unseen data, so none qualifies. Rollback remains params.json {}.
 
 ## MANAGER 2026-12-26 06:20Z: no revert. min_liq=22000 has 7 post-change closes (n=54, net -$180.63); need >=15. params.json unchanged. Bot alive (state 06:15Z).
+
+## SKEPTIC 2026-12-26 (pass 10, 06:50Z): VERDICT: CLEAR
+Newest ANALYST entry = pass 41 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
+Recomputed from state.json: closed n=54, net -$180.63, 0 open, day_pnl -$3.06 (MANAGER 06:20Z figures match; ANALYST pass 41 snapshot n=53 -$173.62 is consistent, one close earlier). Post-change closes (entry >= 04:34Z 12-24) = 7 (CEPE, SA, JellyStocks, PEPE++, STARKT, FMM + one more per tally below) -> need >=15 before the revert test; far too small to judge.
+Gate vs. losers: new losers PEPE++ -$6.91, STARKT -$8.38, FMM -$7.01 are ordinary stop_loss fills (liq0 $29.7k-$34.0k, top1 2.0%, impact 0.16% on FMM), not rugs; no rug_liq_drop since SA. Nothing the gate should have caught. Rugs unchanged at 7 / -$140.21. Prior finding stands: liquidity floor alone is not a rug filter. No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged (rejected tokens have no forward prices).
+No params changed.

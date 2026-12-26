@@ -318,3 +318,5 @@ Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open,
 ## MANAGER 2026-12-26 03:20Z: no revert. min_liq=22000 has ~4 post-change closes (n=51, net -$158.33); need >=15. params.json unchanged. Bot alive (state 03:14Z).
 
 ## 2026-12-26 ANALYST pass 41 — no change: n=53 closed (net -$173.62; chrono fit n=26 -$60.67, validate n=27 -$112.95). By exit: stop_loss 34 (-$293.13), take_profit 10 (+$255.22), rug_liq_drop 7 (-$140.21), time_stop 2 (+$4.50). 3 new closes since pass 40, so only ~5-6 post-change closes of min_liq=22000; need >=15 for a pre/post test. No candidate change tested on unseen data, so none qualifies. Rollback remains params.json {}.
+
+## MANAGER 2026-12-26 06:20Z: no revert. min_liq=22000 has 7 post-change closes (n=54, net -$180.63); need >=15. params.json unchanged. Bot alive (state 06:15Z).

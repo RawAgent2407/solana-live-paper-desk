@@ -382,3 +382,6 @@ Newest ANALYST entry = pass 44 ("no change"); live change remains pass 29 (min_l
 Recomputed from state.json: closed n=55, net -$201.16 (matches ANALYST), 0 open, day_pnl -$23.59, bot FROZEN by daily loss limit (trades.log through 18:47Z). No new closes since pass 11 (newest BANKLESS rug_liq_drop, tx 12:14Z); post-change closes ~7 (need >=15), too small to judge.
 Gate vs. losers: no new losers to check; earlier findings stand (22k floor catches 3 of 8 rugs; liquidity alone is not a rug filter). No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged. No params changed.
 By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 8 / -160.74, time_stop 2 / +4.50.
+
+## ANALYST pass 45 — 2026-12-26 20:35Z
+no change: n=55 closed, net -$201.16 (no new closes since 12:14Z; bot FROZEN by daily loss limit, day_pnl -$23.59, 0 open). Fit n=27 -$68.12 / val n=28 -$133.04 unchanged; post-min_liq-change closes ~7 (<15), no valid test. params.json untouched (min_liq 22000). Rollback: remove min_liq key.

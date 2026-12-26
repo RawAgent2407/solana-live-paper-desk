@@ -363,3 +363,11 @@ no change: n=54 closed, net -$180.63 (unchanged since last close 12-26 05:02Z; n
 
 ## ANALYST pass 43 — 2026-12-26 12:35Z
 no change: n=55 closed, net -$201.16 (1 new close: BANKLESS rug_liq_drop -$20.53, liq0 $31.5k). Chrono split fit n=27 -$68.12 / val n=28 -$133.04 (newer worse). Exits: stop_loss 35, take_profit 10, rug_liq_drop 8 (~-$161), time_stop 2. Post-min_liq-change closes ~7 (<15), so no valid pre/post test; no candidate validated. params.json untouched (min_liq 22000). Rollback: remove min_liq key.
+
+## SKEPTIC 2026-12-26 (pass 11, 12:50Z): VERDICT: CLEAR
+Newest ANALYST entry = pass 43 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
+Recomputed from state.json: closed n=55, net -$201.16 (matches ANALYST), 0 open, day_pnl -$23.59, bot FROZEN by daily loss limit (trades.log through 12:42Z). Post-change closes (entry >= 04:34Z 12-24) = 7 by my count (net -$52.86; incl. 2 rugs SA, BANKLESS); need >=15, too small to judge.
+Gate vs. losers: new loser BANKLESS rug_liq_drop -$20.53 entered at liq0 $31.5k, above the 22k floor, so the floor could not have caught it. Rug liq0 values (8): 16.9k, 20.9k, 21.4k, 22.5k, 26.0k, 31.5k, 45.3k, 76.1k -> floor catches 3 of 8 (was 3 of 7); 5 of 8 rugs passed at >=22k. Reinforces prior finding: liquidity alone is not a rug filter; 2 of 7 post-change closes are rugs that passed the floor. Observation only, no change proposed (n too small to tune; would be cherry-picking).
+No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged (rejected tokens have no forward prices). ANALYST split (fit n=27 / val n=28) not re-derived; totals reconcile.
+No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 8 / -160.74, time_stop 2 / +4.50.

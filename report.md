@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-26 02:54:49Z)
+# Paper desk report (2026-12-26 03:04:51Z)
 
-closed 51 | wins 11 | total pnl $-158.33 | today $+19.23 | open 1 | rejected 541
+closed 51 | wins 11 | total pnl $-158.33 | today $+19.23 | open 1 | rejected 542
 
 ## Open
-- PEPE++ entry 0.000141 last 0.000176 (+25%)
+- PEPE++ entry 0.000141 last 0.000102 (-27%)
 
 ## Last 15 closed
 - FRAUDE stop_loss -39.3% $-7.87

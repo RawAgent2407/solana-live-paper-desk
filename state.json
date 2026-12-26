@@ -803,7 +803,6 @@
   }
  ],
  "seen": {
-  "BX4Dqon3xCDcvbELZ9DXHGtdW6GG9v2CcCGFccbr21VA": 1798159302.8147454,
   "3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump": 1798160507.8296144,
   "GMRVMaYa5CHW14ipPaMgawLgpk1rM41UrgKLJfhfpump": 1798160507.8296294,
   "FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump": 1798160809.742143,
@@ -846,7 +845,8 @@
   "FgAEiqzAmTpL75VAwazrRQbUmet2GyKTL2P37H6ppump": 1798243732.6011868,
   "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump": 1798244034.7208138,
   "HN5DX5dgtpawH6eYw3VerSRwuP4G9yyntkZQeP8Npump": 1798244487.0646117,
-  "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump": 1798244787.6578426
+  "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump": 1798244787.6578426,
+  "k9zDNqBUguXWSK2eCn6fPp9DKcjwMx3W6Qm5mkSpump": 1798245992.704703
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1376,7 +1376,8 @@
   "FgAEiqzAmTpL75VAwazrRQbUmet2GyKTL2P37H6ppump": "liq 0",
   "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump": "liq 21850",
   "HN5DX5dgtpawH6eYw3VerSRwuP4G9yyntkZQeP8Npump": "liq 0",
-  "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump": "liq 0"
+  "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump": "liq 0",
+  "k9zDNqBUguXWSK2eCn6fPp9DKcjwMx3W6Qm5mkSpump": "liq 0"
  },
  "day": "2026-12-26",
  "day_pnl": 0.0

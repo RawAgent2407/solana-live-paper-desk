@@ -1,6 +1,6 @@
-# Paper desk report (2026-12-25 23:58:49Z)
+# Paper desk report (2026-12-26 00:08:52Z)
 
-closed 50 | wins 10 | total pnl $-177.56 | today $-29.26 | open 0 | rejected 492
+closed 50 | wins 10 | total pnl $-177.56 | today $+0.00 | open 0 | rejected 525
 
 ## Open
 

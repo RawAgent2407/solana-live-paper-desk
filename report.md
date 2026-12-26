@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-26 04:15:07Z)
+# Paper desk report (2026-12-26 04:25:09Z)
 
-closed 52 | wins 11 | total pnl $-165.24 | today $+12.32 | open 1 | rejected 547
+closed 53 | wins 11 | total pnl $-173.62 | today $+3.95 | open 0 | rejected 549
 
 ## Open
-- STARKT entry 0.000246 last 0.000266 (+8%)
 
 ## Last 15 closed
-- SYRUP take_profit +113.6% $+22.73
 - ZECC stop_loss -38.6% $-7.72
 - YELPE stop_loss -46.8% $-9.36
 - ZOLC stop_loss -51.0% $-10.2
@@ -21,3 +19,4 @@ closed 52 | wins 11 | total pnl $-165.24 | today $+12.32 | open 1 | rejected 547
 - SA rug_liq_drop -103.2% $-20.65
 - JellyStocks take_profit +96.2% $+19.23
 - PEPE++ stop_loss -34.5% $-6.91
+- STARKT stop_loss -41.9% $-8.38

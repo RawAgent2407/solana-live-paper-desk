@@ -1,17 +1,5 @@
 {
- "open": [
-  {
-   "mint": "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump",
-   "sym": "STARKT",
-   "entry": 0.000245514,
-   "last": 0.0002658,
-   "size": 20.0,
-   "t": 1798257755.2477694,
-   "ts": "2026-12-26T04:02:35.247776",
-   "liq0": 31611.78,
-   "pair": "Waf14nHt4SvY3ZjaHeFYGQos5yCGk5WLv46Q9HDn5kB"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -844,6 +832,22 @@
    "pnl": -6.91,
    "ret": -34.5,
    "tx": "2026-12-26T03:45:00.869415"
+  },
+  {
+   "mint": "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump",
+   "sym": "STARKT",
+   "entry": 0.000245514,
+   "last": 0.0001525,
+   "size": 20.0,
+   "t": 1798257755.2477694,
+   "ts": "2026-12-26T04:02:35.247776",
+   "liq0": 31611.78,
+   "pair": "Waf14nHt4SvY3ZjaHeFYGQos5yCGk5WLv46Q9HDn5kB",
+   "exit": 0.0001525,
+   "why": "stop_loss",
+   "pnl": -8.38,
+   "ret": -41.9,
+   "tx": "2026-12-26T04:20:09.270969"
   }
  ],
  "seen": {
@@ -904,7 +908,9 @@
   "A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump": 1798255948.607144,
   "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump": 1798257754.9834783,
   "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798258357.391874,
-  "8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump": 1798258357.3918989
+  "8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump": 1798258357.3918989,
+  "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798258659.1592865,
+  "GQNDaQGtx9fUdFTvnmvPNc65GTaEcYQTjastSGZWpump": 1798258959.4568202
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1453,8 +1459,10 @@
   "GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump": "liq 0",
   "A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump": "age 6m",
   "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": "age 8m",
-  "8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump": "liq 0"
+  "8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump": "liq 0",
+  "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": "age 192082m",
+  "GQNDaQGtx9fUdFTvnmvPNc65GTaEcYQTjastSGZWpump": "liq 6564"
  },
  "day": "2026-12-26",
- "day_pnl": 12.32212823919949
+ "day_pnl": 3.9450450586069365
 }

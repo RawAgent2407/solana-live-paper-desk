@@ -1,8 +1,9 @@
-# Paper desk report (2026-12-26 12:01:56Z)
+# Paper desk report (2026-12-26 12:11:58Z)
 
-closed 54 | wins 11 | total pnl $-180.63 | today $-3.06 | open 0 | rejected 584
+closed 54 | wins 11 | total pnl $-180.63 | today $-3.06 | open 1 | rejected 585
 
 ## Open
+- BANKLESS entry 8.29e-05 last 8.95e-05 (+8%)
 
 ## Last 15 closed
 - YELPE stop_loss -46.8% $-9.36

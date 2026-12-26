@@ -2754,3 +2754,8 @@
 2026-12-26 05:02:48Z ENTER FMM CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump @ 0.0001942 ok top1=2.0% top10=15.8% impact=0.16%
 2026-12-26 05:12:50Z EXIT FMM stop_loss -35.0% pnl $-7.01
 2026-12-26 12:09:28Z ENTER BANKLESS GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump @ 8.125e-05 ok top1=1.0% top10=10.2% impact=0.87%
+2026-12-26 12:14:30Z EXIT BANKLESS rug_liq_drop -102.6% pnl $-20.53
+2026-12-26 12:14:30Z FROZEN daily loss limit
+2026-12-26 12:17:00Z FROZEN daily loss limit
+2026-12-26 12:19:30Z FROZEN daily loss limit
+2026-12-26 12:22:00Z FROZEN daily loss limit

@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-26 12:11:58Z)
+# Paper desk report (2026-12-26 12:22:00Z)
 
-closed 54 | wins 11 | total pnl $-180.63 | today $-3.06 | open 1 | rejected 585
+closed 55 | wins 11 | total pnl $-201.16 | today $-23.59 | open 0 | rejected 585
 
 ## Open
-- BANKLESS entry 8.29e-05 last 8.95e-05 (+8%)
 
 ## Last 15 closed
-- YELPE stop_loss -46.8% $-9.36
 - ZOLC stop_loss -51.0% $-10.2
 - XMAS take_profit +101.2% $+20.24
 - GIVEMAS stop_loss -38.5% $-7.71
@@ -21,3 +19,4 @@ closed 54 | wins 11 | total pnl $-180.63 | today $-3.06 | open 1 | rejected 585
 - PEPE++ stop_loss -34.5% $-6.91
 - STARKT stop_loss -41.9% $-8.38
 - FMM stop_loss -35.0% $-7.01
+- BANKLESS rug_liq_drop -102.6% $-20.53

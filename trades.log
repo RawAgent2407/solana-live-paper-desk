@@ -2748,3 +2748,4 @@
 2026-12-26 01:31:45Z ENTER JellyStocks 4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump @ 0.0002864 ok top1=3.7% top10=32.0% impact=0.81%
 2026-12-26 01:36:45Z EXIT JellyStocks take_profit +96.2% pnl $+19.23
 2026-12-26 02:11:55Z ENTER PEPE++ 5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump @ 0.000138 ok top1=3.0% top10=18.7% impact=1.36%
+2026-12-26 03:45:00Z EXIT PEPE++ stop_loss -34.5% pnl $-6.91

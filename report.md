@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-26 03:34:58Z)
+# Paper desk report (2026-12-26 03:45:00Z)
 
-closed 51 | wins 11 | total pnl $-158.33 | today $+19.23 | open 1 | rejected 545
+closed 52 | wins 11 | total pnl $-165.24 | today $+12.32 | open 0 | rejected 545
 
 ## Open
-- PEPE++ entry 0.000141 last 0.000109 (-22%)
 
 ## Last 15 closed
-- FRAUDE stop_loss -39.3% $-7.87
 - SYRUP take_profit +113.6% $+22.73
 - ZECC stop_loss -38.6% $-7.72
 - YELPE stop_loss -46.8% $-9.36
@@ -21,3 +19,4 @@ closed 51 | wins 11 | total pnl $-158.33 | today $+19.23 | open 1 | rejected 545
 - CEPE stop_loss -43.0% $-8.61
 - SA rug_liq_drop -103.2% $-20.65
 - JellyStocks take_profit +96.2% $+19.23
+- PEPE++ stop_loss -34.5% $-6.91

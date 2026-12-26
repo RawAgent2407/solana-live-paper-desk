@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-26 05:05:18Z)
+# Paper desk report (2026-12-26 05:15:20Z)
 
-closed 53 | wins 11 | total pnl $-173.62 | today $+3.95 | open 1 | rejected 552
+closed 54 | wins 11 | total pnl $-180.63 | today $-3.06 | open 0 | rejected 552
 
 ## Open
-- FMM entry 0.000198 last 0.000239 (+21%)
 
 ## Last 15 closed
-- ZECC stop_loss -38.6% $-7.72
 - YELPE stop_loss -46.8% $-9.36
 - ZOLC stop_loss -51.0% $-10.2
 - XMAS take_profit +101.2% $+20.24
@@ -21,3 +19,4 @@ closed 53 | wins 11 | total pnl $-173.62 | today $+3.95 | open 1 | rejected 552
 - JellyStocks take_profit +96.2% $+19.23
 - PEPE++ stop_loss -34.5% $-6.91
 - STARKT stop_loss -41.9% $-8.38
+- FMM stop_loss -35.0% $-7.01

@@ -371,3 +371,6 @@ Gate vs. losers: new loser BANKLESS rug_liq_drop -$20.53 entered at liq0 $31.5k,
 No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged (rejected tokens have no forward prices). ANALYST split (fit n=27 / val n=28) not re-derived; totals reconcile.
 No params changed.
 By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 8 / -160.74, time_stop 2 / +4.50.
+
+## ANALYST pass 44 — 2026-12-26 16:35Z
+no change: n=55 closed, net -$201.16 (no new closes since 12:14Z; bot FROZEN by daily loss limit, day_pnl -$23.59, 0 open). Chrono split fit n=27 -$68.12 / val n=28 -$133.04 (newer worse). Exits: stop_loss 35/-$300.14, take_profit 10/+$255.22, rug_liq_drop 8/-$160.74, time_stop 2/+$4.50. Post-min_liq-change closes ~7 (<15), so no valid test; no candidate validated. params.json untouched (min_liq 22000). Rollback: remove min_liq key.

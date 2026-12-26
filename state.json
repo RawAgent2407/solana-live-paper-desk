@@ -944,7 +944,8 @@
   "5w9G3xMEpgb9skPLE6jJxAcn1SBXyCmBVeBxahqcpump": 1798269196.774201,
   "catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq": 1798269196.7742229,
   "5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump": 1798269196.7742283,
-  "rU2zRiVQqviCpctv9RLgJs3c7PWnXQWZCGbZqfgwhGu": 1798269346.9167032
+  "rU2zRiVQqviCpctv9RLgJs3c7PWnXQWZCGbZqfgwhGu": 1798269346.9167032,
+  "BCAoqYcL4braiybXreAktfC1Ym2L9SFwhGf94Qcwpump": 1798269498.6216288
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1512,7 +1513,8 @@
   "5w9G3xMEpgb9skPLE6jJxAcn1SBXyCmBVeBxahqcpump": "liq 0",
   "catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq": "liq 8710",
   "5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump": "liq 18260",
-  "rU2zRiVQqviCpctv9RLgJs3c7PWnXQWZCGbZqfgwhGu": "liq 0"
+  "rU2zRiVQqviCpctv9RLgJs3c7PWnXQWZCGbZqfgwhGu": "liq 0",
+  "BCAoqYcL4braiybXreAktfC1Ym2L9SFwhGf94Qcwpump": "liq 0"
  },
  "day": "2026-12-26",
  "day_pnl": -3.0628263494825587

@@ -1,5 +1,17 @@
 {
- "open": [],
+ "open": [
+  {
+   "mint": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
+   "sym": "FMM",
+   "entry": 0.000198084,
+   "last": 0.000239,
+   "size": 20.0,
+   "t": 1798261368.2007422,
+   "ts": "2026-12-26T05:02:48.200748",
+   "liq0": 29657.85,
+   "pair": "H6undvr8T4ZCnST1Buk4shdxsdfC7t9keXwUKG1Xw6mP"
+  }
+ ],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -912,7 +924,9 @@
   "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798258659.1592865,
   "GQNDaQGtx9fUdFTvnmvPNc65GTaEcYQTjastSGZWpump": 1798258959.4568202,
   "AVoHnG9skAde1Gc88h99e9HR8gn755L9rmWhcwNMpump": 1798259561.5425634,
-  "DAVX2aAD5hSarp8xntPYq3XfswYHJqhWGWUsgHKvnda3": 1798260615.6513536
+  "DAVX2aAD5hSarp8xntPYq3XfswYHJqhWGWUsgHKvnda3": 1798260615.6513536,
+  "CdTFLYrnMkt9Mh5p97EHC6DXq12FzA15ZgN5TFqNpump": 1798261067.5418756,
+  "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump": 1798261367.8148224
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1465,7 +1479,8 @@
   "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": "age 192082m",
   "GQNDaQGtx9fUdFTvnmvPNc65GTaEcYQTjastSGZWpump": "liq 6564",
   "AVoHnG9skAde1Gc88h99e9HR8gn755L9rmWhcwNMpump": "low volume",
-  "DAVX2aAD5hSarp8xntPYq3XfswYHJqhWGWUsgHKvnda3": "liq 19631"
+  "DAVX2aAD5hSarp8xntPYq3XfswYHJqhWGWUsgHKvnda3": "liq 19631",
+  "CdTFLYrnMkt9Mh5p97EHC6DXq12FzA15ZgN5TFqNpump": "liq 0"
  },
  "day": "2026-12-26",
  "day_pnl": 3.9450450586069365

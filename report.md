@@ -1,8 +1,9 @@
-# Paper desk report (2026-12-26 04:55:15Z)
+# Paper desk report (2026-12-26 05:05:18Z)
 
-closed 53 | wins 11 | total pnl $-173.62 | today $+3.95 | open 0 | rejected 551
+closed 53 | wins 11 | total pnl $-173.62 | today $+3.95 | open 1 | rejected 552
 
 ## Open
+- FMM entry 0.000198 last 0.000239 (+21%)
 
 ## Last 15 closed
 - ZECC stop_loss -38.6% $-7.72

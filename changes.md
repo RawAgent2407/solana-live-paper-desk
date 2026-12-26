@@ -353,3 +353,6 @@ Recomputed from state.json: closed n=54, net -$180.63, 0 open, day_pnl -$3.06 (M
 Gate vs. losers: new losers PEPE++ -$6.91, STARKT -$8.38, FMM -$7.01 are ordinary stop_loss fills (liq0 $29.7k-$34.0k, top1 2.0%, impact 0.16% on FMM), not rugs; no rug_liq_drop since SA. Nothing the gate should have caught. Rugs unchanged at 7 / -$140.21. Prior finding stands: liquidity floor alone is not a rug filter. No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged (rejected tokens have no forward prices).
 No params changed.
 By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
+
+## ANALYST pass 42 — 2026-12-26 08:35Z
+no change: n=54 closed, net -$180.63 (unchanged since last close 12-26 05:02Z; no new closes). Chronological split fit n=27 -$68.12 / val n=27 -$112.51 (newer half worse). Exits: stop_loss 35/-$300.14, take_profit 10/+$255.22, rug_liq_drop 7/-$140.21, time_stop 2/+$4.50. Post-min_liq-change closes ~6-7 (<15 required), so no revert/tune test is valid. No candidate change tested on the fit half improves validation; params.json untouched (min_liq 22000). Rollback unchanged: remove min_liq key.

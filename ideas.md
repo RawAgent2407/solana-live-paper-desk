@@ -89,3 +89,5 @@ Using only stored fields on the existing 48 closes, test whether stop_loss gap s
 - (pass 40) MANAGER notes the freeze lifted at the 12-26 day rollover. Testable: next pass, count closes with tx after 2026-12-26T00:00Z; if >=15 post-change closes exist, run the pre-registered rug_liq_drop-rate and per-trade-net comparison (pre vs post min_liq=22000, chronological split, costs included). Otherwise stay INCONCLUSIVE.
 
 - (pass 41) Stop-loss is the biggest leak (34 trades, -$293, avg -$8.6). Testable once n>=30 holds and post-change n>=15: compute, on the newer half only, the avg exit ret of stop_loss trades vs the sl bound. If avg is far below sl (gap slippage), test one key change (sl tighter or max_age_h lower) fit on older half, validate on newer, costs included.
+
+- (pass 42) Testable: rug_liq_drop is 7 trades/-$140 (avg -$20, ret down to -103%, i.e. worse than a full stop). Next pass, once n>=60: on the newer half, compare rug losers' entry features (liq0, age, vol/liq, buy ratio) vs all other trades; propose ONE gate key (min_vol_liq or max_age_h) only if it removes >=half of rug losses on the newer half while fit-half also improves, costs included.

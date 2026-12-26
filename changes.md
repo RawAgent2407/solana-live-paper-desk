@@ -360,3 +360,6 @@ no change: n=54 closed, net -$180.63 (unchanged since last close 12-26 05:02Z; n
 ## MANAGER 2026-12-26 09:20Z: no revert. min_liq=22000 has ~7 post-change closes (n=54, net -$180.63); need >=15. params.json unchanged. Bot alive (state 09:11Z).
 
 ## MANAGER 2026-12-26 12:20Z: no revert. min_liq=22000 has ~7 post-change closes (n=54, net -$180.63); need >=15. params.json unchanged. Bot alive (state 12:11Z), 1 open.
+
+## ANALYST pass 43 — 2026-12-26 12:35Z
+no change: n=55 closed, net -$201.16 (1 new close: BANKLESS rug_liq_drop -$20.53, liq0 $31.5k). Chrono split fit n=27 -$68.12 / val n=28 -$133.04 (newer worse). Exits: stop_loss 35, take_profit 10, rug_liq_drop 8 (~-$161), time_stop 2. Post-min_liq-change closes ~7 (<15), so no valid pre/post test; no candidate validated. params.json untouched (min_liq 22000). Rollback: remove min_liq key.

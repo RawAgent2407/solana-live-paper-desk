@@ -1,8 +1,9 @@
-# Paper desk report (2026-12-26 03:55:03Z)
+# Paper desk report (2026-12-26 04:05:05Z)
 
-closed 52 | wins 11 | total pnl $-165.24 | today $+12.32 | open 0 | rejected 545
+closed 52 | wins 11 | total pnl $-165.24 | today $+12.32 | open 1 | rejected 545
 
 ## Open
+- STARKT entry 0.000246 last 0.000296 (+20%)
 
 ## Last 15 closed
 - SYRUP take_profit +113.6% $+22.73

@@ -1,11 +1,10 @@
-# Paper desk report (2026-12-26 01:29:13Z)
+# Paper desk report (2026-12-26 01:39:16Z)
 
-closed 50 | wins 10 | total pnl $-177.56 | today $+0.00 | open 0 | rejected 534
+closed 51 | wins 11 | total pnl $-158.33 | today $+19.23 | open 0 | rejected 535
 
 ## Open
 
 ## Last 15 closed
-- QPM stop_loss -47.5% $-9.51
 - FRAUDE stop_loss -39.3% $-7.87
 - SYRUP take_profit +113.6% $+22.73
 - ZECC stop_loss -38.6% $-7.72
@@ -20,3 +19,4 @@ closed 50 | wins 10 | total pnl $-177.56 | today $+0.00 | open 0 | rejected 534
 - JESUS rug_liq_drop -102.9% $-20.58
 - CEPE stop_loss -43.0% $-8.61
 - SA rug_liq_drop -103.2% $-20.65
+- JellyStocks take_profit +96.2% $+19.23

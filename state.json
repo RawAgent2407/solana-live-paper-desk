@@ -800,10 +800,25 @@
    "pnl": -20.65,
    "ret": -103.2,
    "tx": "2026-12-25T01:39:26.928971"
+  },
+  {
+   "mint": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
+   "sym": "JellyStocks",
+   "entry": 0.000292128,
+   "last": 0.0005847,
+   "size": 20.0,
+   "t": 1798248705.3075917,
+   "ts": "2026-12-26T01:31:45.307600",
+   "liq0": 34967.56,
+   "pair": "9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM",
+   "exit": 0.0005847,
+   "why": "take_profit",
+   "pnl": 19.23,
+   "ret": 96.2,
+   "tx": "2026-12-26T01:36:45.667020"
   }
  ],
  "seen": {
-  "7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump": 1798162314.9924374,
   "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798243281.7388752,
   "QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump": 1798243281.7388933,
   "y5qMrbxKQHhNscHAmkraohgkcYy11m4eorpFS8Bpump": 1798243281.7388988,
@@ -845,7 +860,9 @@
   "HfvKLuzB1CwxMufAYFNGj1amKucmgsXT42ChoQaZpump": 1798246445.1196613,
   "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump": 1798247650.099485,
   "E6LZCrWqJTCG9ap3hFe956PRNkMgZ2Jyx2Btx3fBpump": 1798247950.5460079,
-  "2EzC2xfEaXzLJqSz24HNbn3ZZk6pvuV65XRNeWVbpump": 1798247950.5460224
+  "2EzC2xfEaXzLJqSz24HNbn3ZZk6pvuV65XRNeWVbpump": 1798247950.5460224,
+  "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump": 1798248705.0342433,
+  "5Snc3TZUxvWWWEao8oQNMpaLLFwMvN87iT8BY6Fjpump": 1798249005.8723965
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1381,8 +1398,9 @@
   "HfvKLuzB1CwxMufAYFNGj1amKucmgsXT42ChoQaZpump": "liq 0",
   "B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump": "age 6m",
   "E6LZCrWqJTCG9ap3hFe956PRNkMgZ2Jyx2Btx3fBpump": "liq 0",
-  "2EzC2xfEaXzLJqSz24HNbn3ZZk6pvuV65XRNeWVbpump": "liq 0"
+  "2EzC2xfEaXzLJqSz24HNbn3ZZk6pvuV65XRNeWVbpump": "liq 0",
+  "5Snc3TZUxvWWWEao8oQNMpaLLFwMvN87iT8BY6Fjpump": "liq 0"
  },
  "day": "2026-12-26",
- "day_pnl": 0.0
+ "day_pnl": 19.230397633913896
 }

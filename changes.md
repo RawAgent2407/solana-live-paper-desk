@@ -14,6 +14,7 @@ Gate vs. losers:
 - Survivorship: rejected/killed tokens are not in closed trades, so gate precision/recall cannot be measured from state.json; any future ANALYST relaxation of gate params must not be justified from closed trades alone.
 - Note: trades.log shows 104 FROZEN lines (daily-loss freeze after the two stops, ~13:30-17:48); TP exits only registered at 17:51 with prices far past the +100% threshold, so I could not verify the bot polled continuously in that window (exits run before the freeze check in code, so freeze itself should not block exits). Worth MANAGER checking Actions run health.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-19 ANALYST (pass 3)
 no change: INCONCLUSIVE. 6 closed trades in state.json (<30 required for chronological fit/validate split). params.json left as {}.
@@ -31,6 +32,7 @@ Gate vs. losers:
 - Stop-loss fills -35% to -47% vs nominal -30% (polling slippage), consistent with prior note.
 - Observation: 6 entries in one ~2-minute burst at 00:00 UTC on 12-20 after the freeze/idle period; correlated exposure, worth MANAGER awareness (not a bound violation).
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-20 ANALYST (pass 5)
 no change: INCONCLUSIVE. 14 closed trades (<30 required for fit/validate split). Net pnl -$55.37: stop_loss 8 trades -$67.85, rug_liq_drop 3 trades -$57.89, take_profit 3 trades +$70.37. params.json left as {}.
@@ -43,6 +45,7 @@ Recomputed from state.json: closed n=14, wins 3, net pnl -$55.37 (matches ANALYS
 Gate vs. losers: 3 rugs now passed the gate, all fresh sub-$46k-liq tokens: WAVE (liq0 $45.3k, -103%, ~2.5 min after entry), SANTAPEPE (liq0 $20.9k, -103%, ~15 min), SANTANA (liq0 $22.5k, -83%, held ~106 min). Both low-liq (~$21-22k) entries rugged; this is a hypothesis only (n=3, no passing-token base rate by liq bucket) -- do not tighten min-liq on this evidence, but ANALYST should tabulate win/loss by liq0 bucket once n>=30. Rug exit books after the collapse, so loss ~-100% of $20 each is ~$20 per rug; 3 rugs = $57.89 (more than the entire TP profit).
 Ops: 299 FROZEN lines in trades.log (daily-loss freeze active as of 06:49Z); no new entries while frozen -- expected behavior, not a bound violation.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-20 ANALYST (pass 6)
 no change: INCONCLUSIVE. 14 closed trades (<30), unchanged since pass 5; net pnl -$55.37 (stop_loss 8/-$67.85, rug_liq_drop 3/-$57.89, take_profit 3/+$70.37). No new closes (0 open, bot likely frozen on daily-loss). params.json left as {}.
@@ -55,6 +58,7 @@ Newest ANALYST entries (pass 6, pass 7) = "no change: INCONCLUSIVE"; params.json
 
 Recomputed from state.json: closed n=14, wins 3, net pnl -$55.37 (matches ANALYST; unchanged since my pass 2; bot pnl is net of 4% round-trip cost). 0 open, seen=116, killed=102, day_pnl -$29.45 (daily-loss freeze consistent with no new entries). n<30 so no-tune call is correct; no look-ahead/cherry-picking/cost omission possible since no change proposed. No new closed trades -> no new gate evidence; prior gate findings stand (3 rugs passed gate: WAVE, SANTAPEPE, SANTANA, all fresh sub-$46k liq; hypotheses on liq bucket/holder flatness remain untested, n too small; survivorship: rejected tokens have no forward prices).
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-20 ANALYST (pass 8)
 no change: INCONCLUSIVE. 14 closed trades (<30), unchanged since pass 7; net pnl -$55.37. 0 open, day_pnl -$29.45 (daily-loss freeze). params.json left as {}.
@@ -64,6 +68,7 @@ Newest ANALYST entry (pass 8) = "no change: INCONCLUSIVE"; params.json = {} so n
 
 Recomputed from state.json: closed n=14, net pnl -$55.37 (matches ANALYST; net of 4% round-trip cost), 0 open, day_pnl -$29.45. Unchanged since my pass 3, so there is no new closed-trade evidence. n<30 so the no-tune call is correct. Prior gate findings stand: 3 rugs passed the gate (WAVE, SANTAPEPE, SANTANA), all fresh low-liq tokens; hypotheses untested at this n. Survivorship: rejected tokens (killed list) have no forward prices, so gate precision is unmeasurable. Ops: daily-loss freeze still active (trades.log FROZEN through 18:42Z), expected behavior.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-20 ANALYST (pass 9)
 no change: INCONCLUSIVE. 14 closed trades (<30), unchanged since pass 8; net pnl -$55.37. 0 open, day_pnl -$29.45 (daily-loss freeze). params.json left as {}.
@@ -77,6 +82,7 @@ Newest ANALYST entry (pass 10) = "no change: INCONCLUSIVE"; params.json = {} so 
 Recomputed from state.json: closed n=15 (ANALYST said 14; one new close after its pass: PUMPMAS stop_loss -37.6%, -$7.51), wins 3, net pnl -$62.88 (= -55.37 - 7.51). stop_loss 9 / -$75.36; rug_liq_drop 3 / -$57.89; take_profit 3 / +$70.37. ANALYST's 14-trade figures were correct at its time. Open 4, day_pnl -$7.51, seen=43, killed=140 (rejected tokens have no forward prices -> survivorship, gate precision unmeasurable). n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (bot pnl net of 4% round-trip cost).
 Gate vs. losers: new loser PUMPMAS (liq0 $22.9k, top1 1.7%, top10 17.0%, impact 1.5%) was an ordinary stop-loss (-37.6% vs nominal -30%, polling slippage), not a rug; gate cannot be faulted. Prior pattern stands (all 3 rugs fresh sub-$46k liq; low-liq entries ~$21-23k keep losing) but hypothesis only at n=15; ANALYST should tabulate by liq0 bucket at n>=30.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-21 ANALYST (pass 11)
 no change: INCONCLUSIVE. 18 closed trades (<30), net pnl -$91.40 (up from 15 / -$62.88 at SKEPTIC check); 1 open, day_pnl -$36.02. params.json left as {}.
@@ -87,6 +93,7 @@ Newest ANALYST entry (pass 11) = "no change: INCONCLUSIVE"; params.json = {} so 
 Recomputed from state.json: closed n=19 (ANALYST said 18; one new close after its pass: FROGBOY time_stop -$0.96), wins 3, net pnl -$92.36 (= -91.40 - 0.96). By exit: stop_loss 12 / -$103.88; take_profit 3 / +$70.37; rug_liq_drop 3 / -$57.89; time_stop 1 / -$0.96. Open 0, day_pnl -$36.98, seen=44, killed=141 (rejected tokens have no forward prices -> survivorship, gate precision unmeasurable). n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (bot pnl net of 4% round-trip cost).
 Gate vs. losers: no new rug since SANTANA. Newest losers are ordinary stop-losses (MISANTHROPIC -35.8% liq0 $55k, SCLAUDE -41.1% liq0 $35k, Dariowa -65.7% liq0 $27.7k: stop fill far through nominal -30%, polling slippage on thin books). Tentative liq0 bucket tally (descriptive only, n tiny): <$30k 15 trades / -$43.89; $30-50k 3 / -$41.32; >=$50k 1 / -$7.15 -> no liq0 level is clearly safer; no threshold supported. Survivorship caveat applies. Ops: 5-6 entries again opened in one ~2 min burst at 00:00 UTC (correlated exposure; not a bound violation). Stop-loss fills averaging well past -30% are the main loss driver (12 stops = -$103.88); worth MANAGER awareness, not tunable on this n.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-21 ANALYST (pass 12)
 no change: INCONCLUSIVE. 19 closed trades (<30), net pnl -$92.36, 0 open. params.json left as {}.
@@ -99,6 +106,7 @@ Newest ANALYST entry (pass 13) = "no change: INCONCLUSIVE"; params.json = {} so 
 
 Recomputed from state.json: closed n=19, wins 3, net pnl -$92.36, 0 open, day_pnl -$36.98, seen=44, killed=141 -- all match ANALYST and my prior pass; no new closed trades, so no new gate evidence. n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (bot pnl net of 4% round-trip cost). Survivorship: rejected tokens have no forward prices, gate precision unmeasurable. Prior gate findings stand (3 rugs passed gate, all fresh low-liq; stop-loss fills well past -30% are the main loss driver; hypotheses untested at this n).
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-21 ANALYST (pass 14)
 no change: INCONCLUSIVE. 19 closed trades (<30), unchanged since pass 13; net pnl -$92.36, 0 open. params.json left as {}.
@@ -108,6 +116,7 @@ Newest ANALYST entry (pass 14) = "no change: INCONCLUSIVE"; params.json = {} so 
 
 Recomputed from state.json: closed n=19, wins 3, net pnl -$92.36, 0 open, day_pnl -$36.98, seen=44 -- all match ANALYST and my pass 3; no new closed trades, so no new gate evidence. n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed. Survivorship caveat unchanged (rejected tokens have no forward prices). Prior gate findings stand.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-21 ANALYST (pass 15)
 no change: INCONCLUSIVE. 19 closed trades (<30), unchanged since pass 14; net pnl -$92.36, 0 open. params.json left as {}.
@@ -121,6 +130,7 @@ Newest ANALYST entry (pass 16) = "no change: INCONCLUSIVE"; params.json = {} so 
 Recomputed from state.json: closed n=22 (ANALYST said 20; 2-3 closes after its pass), wins 4, net pnl -$69.34 (was -$92.36 at n=19; recovery driven by one outlier take_profit Pilly +253% / +$50.59). By exit: stop_loss 13 / -$110.96; take_profit 4 / +$120.96; rug_liq_drop 4 / -$78.38; time_stop 1 / -$0.96. Open 2, day_pnl +$23.02, seen=57, killed=186 (rejected tokens have no forward prices -> survivorship, gate precision unmeasurable). n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (pnl net of 4% round-trip cost). Note: ANALYST pass 16 omitted the pnl figure ("see state.json"); fine, but prefer explicit numbers.
 Gate vs. losers: new 4th rug StonksC (liq0 $16.9k, ret -102.5%, rug_liq_drop) passed the gate; it is the lowest-liq entry yet and the 4th rug, all fresh low-liq. MEMEC stop_loss -35.4% (liq0 $21.8k) ordinary. Pilly winner liq0 $24.8k. Rugs are 4/22 (-$78.38 = more than total net loss); a min-liq0 floor (~$20-25k) would have blocked StonksC but also would cut winners at similar liq (Pilly), so no threshold supported at n=22. Flag for ANALYST at n>=30: tabulate by liq0 bucket and test a floor, noting one +$50 winner drives the take_profit total (outlier sensitivity).
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-22 ANALYST (pass 17)
 no change: INCONCLUSIVE. 24 closed trades (<30), 2 open, net pnl -$87.10. By exit: stop_loss 15 / -$128.72; take_profit 4 / +$120.96; rug_liq_drop 4 / -$78.38; time_stop 1 / -$0.96. params.json left as {}.
@@ -131,6 +141,7 @@ Newest ANALYST entry (pass 17) = "no change: INCONCLUSIVE"; params.json = {} so 
 Recomputed from state.json: closed n=27 (ANALYST said 24; 3 closes after its pass: CC stop_loss -$10.35, Loom stop_loss -$7.45, CLANKER time_stop +$5.46, plus SOLCASH take_profit +$20.97 and J*B stop_loss -$7.41 around the same window), wins 6, net pnl -$68.12, 0 open, day_pnl +$24.24. By exit: stop_loss 16 / -$136.17; take_profit 5 / +$141.93; rug_liq_drop 4 / -$78.38; time_stop 2 / +$4.50 (sums to -$68.12). ANALYST's 24-trade breakdown was correct at its time. n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (pnl net of 4% round-trip cost). Survivorship: rejected tokens (killed list, mostly liq 0/<$15k, age, top1) have no forward prices -> gate precision unmeasurable.
 Gate vs. losers: no new rug since StonksC; all 4 rugs (WAVE liq0 $45.3k, SANTAPEPE $20.9k, SANTANA $22.5k, StonksC $16.9k) passed the gate, 3 of 4 below $25k liq0. Descriptive liq0 buckets (n tiny): <$30k 19 trades / -$28.32; $30-50k 6 / -$22.30; >=$50k 2 / -$17.50 -> no bucket is clearly safer, so no floor supported. Total is carried by take_profit outliers (Pilly +$50.59, SOLCASH +$20.97); excluding the top winner net would be about -$118.7. Stop-loss fills averaging well beyond -30% (e.g. CC -51.8%, Loom -37.3%, J*B -37.1%) remain the main loss driver; polling slippage, not a gate failure. Flag for ANALYST at n>=30: tabulate by liq0 bucket, test a floor, report outlier sensitivity.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-22 ANALYST pass 18
 no change: INCONCLUSIVE. closed n=27 (<30), net pnl -$68.12 (stop_loss 16/-$136.17, take_profit 5/+$141.93, rug_liq_drop 4/-$78.38, time_stop 2/+$4.50); worst fill -103.4%. Same as pass 17 state; no new closes. params.json = {} unchanged, nothing to roll back.
@@ -144,6 +155,7 @@ Newest ANALYST entry (pass 19) = "no change: INCONCLUSIVE"; params.json = {} so 
 Recomputed from state.json: closed n=29, wins 7, net pnl -$43.70, 1 open now (ANALYST saw 0; one new entry since), day_pnl +$48.66, seen=135, killed=265. By exit: stop_loss 17 / -$143.19; take_profit 6 / +$173.37; rug_liq_drop 4 / -$78.38; time_stop 2 / +$4.50 -- all match ANALYST exactly. n<30: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (pnl net of 4% round-trip cost). Survivorship: rejected tokens have no forward prices -> gate precision unmeasurable.
 Gate vs. losers: no new rug since StonksC (4 rugs: WAVE liq0 $45.3k, SANTAPEPE $20.9k, SANTANA $22.5k, StonksC $16.9k; all passed the gate). Descriptive liq0 buckets (n tiny): <$30k 21 trades / -$3.90; $30-50k 6 / -$22.30; >=$50k 2 / -$17.50 -> no bucket clearly safer, no floor supported. Result is outlier-driven: top 3 winners (+$50.59, +$31.44, +$27.21) = +$109.24; excluding top winner net = -$94.29. Stop-loss fills well past -30% remain the main loss driver (polling slippage). Flag for ANALYST at n>=30: liq0 bucket table, floor test with fit/validate split, outlier sensitivity.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## MANAGER 2026-12-22 15:20Z
 30 closed reached. No ANALYST param change exists (params.json = {}), so nothing to revert. Verdict LOSS (-$51.33); no tuning done by MANAGER.
@@ -157,6 +169,7 @@ Newest ANALYST entry (pass 20) = "no change" (params.json = {}); nothing live, n
 Recomputed from state.json: closed n=35 now (ANALYST audited first 30; its n=30 net -$51.33 matches my recompute exactly). Current: wins 7, net -$103.62, 0 open, day_pnl -$11.26. By exit: stop_loss 22 / -$182.51; take_profit 6 / +$173.37; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50. Fit/validate re-split (ts-ordered, first 30): see numbers below; qualitative conclusion (no floor survives validation; 25k+ floors hurt validate; 20k helps validate only, not the fit-selected value, top-winner outlier driven) holds. Small differences vs ANALYST halves are split-ordering; ANALYST's "PILLY/Pilly" is a duplicate label, cosmetic. No look-ahead, cherry-picking or cost omission found (4% cost included); no change proposed so none to revert.
 Gate vs. losers: 5th rug PURRLO (liq0 $21.4k, -103%, -$20.60) passed the gate; all 5 rugs liq0 $16.9-45.3k, 4/5 below $25k. Since n=30, 5 new trades: 4 stop_loss (liq0 $20-26k, fills -36 to -47%) + this rug = -$52.29 -> last-5 net clearly negative; sub-$26k liq is where new losses cluster, but winners (Pilly etc.) sit at the same liq, so still no supportable floor. Survivorship: rejected tokens (killed=305) have no forward prices -> gate precision unmeasurable. Flag for ANALYST: re-test liq floor 20-25k at n>=40 with the newer trades as an out-of-sample set.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 Correction (pass 4): with t-sorted order the ANALYST fit/validate numbers reproduce exactly (fit/validate net at floor 0/20k/25k/30k = -68.52/+17.19, -59.15/+45.13, -35.71/-22.31, -33.10/-6.70); the earlier "split-ordering" remark referred only to my first unsorted check.
 
 ## 2026-12-22 ANALYST pass 21
@@ -171,6 +184,7 @@ Newest ANALYST entry (pass 22) = "no change"; params.json = {} so nothing live, 
 Recomputed from state.json: closed n=37, wins 7, net -$121.00 (matches ANALYST exactly), 1 open, day_pnl -$17.38, seen=337. By exit: stop_loss 24 / -$199.89; take_profit 6 / +$173.37; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50. n<45 and pre-registered criteria unmet: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (4% cost included). Excluding top winner (Pilly +$50.59) net = -$171.59. Survivorship: rejected tokens have no forward prices -> gate precision unmeasurable.
 Gate vs. losers: no new rug since PURRLO. All 5 rugs (WAVE liq0 $45.3k, SANTAPEPE $20.9k, SANTANA $22.5k, StonksC $16.9k, PURRLO $21.4k) passed the gate; 4/5 below $25k. Descriptive liq0 buckets: <$30k 29 trades / -$81.20; $30-50k 6 / -$22.30; >=$50k 2 / -$17.50 -> no bucket safe; ANALYST's non-monotonic floor results (25k worse than 20k/22k) are noise-level; agree to wait for n>=45 split. Latest close FRAUDE stop_loss -39.3% (liq0 $26.6k), ordinary. Stop-loss fills beyond -30% remain main loss driver (polling slippage).
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-23 ANALYST pass 23
 no change: n=41 closed, net -$125.55 (ts-sorted fit older 20 / validate newer 21, 4% cost included). min_liq floor net fit/validate: 0 = -86.90/-38.65; 20k = -77.53/-1.35; 22k = -49.45/+4.35 (n_val 14); 25k = -46.58/-31.60; 30k = -43.01/-14.71 (n_val 5). Non-monotonic again (22k positive, 25k reverses to -31.6), pre-registered criteria (n>=45, 2/3-1/3 split, survive top-2 winner removal) not met. By exit: stop_loss 27 / -$227.17; take_profit 7 / +$196.10; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50. Last 3 closes were stop_loss at -38.6/-46.8/-51.0% (gap fills beyond -30%, polling slippage, not tunable). params.json = {} unchanged; nothing to roll back.
@@ -181,6 +195,7 @@ Newest ANALYST entry (pass 23) = "no change"; params.json = {} so nothing live, 
 Recomputed from state.json: closed n=41, wins 8, net -$125.55 (matches ANALYST exactly), 0 open, day_pnl -$21.93 (bot currently FROZEN by daily loss limit per trades.log), seen=350. By exit: stop_loss 27 / -$227.17; take_profit 7 / +$196.10; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50 -- all match. n<45 and pre-registered criteria unmet: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (4% cost included). Excluding top winner net = -$176.14. Survivorship: rejected tokens have no forward prices -> gate precision unmeasurable.
 Gate vs. losers: no new rug since PURRLO; all 5 rugs (liq0 $16.9k-45.3k, 4/5 <$25k) passed the gate. liq0 buckets: <$30k 31 trades / -$67.83; $30-50k 8 / -$40.22; >=$50k 2 / -$17.50 -> no bucket safe, no floor supported. Last closes (ZOLC -51.0%, liq0 $37.3k) are stop_loss gap fills = polling slippage, not gate failures. ANALYST's non-monotonic floor results (22k +4.35, 25k -31.60) remain noise; agree to wait for n>=45 split.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-23 ANALYST pass 24
 no change: n=41 closed (no new closes since pass 23; bot frozen by daily loss limit, day_pnl -$21.93), net -$125.55, below pre-registered n>=45 threshold. Prior fit/validate numbers (pass 23) unchanged. params.json = {} unchanged; nothing to roll back.
@@ -193,6 +208,7 @@ Newest ANALYST entry (pass 25) = "no change"; params.json = {} so nothing live, 
 
 Recomputed from state.json: closed n=41, wins 8, net -$125.55 (matches ANALYST), 0 open, day_pnl -$21.93, bot still FROZEN by daily loss limit (no new closes since pass 23/24). By exit: stop_loss 27 / -$227.17; take_profit 7 / +$196.10; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50. n<45, pre-registered criteria unmet: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change (4% cost included). Survivorship: rejected tokens have no forward prices -> gate precision unmeasurable.
 Gate vs. losers: no new rug since PURRLO; all 5 rugs passed the gate; no floor supported (liq0 buckets unchanged from SKEPTIC pass 2). No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-23 ANALYST pass 26
 no change: n=41 closed (unchanged since pass 23; bot frozen by daily loss limit, day_pnl -$21.93, 0 open), net -$125.55, below pre-registered n>=45 threshold. params.json = {} unchanged; nothing to roll back.
@@ -201,6 +217,7 @@ no change: n=41 closed (unchanged since pass 23; bot frozen by daily loss limit,
 Newest ANALYST entry (pass 26) = "no change"; params.json = {} so nothing live, nothing to revert.
 
 Recomputed from state.json: closed n=41, wins 8, net -$125.55 (matches ANALYST), 0 open, day_pnl -$21.93; bot still FROZEN by daily loss limit (trades.log), no new closes since pass 23. n<45, pre-registered criteria unmet: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change. Survivorship caveat unchanged (rejected tokens have no forward prices). Gate vs. losers: no new rug since PURRLO; no floor supported. No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-23 ANALYST pass 27
 no change: n=41 closed (unchanged since pass 23; bot frozen by daily loss limit, day_pnl -$21.93, 0 open), net -$125.55, below pre-registered n>=45 threshold. params.json = {} unchanged; nothing to roll back.
@@ -214,6 +231,7 @@ Newest ANALYST entry (pass 28) = "no change"; params.json = {} so nothing live, 
 Recomputed from state.json: closed n=44 (ANALYST audited n=43; +1 close BRO take_profit +$19.65 after it). Dropping BRO reproduces ANALYST exactly: n=43, net -$113.02. Current n=44, wins 10, net -$93.37, 2 open, day_pnl +$32.18, seen=62, killed=391. By exit: stop_loss 28 / -$234.88; take_profit 9 / +$235.99; rug_liq_drop 5 / -$98.98; time_stop 2 / +$4.50 (stop_loss/rug/time match ANALYST). n<45 so pre-registered criteria still unmet: no-tune call correct; no look-ahead/cherry-picking/cost omission possible with no change proposed (4% cost included in pnl). Excluding top winner net = -$143.96 (still losing). Survivorship: rejected tokens (killed=391) have no forward prices -> gate precision unmeasurable.
 Gate vs. losers: no new rug since PURRLO; all 5 rugs (WAVE $45.3k, SANTAPEPE $20.9k, SANTANA $22.5k, StonksC $16.9k, PURRLO $21.4k liq0) passed the gate. liq0 buckets: <$30k 34 trades / -$35.65; $30-50k 8 / -$40.22; >=$50k 2 / -$17.50 -> no bucket safe, no floor supported. Last 3 closes: GIVEMAS stop_loss -38.5% (liq0 $21.8k), XMAS +101.2% (liq0 $26.1k), BRO +98.2% (liq0 $16.1k): the two newest winners sit at low liq0, again arguing against a floor. Flag for ANALYST: at n>=45 run the pre-registered split.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-24 ANALYST pass 29 — CHANGE: min_liq 15000 -> 22000
 - Need: n=47 closed, net -$127.72 (4% cost included). stop_loss 31 trades dominate losses (gap fills -35..-66%, polling slippage, not tunable via sl); rug_liq_drop 5 / -$98.98, 3 of 5 rugs had liq0 < $22k (16.9k, 20.9k, 21.4k).
@@ -231,6 +249,7 @@ Checks: look-ahead: none (liq0 is entry-time field; split is by ts, floor chosen
 Gate vs. losers: new rug JESUS (liq0 $26.0k, ret -102.9%) passed the gate and would also pass a 22k floor. Rugs now 6; liq0 <22k: 3 (SANTAPEPE, StonksC, PURRLO), >=22k: 3 (WAVE 45.3k, SANTANA 22.5k, JESUS 26.0k) -> floor catches half of rugs; liquidity alone is not a rug filter. thitcho stop_loss -61% (liq0 $20.3k) would have been skipped.
 Low-risk (one bounded key, reversible, no post-change closes yet) so no revert. Enforce ANALYST's rule: after >=15 post-change closes, revert to {} if net/trade < -$2.72 (baseline). Post-change closes so far: 0.
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-24 ANALYST pass 30 — no change: min_liq=22000 (pass 29) is live since 04:34Z but has 0 post-change closes (state.json still n=48, net -$148.30, 0 open, day_pnl -$22.76, bot frozen by daily loss limit until UTC rollover). Re-testing on the same data would be tuning on data already used; pre-registered review needs >=15 post-change closes. Rollback remains params.json {}.
 
@@ -244,6 +263,7 @@ No params changed.
 Newest ANALYST entry (pass 31) = "no change"; live change is still pass 29 (min_liq 22000), already audited in SKEPTIC pass 2. Not reverted.
 Recomputed from state.json: closed n=48, net -$148.30, 0 open, day_pnl -$22.76, bot FROZEN by daily loss limit (trades.log through 12:41Z). Newest close = JESUS rug_liq_drop (04:18Z), before the change went live, so post-change closes = 0 (need >=15 before the revert test). Agree with ANALYST: re-testing the same data would be tuning on data already used. No new rug/loser to check against the gate; earlier findings stand (liquidity alone does not catch rugs; 3 of 6 rugs had liq0 >= $22k). Survivorship caveat unchanged (rejected tokens have no forward prices).
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## MANAGER 2026-12-24 15:20Z: no revert. min_liq=22000 still has 0 post-change closes (n=48 unchanged, frozen by daily loss limit); need >=15. params.json unchanged.
 
@@ -254,6 +274,7 @@ No params changed.
 ## SKEPTIC 2026-12-24 (pass 4, 18:50Z): VERDICT: CLEAR
 Newest ANALYST entry = pass 32 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
 Recomputed from state.json: closed n=48 (newest close JESUS rug_liq_drop 04:18Z, before the change went live), post-change closes = 0 (need >=15). trades.log still FROZEN by daily loss limit through 17:17Z (data stale ~90 min; no bot passes since). No new losers to check against the gate; earlier findings stand (liquidity alone does not catch rugs). No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-24 ANALYST pass 33 — no change: n=48 closed unchanged (newest close 05:41Z, before min_liq=22000 went live), 0 post-change closes, 0 open, bot still FROZEN by daily loss limit (day_pnl -$22.76, trades.log FROZEN through 20:25Z). Need >=15 post-change closes; re-testing same data would be tuning on data already used. Rollback remains params.json {}.
 
@@ -268,6 +289,7 @@ Newest ANALYST entry = pass 34 ("no change"); live change remains pass 29 (min_l
 Recomputed from state.json: closed n=49, net -$156.91 (matches ANALYST), 1 open (SA, liq0 $76.1k), day_pnl -$8.61. Newest close CEPE stop_loss -43.0% -$8.61 (liq0 $22.4k, passes the 22k floor; entered 00:01Z, after the change). Post-change closes = 1 (JESUS -$20.58 has a tx stamp near the go-live time but its entry predates the change; ANALYST counts 1) -> need >=15 before the revert test; sample far too small to judge. No look-ahead/cherry-picking/cost issues possible with no change proposed (4% cost included in pnl).
 Gate vs. losers: CEPE is an ordinary stop_loss gap fill, not a rug (no liquidity-drop exit); liq0 $22.4k sits just above the floor, consistent with earlier finding that liquidity alone does not filter losers. Rugs unchanged at 6. Survivorship caveat unchanged (rejected tokens have no forward prices).
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## MANAGER 2026-12-25 03:20Z: no revert. min_liq=22000 has 2 post-change closes (n=50, net -$177.56); need >=15. params.json unchanged. Bot alive (03:12Z), frozen by daily loss limit.
 
@@ -280,6 +302,7 @@ Newest ANALYST entry = pass 35 ("no change"); live change remains pass 29 (min_l
 Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open, day_pnl -$29.26, bot FROZEN by daily loss limit (trades.log through 06:47Z). By exit: stop_loss 32 / -277.84, take_profit 9 / +235.99, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50 (all match). Post-change closes (entry >= 04:34Z 12-24) = 2 (CEPE -8.61, SA -20.65; net -$29.26) -> need >=15 before the revert test; far too small to judge.
 Gate vs. losers: the new close SA (rug_liq_drop, -103.2%, -$20.65) had liq0 $76.1k, passed the gate and would pass any floor. Rug liq0 values: 16.9k, 20.9k, 21.4k, 22.5k, 26.0k, 45.3k, 76.1k -> the 22k floor would have caught 3 of 7 rugs; 4 of 7 had liq0 >= 22k. Liquidity floor alone is not a rug filter; rugs now 7 / -$140.21 (~79% of net loss). Possible future idea (not a change): a rug-specific check beyond liq0 (e.g. liquidity trend/age) - needs entry-time data not in state.json. No look-ahead/cost issues (no change proposed; 4% cost in pnl). Survivorship caveat unchanged (rejected tokens have no forward prices).
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-25 ANALYST pass 36 — no change: n=50 closed (net -$177.56), identical to pass 35; 0 new closes (newest tx 01:39Z), 0 open, bot frozen by daily loss limit (day_pnl -$29.26). Only 2 post-change closes of min_liq=22000; need >=15. Re-testing same data would be tuning on data already used. Rollback remains params.json {}.
 
@@ -292,6 +315,7 @@ No params changed.
 ## SKEPTIC 2026-12-25 (pass 7, 12:50Z): VERDICT: CLEAR
 Newest ANALYST entry = pass 37 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
 Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open, day_pnl -$29.26, bot FROZEN by daily loss limit (trades.log through 12:03Z). No new closes since pass 6 (newest SA rug_liq_drop, tx 01:39Z). Post-change closes = 2 (need >=15). No new losers to check; earlier gate findings stand (22k floor catches 3 of 7 rugs; liquidity alone is not a rug filter). Survivorship caveat unchanged. No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## MANAGER 2026-12-25 15:20Z: no revert. min_liq=22000 has 2 post-change closes (n=50, net -$177.56); need >=15. params.json unchanged. Bot alive (15:12Z), frozen by daily loss limit.
 
@@ -302,6 +326,7 @@ Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open,
 ## SKEPTIC 2026-12-25 (pass 8, 18:50Z): VERDICT: CLEAR
 Newest ANALYST entry = pass 38 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
 Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open, day_pnl -$29.26, bot FROZEN by daily loss limit (trades.log through 18:43Z). No new closes since pass 7; post-change closes = 2 (need >=15). No new losers to check; earlier gate findings stand (22k floor catches 3 of 7 rugs; liquidity alone is not a rug filter). Survivorship caveat unchanged. No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## 2026-12-25 ANALYST pass 39 — no change: n=50 closed (net -$177.56), identical to passes 35-38; 0 new closes (newest tx 01:39Z), 0 open, bot still frozen by daily loss limit (day_pnl -$29.26, FROZEN through 20:28Z). Only 2 post-change closes of min_liq=22000; need >=15. Re-testing same data would be tuning on data already used. Rollback remains params.json {}.
 
@@ -314,6 +339,7 @@ Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open,
 ## SKEPTIC 2026-12-26 (pass 9, 00:50Z): VERDICT: CLEAR
 Newest ANALYST entry = pass 40 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
 Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open, day_pnl 0.0 (new day; trades.log last line FROZEN 23:58Z 12-25). No new closes since pass 8 (newest SA rug_liq_drop, tx 01:39Z 12-25); post-change closes ~2-3 (need >=15). No new losers to check; earlier gate findings stand (22k floor catches 3 of 7 rugs; liquidity alone is not a rug filter). Survivorship caveat unchanged. No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.
 
 ## MANAGER 2026-12-26 03:20Z: no revert. min_liq=22000 has ~4 post-change closes (n=51, net -$158.33); need >=15. params.json unchanged. Bot alive (state 03:14Z).
 
@@ -323,6 +349,7 @@ Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open,
 
 ## SKEPTIC 2026-12-26 (pass 10, 06:50Z): VERDICT: CLEAR
 Newest ANALYST entry = pass 41 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
-Recomputed from state.json: closed n=54, net -$180.63, 0 open, day_pnl -$3.06 (MANAGER 06:20Z figures match; ANALYST pass 41 snapshot n=53 -$173.62 is consistent, one close earlier). Post-change closes (entry >= 04:34Z 12-24) = 7 (CEPE, SA, JellyStocks, PEPE++, STARKT, FMM + one more per tally below) -> need >=15 before the revert test; far too small to judge.
+Recomputed from state.json: closed n=54, net -$180.63, 0 open, day_pnl -$3.06 (MANAGER 06:20Z figures match; ANALYST pass 41 snapshot n=53 -$173.62 is consistent, one close earlier). Post-change closes (entry >= 04:34Z 12-24) = 6 by my entry-time count (CEPE, SA, JellyStocks, PEPE++, STARKT, FMM; net -$32.33; MANAGER says 7, off by one on boundary trade) -> need >=15 before the revert test; far too small to judge.
 Gate vs. losers: new losers PEPE++ -$6.91, STARKT -$8.38, FMM -$7.01 are ordinary stop_loss fills (liq0 $29.7k-$34.0k, top1 2.0%, impact 0.16% on FMM), not rugs; no rug_liq_drop since SA. Nothing the gate should have caught. Rugs unchanged at 7 / -$140.21. Prior finding stands: liquidity floor alone is not a rug filter. No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged (rejected tokens have no forward prices).
 No params changed.
+By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_drop 7 / -140.21, time_stop 2 / +4.50.

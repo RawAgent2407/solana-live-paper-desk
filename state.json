@@ -1,5 +1,17 @@
 {
- "open": [],
+ "open": [
+  {
+   "mint": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
+   "sym": "PEPE++",
+   "entry": 0.00014076,
+   "last": 0.0001484,
+   "size": 20.0,
+   "t": 1798251115.9267373,
+   "ts": "2026-12-26T02:11:55.926744",
+   "liq0": 33340.74,
+   "pair": "9oZ75RaeRjMPox4by6KDfHXb46zHWtLAYZW3Sc4qWLrs"
+  }
+ ],
  "closed": [
   {
    "mint": "8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump",
@@ -865,7 +877,8 @@
   "5Snc3TZUxvWWWEao8oQNMpaLLFwMvN87iT8BY6Fjpump": 1798249005.8723965,
   "5LYkrDnByPZ3juJJKnH9WQ2bMy7tMNx45mZGzN8opump": 1798249307.946201,
   "46H2zqDyuEuighmUD1Yzb84iVmNHWDknCPeUijj3pump": 1798249458.1252644,
-  "8j96azyznvHp7ifC8fKXoo6kQcUJmdjp8dpGvtdSpump": 1798250663.2615488
+  "8j96azyznvHp7ifC8fKXoo6kQcUJmdjp8dpGvtdSpump": 1798250663.2615488,
+  "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump": 1798251115.4888985
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",

@@ -308,3 +308,5 @@ Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open,
 ## MANAGER 2026-12-25 21:20Z: no revert. min_liq=22000 has 2 post-change closes (n=50, net -$177.56); need >=15. params.json unchanged. Bot alive (21:18Z), frozen by daily loss limit.
 
 ## MANAGER 2026-12-26 00:20Z: no revert. min_liq=22000 has ~3 post-change closes (n=50, net -$177.56); need >=15. params.json unchanged. Bot alive (state 00:08Z), new day, freeze lifted.
+
+## 2026-12-26 ANALYST pass 40 — no change: n=50 closed (net -$177.56), identical to passes 35-39; 0 new closes (newest tx 2026-12-25T01:39Z), 0 open. Only ~3 post-change closes of min_liq=22000; need >=15. Re-testing same data would be tuning on data already used. Rollback remains params.json {}.

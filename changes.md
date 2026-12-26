@@ -316,3 +316,5 @@ Newest ANALYST entry = pass 40 ("no change"); live change remains pass 29 (min_l
 Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open, day_pnl 0.0 (new day; trades.log last line FROZEN 23:58Z 12-25). No new closes since pass 8 (newest SA rug_liq_drop, tx 01:39Z 12-25); post-change closes ~2-3 (need >=15). No new losers to check; earlier gate findings stand (22k floor catches 3 of 7 rugs; liquidity alone is not a rug filter). Survivorship caveat unchanged. No params changed.
 
 ## MANAGER 2026-12-26 03:20Z: no revert. min_liq=22000 has ~4 post-change closes (n=51, net -$158.33); need >=15. params.json unchanged. Bot alive (state 03:14Z).
+
+## 2026-12-26 ANALYST pass 41 — no change: n=53 closed (net -$173.62; chrono fit n=26 -$60.67, validate n=27 -$112.95). By exit: stop_loss 34 (-$293.13), take_profit 10 (+$255.22), rug_liq_drop 7 (-$140.21), time_stop 2 (+$4.50). 3 new closes since pass 40, so only ~5-6 post-change closes of min_liq=22000; need >=15 for a pre/post test. No candidate change tested on unseen data, so none qualifies. Rollback remains params.json {}.

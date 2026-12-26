@@ -87,3 +87,5 @@ Using only stored fields on the existing 48 closes, test whether stop_loss gap s
 - (pass 39) Bot frozen all day: day_pnl -$29.26 never resets. Testable: verify in desk_auto.py (read-only, no edits) whether `day` rolls over at UTC midnight and unfreezes; if the freeze persists across a date change, flag as a bot bug for the owner. Tuning stays gated on >=15 post-change closes.
 
 - (pass 40) MANAGER notes the freeze lifted at the 12-26 day rollover. Testable: next pass, count closes with tx after 2026-12-26T00:00Z; if >=15 post-change closes exist, run the pre-registered rug_liq_drop-rate and per-trade-net comparison (pre vs post min_liq=22000, chronological split, costs included). Otherwise stay INCONCLUSIVE.
+
+- (pass 41) Stop-loss is the biggest leak (34 trades, -$293, avg -$8.6). Testable once n>=30 holds and post-change n>=15: compute, on the newer half only, the avg exit ret of stop_loss trades vs the sl bound. If avg is far below sl (gap slippage), test one key change (sl tighter or max_age_h lower) fit on older half, validate on newer, costs included.

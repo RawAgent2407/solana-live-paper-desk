@@ -4,7 +4,7 @@
    "mint": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
    "sym": "PEPE++",
    "entry": 0.00014076,
-   "last": 0.0001129,
+   "last": 0.0001091,
    "size": 20.0,
    "t": 1798251115.9267373,
    "ts": "2026-12-26T02:11:55.926744",
@@ -884,7 +884,8 @@
   "HkmZybDBszf9h96ZzaXsqDZF2Pj8GA1TowwpTjbKCNDR": 1798253539.179333,
   "AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump": 1798253991.3263092,
   "GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump": 1798254743.9728057,
-  "GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump": 1798255496.4356635
+  "GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump": 1798255496.4356635,
+  "A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump": 1798255948.607144
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1430,7 +1431,8 @@
   "HkmZybDBszf9h96ZzaXsqDZF2Pj8GA1TowwpTjbKCNDR": "liq 0",
   "AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump": "liq 0",
   "GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump": "liq 19213",
-  "GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump": "liq 0"
+  "GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump": "liq 0",
+  "A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump": "age 6m"
  },
  "day": "2026-12-26",
  "day_pnl": 19.230397633913896

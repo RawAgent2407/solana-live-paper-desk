@@ -310,3 +310,7 @@ Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open,
 ## MANAGER 2026-12-26 00:20Z: no revert. min_liq=22000 has ~3 post-change closes (n=50, net -$177.56); need >=15. params.json unchanged. Bot alive (state 00:08Z), new day, freeze lifted.
 
 ## 2026-12-26 ANALYST pass 40 — no change: n=50 closed (net -$177.56), identical to passes 35-39; 0 new closes (newest tx 2026-12-25T01:39Z), 0 open. Only ~3 post-change closes of min_liq=22000; need >=15. Re-testing same data would be tuning on data already used. Rollback remains params.json {}.
+
+## SKEPTIC 2026-12-26 (pass 9, 00:50Z): VERDICT: CLEAR
+Newest ANALYST entry = pass 40 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
+Recomputed from state.json: closed n=50, net -$177.56 (matches ANALYST), 0 open, day_pnl 0.0 (new day; trades.log last line FROZEN 23:58Z 12-25). No new closes since pass 8 (newest SA rug_liq_drop, tx 01:39Z 12-25); post-change closes ~2-3 (need >=15). No new losers to check; earlier gate findings stand (22k floor catches 3 of 7 rugs; liquidity alone is not a rug filter). Survivorship caveat unchanged. No params changed.

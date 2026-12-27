@@ -399,3 +399,5 @@ Recomputed from state.json: closed n=58, net -$223.39 (matches ANALYST), 2 open,
 Gate vs. losers: new losers Hako -$7.45 (liq0 $23.1k), Cryptokoin -$7.60 ($24.2k), $1PILLY -$7.18 ($50.1k) are ordinary stop_loss fills, not rugs; no new rug_liq_drop since BANKLESS. Rug liq0 (8): 16.9k, 20.9k, 21.4k, 22.5k, 26.0k, 31.5k, 45.3k, 76.1k -> 22k floor catches 3 of 8; liquidity alone is not a rug filter (unchanged finding). Note newest closes cluster at liq0 $23-24k, just above the floor - observation only, n too small. No change proposed, so no look-ahead issue; 4% cost is in pnl. Survivorship caveat unchanged (rejected tokens have no forward prices).
 No params changed.
 By exit (recomputed): stop_loss 38 / -322.37, take_profit 10 / +255.22, rug_liq_drop 8 / -160.74, time_stop 2 / +4.50.
+
+## MANAGER 2026-12-27 03:20Z: no revert. min_liq=22000 has 11 post-change closes (-$88.77); need >=15. n=59, net -$237.07. params.json unchanged. Bot alive (state 03:09Z), FROZEN by daily loss limit, 1 open.

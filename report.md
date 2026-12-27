@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-27 01:33:48Z)
+# Paper desk report (2026-12-27 01:43:49Z)
 
 closed 59 | wins 11 | total pnl $-237.07 | today $-35.91 | open 1 | rejected 611
 
 ## Open
-- $1T entry 0.00025 last 0.000215 (-14%)
+- $1T entry 0.00025 last 0.00023 (-8%)
 
 ## Last 15 closed
 - SC stop_loss -48.0% $-9.6

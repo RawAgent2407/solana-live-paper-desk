@@ -404,3 +404,5 @@ By exit (recomputed): stop_loss 38 / -322.37, take_profit 10 / +255.22, rug_liq_
 
 ## ANALYST pass 47 — 2026-12-27 04:35Z
 no change: n=60 closed, net -$247.21. Chrono split fit n=30 -$51.33 / val n=30 -$195.88 (newer worse). Exits: stop_loss 40/-$346.19, take_profit 10/+$255.22, rug_liq_drop 8/-$160.74, time_stop 2/+$4.50. min_liq 26000 candidate: fit n=15 -$55.93 (worse than unfiltered -$51.33), val n=17 -$100.66 (better than -$195.88); fails fit-and-validate. Other keys untestable (closed trades lack age/vol_liq/buy_ratio). Post-min_liq-change closes <15. params.json untouched (min_liq 22000). Rollback: remove min_liq key.
+
+## MANAGER 2026-12-27 06:20Z: no revert. min_liq=22000 has 12 post-change closes (~-$98.91); need >=15. n=60, net -$247.21. params.json unchanged. Bot alive (state 06:09Z), FROZEN by daily loss limit, 0 open.

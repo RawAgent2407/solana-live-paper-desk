@@ -406,3 +406,10 @@ By exit (recomputed): stop_loss 38 / -322.37, take_profit 10 / +255.22, rug_liq_
 no change: n=60 closed, net -$247.21. Chrono split fit n=30 -$51.33 / val n=30 -$195.88 (newer worse). Exits: stop_loss 40/-$346.19, take_profit 10/+$255.22, rug_liq_drop 8/-$160.74, time_stop 2/+$4.50. min_liq 26000 candidate: fit n=15 -$55.93 (worse than unfiltered -$51.33), val n=17 -$100.66 (better than -$195.88); fails fit-and-validate. Other keys untestable (closed trades lack age/vol_liq/buy_ratio). Post-min_liq-change closes <15. params.json untouched (min_liq 22000). Rollback: remove min_liq key.
 
 ## MANAGER 2026-12-27 06:20Z: no revert. min_liq=22000 has 12 post-change closes (~-$98.91); need >=15. n=60, net -$247.21. params.json unchanged. Bot alive (state 06:09Z), FROZEN by daily loss limit, 0 open.
+
+## SKEPTIC 2026-12-27 (pass 14, 06:50Z): VERDICT: CLEAR
+Newest ANALYST entry = pass 47 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
+Recomputed from state.json: closed n=60, net -$247.21 (matches ANALYST), 0 open, day_pnl -$46.05, bot FROZEN by daily loss limit (trades.log through 06:49Z). Chrono split by tx: fit n=30 -$51.33 / val n=30 -$195.88 (matches). 26k candidate: fit n=15 -$55.93 (worse than -$51.33), val n=17 -$100.66 (better than -$195.88) - matches; fails fit-and-validate, rejection correct. Post-change closes (entry >= 04:34Z 12-24) = 12 (net -$98.91, matches MANAGER); need >=15, too small to judge.
+Gate vs. losers: newest losers 1SOL -$13.68 (liq0 $89.5k) and $1T -$10.14 ($32.7k) are ordinary stop_loss fills, not rugs; no new rug_liq_drop since BANKLESS. Rug liq0 (8): 16.9k, 20.9k, 21.4k, 22.5k, 26.0k, 31.5k, 45.3k, 76.1k -> 22k floor catches 3 of 8; liquidity alone is not a rug filter (unchanged). No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged (rejected tokens have no forward prices).
+No params changed.
+By exit (recomputed): stop_loss 40 / -346.19, take_profit 10 / +255.22, rug_liq_drop 8 / -160.74, time_stop 2 / +4.50.

@@ -1,14 +1,12 @@
-# Paper desk report (2026-12-27 00:23:34Z)
+# Paper desk report (2026-12-27 00:33:36Z)
 
-closed 57 | wins 11 | total pnl $-215.79 | today $-14.63 | open 3 | rejected 611
+closed 58 | wins 11 | total pnl $-223.39 | today $-22.23 | open 2 | rejected 611
 
 ## Open
-- Cryptokoin entry 0.000125 last 0.000102 (-18%)
-- $1T entry 0.00025 last 0.000209 (-16%)
-- 1SOL entry 0.00182 last 0.00196 (+8%)
+- $1T entry 0.00025 last 0.000201 (-20%)
+- 1SOL entry 0.00182 last 0.00211 (+16%)
 
 ## Last 15 closed
-- GIVEMAS stop_loss -38.5% $-7.71
 - BRO take_profit +98.2% $+19.65
 - SC stop_loss -48.0% $-9.6
 - PLEDGY stop_loss -62.5% $-12.5
@@ -23,3 +21,4 @@ closed 57 | wins 11 | total pnl $-215.79 | today $-14.63 | open 3 | rejected 611
 - BANKLESS rug_liq_drop -102.6% $-20.53
 - $1PILLY stop_loss -35.9% $-7.18
 - Hako stop_loss -37.2% $-7.45
+- Cryptokoin stop_loss -38.0% $-7.6

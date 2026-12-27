@@ -1,21 +1,10 @@
 {
  "open": [
   {
-   "mint": "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump",
-   "sym": "Cryptokoin",
-   "entry": 0.00012464399999999998,
-   "last": 0.0001019,
-   "size": 20.0,
-   "t": 1798329658.62307,
-   "ts": "2026-12-27T00:00:58.623073",
-   "liq0": 24184,
-   "pair": "3j2NNJMHBATzLbYYxcN92AsWmTdqaGDVPZ35ZVG5tRB3"
-  },
-  {
    "mint": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
    "sym": "$1T",
    "entry": 0.000249696,
-   "last": 0.0002095,
+   "last": 0.0002008,
    "size": 20.0,
    "t": 1798329658.9229577,
    "ts": "2026-12-27T00:00:58.922961",
@@ -26,7 +15,7 @@
    "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
    "sym": "1SOL",
    "entry": 0.00182478,
-   "last": 0.001964,
+   "last": 0.00211,
    "size": 20.0,
    "t": 1798329659.2360208,
    "ts": "2026-12-27T00:00:59.236024",
@@ -946,10 +935,25 @@
    "pnl": -7.45,
    "ret": -37.2,
    "tx": "2026-12-27T00:11:02.351900"
+  },
+  {
+   "mint": "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump",
+   "sym": "Cryptokoin",
+   "entry": 0.00012464399999999998,
+   "last": 8.228e-05,
+   "size": 20.0,
+   "t": 1798329658.62307,
+   "ts": "2026-12-27T00:00:58.623073",
+   "liq0": 24184,
+   "pair": "3j2NNJMHBATzLbYYxcN92AsWmTdqaGDVPZ35ZVG5tRB3",
+   "exit": 8.228e-05,
+   "why": "stop_loss",
+   "pnl": -7.6,
+   "ret": -38.0,
+   "tx": "2026-12-27T00:28:36.336826"
   }
  ],
  "seen": {
-  "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump": 1798244787.6578426,
   "k9zDNqBUguXWSK2eCn6fPp9DKcjwMx3W6Qm5mkSpump": 1798245992.704703,
   "GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump": 1798246294.8522513,
   "HfvKLuzB1CwxMufAYFNGj1amKucmgsXT42ChoQaZpump": 1798246445.1196613,
@@ -1658,5 +1662,5 @@
   "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": "liq 20701"
  },
  "day": "2026-12-27",
- "day_pnl": -14.627965170007604
+ "day_pnl": -22.22556473356461
 }

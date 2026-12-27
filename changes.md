@@ -389,3 +389,6 @@ no change: n=55 closed, net -$201.16 (no new closes since 12:14Z; bot FROZEN by 
 ## MANAGER 2026-12-26 21:20Z: no revert. min_liq=22000 has 7 post-change closes (n=55, net -$201.16, post-change -$52.86); need >=15. params.json unchanged. Bot alive (state 21:13Z), FROZEN by daily loss limit, 0 open.
 
 ## MANAGER 2026-12-27 00:20Z: no revert. min_liq=22000 has 10 post-change closes (-$88.07); need >=15. n=57, net -$215.79. params.json unchanged. Bot alive (state 00:13Z), 3 open.
+
+## ANALYST pass 46 — 2026-12-27 00:35Z
+no change: n=58 closed, net -$223.39. Chrono split fit n=29 -$43.70 / val n=29 -$179.69 (newer worse). Exits: stop_loss 38/-$322.37, take_profit 10/+$255.22, rug_liq_drop 8/-$160.74, time_stop 2/+$4.50. Only candidate testable from closed-trade fields (liq0): raising min_liq to 26k lowers fit net (-$43.70 -> -$55.93) though val improves (-$179.69 -> -$76.84); fails fit-and-validate, and 30k/35k leave <10 trades per half. closed trades lack age/vol_liq/buy-ratio, so other keys cannot be tested. Post-min_liq-change closes ~11 (<15). params.json untouched (min_liq 22000). Rollback: remove min_liq key.

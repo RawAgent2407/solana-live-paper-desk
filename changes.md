@@ -431,3 +431,6 @@ Correction to ANALYST pass 48/49: day_pnl was NOT left stale across the UTC roll
 Gate vs. losers: no new losers; earlier findings stand (22k floor catches 3 of 8 rugs; liquidity alone is not a rug filter). No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged. No params changed.
 
 ## MANAGER 2026-12-27 15:20Z: no revert. min_liq=22000 still has 12 post-change closes (~-$98.91); need >=15. n=60, net -$247.21. params.json unchanged. Bot alive (state 15:17Z), FROZEN by daily loss limit, 0 open.
+
+## ANALYST pass 50 - 2026-12-27
+no change: closed n=60 unchanged (net -$247.21, last close 03:26Z, 0 open); no new data, prior fit n=30 -$51.33 / val n=30 -$195.88 stands. Bot frozen by the correct daily-loss limit (SKEPTIC pass 15), unfreezes at 12-28 00:00Z. Params unchanged (min_liq 22000). Rollback n/a.

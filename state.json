@@ -4,7 +4,7 @@
    "mint": "DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump",
    "sym": "Cryptokoin",
    "entry": 0.00012464399999999998,
-   "last": 0.0001345,
+   "last": 0.0001383,
    "size": 20.0,
    "t": 1798329658.62307,
    "ts": "2026-12-27T00:00:58.623073",
@@ -15,7 +15,7 @@
    "mint": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
    "sym": "$1T",
    "entry": 0.000249696,
-   "last": 0.0002501,
+   "last": 0.0001853,
    "size": 20.0,
    "t": 1798329658.9229577,
    "ts": "2026-12-27T00:00:58.922961",
@@ -26,23 +26,12 @@
    "mint": "77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump",
    "sym": "1SOL",
    "entry": 0.00182478,
-   "last": 0.001919,
+   "last": 0.001946,
    "size": 20.0,
    "t": 1798329659.2360208,
    "ts": "2026-12-27T00:00:59.236024",
    "liq0": 89490.05,
    "pair": "7HYeEa8BZoKKjSrUXFVMRcLTStfoVPEJHZBByqAJu1tg"
-  },
-  {
-   "mint": "89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump",
-   "sym": "Hako",
-   "entry": 0.00011872799999999999,
-   "last": 9.469e-05,
-   "size": 20.0,
-   "t": 1798329659.5436165,
-   "ts": "2026-12-27T00:00:59.543619",
-   "liq0": 23125.18,
-   "pair": "BwCQYMo2PXzTuhtPopwEJeQUrwxc7BFyaCAsVALuysGq"
   }
  ],
  "closed": [
@@ -941,10 +930,25 @@
    "pnl": -7.18,
    "ret": -35.9,
    "tx": "2026-12-27T00:03:30.079889"
+  },
+  {
+   "mint": "89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump",
+   "sym": "Hako",
+   "entry": 0.00011872799999999999,
+   "last": 7.926e-05,
+   "size": 20.0,
+   "t": 1798329659.5436165,
+   "ts": "2026-12-27T00:00:59.543619",
+   "liq0": 23125.18,
+   "pair": "BwCQYMo2PXzTuhtPopwEJeQUrwxc7BFyaCAsVALuysGq",
+   "exit": 7.926e-05,
+   "why": "stop_loss",
+   "pnl": -7.45,
+   "ret": -37.2,
+   "tx": "2026-12-27T00:11:02.351900"
   }
  ],
  "seen": {
-  "FgAEiqzAmTpL75VAwazrRQbUmet2GyKTL2P37H6ppump": 1798243732.6011868,
   "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump": 1798244034.7208138,
   "HN5DX5dgtpawH6eYw3VerSRwuP4G9yyntkZQeP8Npump": 1798244487.0646117,
   "3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump": 1798244787.6578426,
@@ -1656,5 +1660,5 @@
   "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": "liq 20701"
  },
  "day": "2026-12-27",
- "day_pnl": -7.1794913474889075
+ "day_pnl": -14.627965170007604
 }

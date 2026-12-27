@@ -3007,3 +3007,6 @@
 2026-12-27 00:00:59Z ENTER Hako 89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump @ 0.0001164 ok top1=0.4% top10=4.1% impact=0.78%
 2026-12-27 00:00:59Z ENTER $1PILLY 2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump @ 0.000579 ok top1=2.0% top10=19.6% impact=0.14%
 2026-12-27 00:03:30Z EXIT $1PILLY stop_loss -35.9% pnl $-7.18
+2026-12-27 00:11:02Z EXIT Hako stop_loss -37.2% pnl $-7.45
+2026-12-27 00:11:02Z FROZEN daily loss limit
+2026-12-27 00:13:32Z FROZEN daily loss limit

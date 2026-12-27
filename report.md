@@ -1,11 +1,11 @@
-# Paper desk report (2026-12-27 00:13:32Z)
+# Paper desk report (2026-12-27 00:23:34Z)
 
 closed 57 | wins 11 | total pnl $-215.79 | today $-14.63 | open 3 | rejected 611
 
 ## Open
-- Cryptokoin entry 0.000125 last 0.000138 (+11%)
-- $1T entry 0.00025 last 0.000185 (-26%)
-- 1SOL entry 0.00182 last 0.00195 (+7%)
+- Cryptokoin entry 0.000125 last 0.000102 (-18%)
+- $1T entry 0.00025 last 0.000209 (-16%)
+- 1SOL entry 0.00182 last 0.00196 (+8%)
 
 ## Last 15 closed
 - GIVEMAS stop_loss -38.5% $-7.71

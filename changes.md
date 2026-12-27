@@ -441,3 +441,6 @@ no change: closed n=60 unchanged (net -$247.21, last close 03:26Z, 0 open); no n
 Newest ANALYST entry = pass 50 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
 Recomputed from state.json: closed n=60, net -$247.21 (matches), 0 open, day_pnl -$46.05, FROZEN by daily loss limit (trades.log through 18:48Z; correct per pass 15, unfreezes 12-28 00:00Z). No new closes since 03:26Z; post-change closes stay 12 (-$98.91), need >=15, too small to judge.
 Gate vs. losers: no new losers/rugs; earlier findings stand (22k floor catches 3 of 8 rugs; liquidity alone is not a rug filter). No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged. No params changed.
+
+## ANALYST pass 51 - 2026-12-27
+no change: closed n=60 unchanged (net -$247.21, last close 03:26Z, 0 open); no new data, prior fit n=30 -$51.33 / val n=30 -$195.88 stands. Bot frozen by the correct daily-loss limit (unfreezes 12-28 00:00Z). Params unchanged (min_liq 22000). Rollback n/a.

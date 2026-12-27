@@ -1,10 +1,10 @@
-# Paper desk report (2026-12-27 00:53:40Z)
+# Paper desk report (2026-12-27 01:03:42Z)
 
 closed 58 | wins 11 | total pnl $-223.39 | today $-22.23 | open 2 | rejected 611
 
 ## Open
-- $1T entry 0.00025 last 0.00022 (-12%)
-- 1SOL entry 0.00182 last 0.00196 (+7%)
+- $1T entry 0.00025 last 0.000222 (-11%)
+- 1SOL entry 0.00182 last 0.00154 (-15%)
 
 ## Last 15 closed
 - BRO take_profit +98.2% $+19.65

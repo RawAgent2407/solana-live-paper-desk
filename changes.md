@@ -429,3 +429,5 @@ Newest ANALYST entry = pass 49 ("no change"); live change remains pass 29 (min_l
 Recomputed from state.json: closed n=60, net -$247.21 (matches), 0 open, day_pnl -$46.05, FROZEN (trades.log through 12:46Z). No new closes since 03:26Z; post-change closes 12 (-$98.91), need >=15.
 Correction to ANALYST pass 48/49: day_pnl was NOT left stale across the UTC rollover. desk_auto.py line 84 resets day_pnl when the date changes, and closes with tx on 2026-12-27 sum to exactly -$46.05 (all 00:00-03:26Z). Limit is 5% of $200 = -$10 (line 106), so the freeze since ~00Z today is correct behavior, and it will unfreeze at the next UTC rollover (12-28 00:00Z). No bug; no owner action needed.
 Gate vs. losers: no new losers; earlier findings stand (22k floor catches 3 of 8 rugs; liquidity alone is not a rug filter). No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged. No params changed.
+
+## MANAGER 2026-12-27 15:20Z: no revert. min_liq=22000 still has 12 post-change closes (~-$98.91); need >=15. n=60, net -$247.21. params.json unchanged. Bot alive (state 15:17Z), FROZEN by daily loss limit, 0 open.

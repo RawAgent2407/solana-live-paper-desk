@@ -4,7 +4,7 @@
    "mint": "G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump",
    "sym": "$1T",
    "entry": 0.000249696,
-   "last": 0.0002186,
+   "last": 0.0002315,
    "size": 20.0,
    "t": 1798329658.9229577,
    "ts": "2026-12-27T00:00:58.922961",
@@ -959,7 +959,6 @@
   }
  ],
  "seen": {
-  "8j96azyznvHp7ifC8fKXoo6kQcUJmdjp8dpGvtdSpump": 1798250663.2615488,
   "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump": 1798251115.4888985,
   "2y9e9PafuMU5uJf53mZAs8QR8ETxiXM75575cP6Apump": 1798252334.4968696,
   "C9uwjFbnT7nvv9ygPcFzQyBBG73GC3DjXzfUhHEGpump": 1798253539.1793091,

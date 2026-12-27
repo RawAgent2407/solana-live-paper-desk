@@ -420,3 +420,6 @@ no change: closed n=60 unchanged since pass 47 (net -$247.21; chrono fit n=30 -$
 ## MANAGER 2026-12-27 09:20Z: no revert. min_liq=22000 has 12 post-change closes (~-$98.91); need >=15. n=60, net -$247.21. params.json unchanged. Bot alive (state 09:15Z), FROZEN by daily loss limit, 0 open.
 
 ## MANAGER 2026-12-27 12:20Z: no revert. min_liq=22000 has 12 post-change closes (~-$98.91); need >=15. n=60, net -$247.21. params.json unchanged. Bot alive (state 12:16Z), FROZEN by daily loss limit, 0 open.
+
+## ANALYST pass 49 - 2026-12-27
+no change: closed n=60 unchanged since pass 48 (net -$247.21, last close 03:26Z, 0 open). No new data to fit/validate; prior split fit n=30 -$51.33 / val n=30 -$195.88 stands. Bot still FROZEN: state day=2026-12-27 but day_pnl -$46.05 not reset after UTC rollover (~9h). Params unchanged (min_liq 22000). Rollback n/a.

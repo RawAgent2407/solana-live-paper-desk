@@ -96,3 +96,4 @@ Using only stored fields on the existing 48 closes, test whether stop_loss gap s
 
 - (pass 45) Still frozen until 12-27 UTC rollover. Testable: after rollover, once n>=60, on the newer half compare entry vol/liq and age of rug_liq_drop trades vs others; propose ONE key (min_vol_liq or max_age_h) only if fit and validation both improve net, costs included.
 - (pass 46) Testable: log age_min, vol_liq, buy_ratio, top1 into each closed trade (needs bot change by owner) or join from 'seen'; until then only liq0 is testable. At n>=60 re-test min_liq 26000 on rolling halves; adopt only if both halves beat unfiltered.
+- (pass 47) Testable: stop_loss now 40 trades/-$346 (avg -$8.65). Next pass compute avg exit ret of stop_loss trades on the newer half vs sl bound; if gap > 5pts, test one key (sl tighter) fit-older/validate-newer. Also re-test min_liq 26000 only if both halves beat unfiltered.

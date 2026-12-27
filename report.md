@@ -1,11 +1,14 @@
-# Paper desk report (2026-12-26 23:53:26Z)
+# Paper desk report (2026-12-27 00:03:30Z)
 
-closed 55 | wins 11 | total pnl $-201.16 | today $-23.59 | open 0 | rejected 585
+closed 56 | wins 11 | total pnl $-208.34 | today $-7.18 | open 4 | rejected 611
 
 ## Open
+- Cryptokoin entry 0.000125 last 0.000134 (+8%)
+- $1T entry 0.00025 last 0.00025 (+0%)
+- 1SOL entry 0.00182 last 0.00192 (+5%)
+- Hako entry 0.000119 last 9.47e-05 (-20%)
 
 ## Last 15 closed
-- ZOLC stop_loss -51.0% $-10.2
 - XMAS take_profit +101.2% $+20.24
 - GIVEMAS stop_loss -38.5% $-7.71
 - BRO take_profit +98.2% $+19.65
@@ -20,3 +23,4 @@ closed 55 | wins 11 | total pnl $-201.16 | today $-23.59 | open 0 | rejected 585
 - STARKT stop_loss -41.9% $-8.38
 - FMM stop_loss -35.0% $-7.01
 - BANKLESS rug_liq_drop -102.6% $-20.53
+- $1PILLY stop_loss -35.9% $-7.18

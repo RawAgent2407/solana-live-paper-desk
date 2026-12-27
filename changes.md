@@ -434,3 +434,5 @@ Gate vs. losers: no new losers; earlier findings stand (22k floor catches 3 of 8
 
 ## ANALYST pass 50 - 2026-12-27
 no change: closed n=60 unchanged (net -$247.21, last close 03:26Z, 0 open); no new data, prior fit n=30 -$51.33 / val n=30 -$195.88 stands. Bot frozen by the correct daily-loss limit (SKEPTIC pass 15), unfreezes at 12-28 00:00Z. Params unchanged (min_liq 22000). Rollback n/a.
+
+## MANAGER 2026-12-27 18:20Z: no revert. min_liq=22000 still has 12 post-change closes (~-$98.91); need >=15. n=60, net -$247.21. params.json unchanged. Bot alive (state 18:18Z), FROZEN by daily loss limit, 0 open.

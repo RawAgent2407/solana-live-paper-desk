@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-27 03:19:17Z)
+# Paper desk report (2026-12-27 03:29:19Z)
 
-closed 59 | wins 11 | total pnl $-237.07 | today $-35.91 | open 1 | rejected 611
+closed 60 | wins 11 | total pnl $-247.21 | today $-46.05 | open 0 | rejected 611
 
 ## Open
-- $1T entry 0.00025 last 0.00018 (-28%)
 
 ## Last 15 closed
-- SC stop_loss -48.0% $-9.6
 - PLEDGY stop_loss -62.5% $-12.5
 - thitcho stop_loss -61.2% $-12.25
 - JESUS rug_liq_drop -102.9% $-20.58
@@ -21,3 +19,4 @@ closed 59 | wins 11 | total pnl $-237.07 | today $-35.91 | open 1 | rejected 611
 - Hako stop_loss -37.2% $-7.45
 - Cryptokoin stop_loss -38.0% $-7.6
 - 1SOL stop_loss -68.4% $-13.68
+- $1T stop_loss -50.7% $-10.14

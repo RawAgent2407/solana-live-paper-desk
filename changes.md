@@ -387,3 +387,5 @@ By exit (recomputed): stop_loss 35 / -300.14, take_profit 10 / +255.22, rug_liq_
 no change: n=55 closed, net -$201.16 (no new closes since 12:14Z; bot FROZEN by daily loss limit, day_pnl -$23.59, 0 open). Fit n=27 -$68.12 / val n=28 -$133.04 unchanged; post-min_liq-change closes ~7 (<15), no valid test. params.json untouched (min_liq 22000). Rollback: remove min_liq key.
 
 ## MANAGER 2026-12-26 21:20Z: no revert. min_liq=22000 has 7 post-change closes (n=55, net -$201.16, post-change -$52.86); need >=15. params.json unchanged. Bot alive (state 21:13Z), FROZEN by daily loss limit, 0 open.
+
+## MANAGER 2026-12-27 00:20Z: no revert. min_liq=22000 has 10 post-change closes (-$88.07); need >=15. n=57, net -$215.79. params.json unchanged. Bot alive (state 00:13Z), 3 open.

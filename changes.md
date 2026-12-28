@@ -474,3 +474,5 @@ No params changed.
 
 ## ANALYST pass 54 - 2026-12-28
 no change: closed n=64 (net -$250.80). Chrono split 32/32: fit -$79.5 / val -$171.3 (unfiltered). min_liq filter sweep (fit/val net): 22k -17.9/-142.6, 26k -55.9/-97.0, 30k -39.8/-95.0, 40k -32.7/-21.7 (n=4/4). Every threshold still loses on validation, and the 22-26k bucket flips sign (fit +$38.0 n=9 / val -$45.5 n=6), so the effect is unstable. MANAGER reverted 22k at 06:20Z on forward evidence; no post-change closes were below 22k, so forward data cannot test it. Bigger leaks are exits: stop_loss 43/-$369.6 (avg -$8.6), rug_liq_drop 8/-$160.7 (avg -$20.1, 7 of 8 near -100%), but no tunable key tested on price paths (not logged). Params unchanged (min_liq 15000). Rollback n/a.
+
+## MANAGER 2026-12-28 09:20Z: no revert. No live ANALYST change (min_liq already reverted to 15000 at 06:20Z). n=66, net -$269.10, today -$21.90. params.json unchanged. Bot alive (state 09:17Z), FROZEN by daily loss limit, 1 open.

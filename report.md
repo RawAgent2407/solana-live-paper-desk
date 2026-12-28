@@ -1,12 +1,12 @@
-# Paper desk report (2026-12-28 04:30:41Z)
+# Paper desk report (2026-12-28 04:40:43Z)
 
 closed 63 | wins 12 | total pnl $-243.77 | today $+3.44 | open 4 | rejected 666
 
 ## Open
-- RUSHMINE entry 0.000529 last 0.000545 (+3%)
-- CLAVICULAR entry 0.00113 last 0.000979 (-13%)
-- BONNIE entry 0.0013 last 0.00118 (-9%)
-- PCT entry 0.000201 last 0.000296 (+47%)
+- RUSHMINE entry 0.000529 last 0.000509 (-4%)
+- CLAVICULAR entry 0.00113 last 0.000975 (-14%)
+- BONNIE entry 0.0013 last 0.00114 (-12%)
+- PCT entry 0.000201 last 0.000257 (+28%)
 
 ## Last 15 closed
 - CEPE stop_loss -43.0% $-8.61

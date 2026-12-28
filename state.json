@@ -4,7 +4,7 @@
    "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
    "sym": "RUSHMINE",
    "entry": 0.000528564,
-   "last": 0.000509,
+   "last": 0.000512,
    "size": 20.0,
    "t": 1798430280.9945588,
    "ts": "2026-12-28T03:58:00.994562",
@@ -15,7 +15,7 @@
    "mint": "Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump",
    "sym": "CLAVICULAR",
    "entry": 0.00113118,
-   "last": 0.0009749,
+   "last": 0.001036,
    "size": 20.0,
    "t": 1798430281.5291688,
    "ts": "2026-12-28T03:58:01.529172",
@@ -26,7 +26,7 @@
    "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
    "sym": "BONNIE",
    "entry": 0.00129744,
-   "last": 0.001144,
+   "last": 0.001138,
    "size": 20.0,
    "t": 1798430282.0901206,
    "ts": "2026-12-28T03:58:02.090123",
@@ -37,7 +37,7 @@
    "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
    "sym": "PCT",
    "entry": 0.000201144,
-   "last": 0.0002565,
+   "last": 0.000225,
    "size": 20.0,
    "t": 1798431488.2719216,
    "ts": "2026-12-28T04:18:08.271928",
@@ -1117,7 +1117,9 @@
   "61wm5dWia4dpkzsi21z21q9BzbExGLuE7XCXcgp6RdSo": 1798430432.513769,
   "7AT9ebkVYYDW2e7ySDbHMYzM839uXNYBVM4UvNGnpump": 1798431337.2811553,
   "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798431487.552574,
-  "XmuwZpg7Atzuo3V5uqEyfpftEf9g9qG5zVH4ekBpump": 1798432090.9588897
+  "XmuwZpg7Atzuo3V5uqEyfpftEf9g9qG5zVH4ekBpump": 1798432090.9588897,
+  "J79FFoPq3WQaDB7ozGBNKgrH54HgkxCr2WqVNQeKpump": 1798432995.6105201,
+  "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe": 1798433296.1501274
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1785,7 +1787,9 @@
   "AijQzrxz3z86hgxd43kdcvuCT3eoEBYrVL8R4hMAcoin": "liq 0",
   "61wm5dWia4dpkzsi21z21q9BzbExGLuE7XCXcgp6RdSo": "liq 0",
   "7AT9ebkVYYDW2e7ySDbHMYzM839uXNYBVM4UvNGnpump": "liq 15011",
-  "XmuwZpg7Atzuo3V5uqEyfpftEf9g9qG5zVH4ekBpump": "age 6m"
+  "XmuwZpg7Atzuo3V5uqEyfpftEf9g9qG5zVH4ekBpump": "age 6m",
+  "J79FFoPq3WQaDB7ozGBNKgrH54HgkxCr2WqVNQeKpump": "liq 0",
+  "FeLqiGuEe4sFdyTeTd4Y2yMmuNHwjLE69vvcdfaSpepe": "age 5634m"
  },
  "day": "2026-12-28",
  "day_pnl": 3.435604081463879

@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-28 08:57:00Z)
+# Paper desk report (2026-12-28 09:07:02Z)
 
 closed 66 | wins 12 | total pnl $-269.10 | today $-21.90 | open 1 | rejected 690
 
 ## Open
-- RUSHMINE entry 0.000529 last 0.0007 (+32%)
+- RUSHMINE entry 0.000529 last 0.000667 (+26%)
 
 ## Last 15 closed
 - PEPE++ stop_loss -34.5% $-6.91

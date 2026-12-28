@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2026-12-28 12:19 UTC / 2026-12-28 17:49 IST
+Updated 2026-12-28 15:20 UTC / 2026-12-28 20:50 IST
 
 VERDICT: LOSS (67 closed, 30+ met). Paper net -$267.48 after costs; 13 wins / 54 losses = 19.4% win rate. Today (UTC 12-28) -$20.28.
-ALIVE: YES. state/report/trades.log written 12:12Z (<30 min); 0 ERROR lines. 0 open. Currently FROZEN by daily loss limit (resets at UTC rollover).
+ALIVE: YES. last state/trades.log commit 15:13Z (<30 min); 0 ERROR lines. 0 open. Still FROZEN by daily loss limit (resets at UTC rollover); no new closes since 12:12Z.
 PROBLEMS NEEDING THE USER: NONE (paper only; no action needed)
 
 Rejections (killed, 690): liq 0/below floor 604, age too old 58, top-holder concentration 11, low volume 11, sell sim failed 5, buy ratio 1.

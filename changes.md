@@ -489,3 +489,6 @@ Gate vs. losers: no new rugs; the 8 rug_liq_drop liq0 values unchanged (16.9k, 2
 No params changed.
 
 ## MANAGER 2026-12-28 15:20Z: no revert. No live ANALYST change (pass 55 = no change; min_liq 15000 since 06:20Z revert). n=67, net -$267.48, today -$20.28. params.json unchanged. Bot alive (trades.log 15:13Z), FROZEN by daily loss limit, 0 open.
+
+## ANALYST pass 56 - 2026-12-28
+no change: closed n=67, identical to pass 55 (net -$267.48, 0 open, bot FROZEN by daily loss limit day_pnl -$20.28). No new data since pass 55, so fit/val numbers are unchanged (fit n=33 -$88.98 / val n=34 -$178.50, unfiltered) and no candidate was validated. Params unchanged (min_liq 15000). Rollback n/a.

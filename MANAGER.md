@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2026-12-28 18:20 UTC / 2026-12-28 23:50 IST
+Updated 2026-12-28 21:20 UTC / 2026-12-29 02:50 IST
 
 VERDICT: LOSS (67 closed >= 30, so it's a real read; net -$267.48, win rate 13/67 = 19.4%)
-ALIVE: STALE / DEGRADED. Last data commit 17:41Z, last trades.log line 17:38:42Z (~40 min old, >30 min limit). Bot was FROZEN (daily loss limit) at that point, so no entries expected, but heartbeat lines stopped. No ERROR lines in trades.log.
+ALIVE: NO (STALE ~3h40m). Last trades.log line 17:38:42Z, last data commit 17:41Z; limit is 30 min. Bot was FROZEN (daily loss limit) at that point. No ERROR lines in trades.log.
 
 ## Numbers (state.json)
 - closed 67 | wins 13 | total P&L -$267.48 | today -$20.28 | open 0 | rejected 690
@@ -10,7 +10,7 @@ ALIVE: STALE / DEGRADED. Last data commit 17:41Z, last trades.log line 17:38:42Z
 - Top rejection reasons: liq floor 604 (87%), token age 58, top-holder concentration 11, low volume 11, sell sim failed 5, buy ratio 1
 
 ## Problems needing the user
-Bot heartbeat stopped ~17:41Z (GitHub Actions schedule may have been paused/disabled, or runs failing). Check the Actions tab for the desk workflow; re-enable if needed. Otherwise NONE.
+Bot heartbeat stopped 17:41Z and is now ~3h40m stale (not just flat from the freeze: runs themselves seem to have stopped). Check the Actions tab for the desk workflow; re-enable the schedule or fix failing runs. Bot has no open positions, so no exposure.
 
 ## 3 biggest leaks
 1. Stop-loss gap: 45 stops cost -$387.90 (avg -$8.62); fills land -34.5%..-68.4% vs nominal -30% because of ~2.5 min polling.

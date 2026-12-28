@@ -1,15 +1,13 @@
-# Paper desk report (2026-12-28 05:51:01Z)
+# Paper desk report (2026-12-28 06:01:04Z)
 
-closed 63 | wins 12 | total pnl $-243.77 | today $+3.44 | open 4 | rejected 670
+closed 64 | wins 12 | total pnl $-250.80 | today $-3.59 | open 3 | rejected 671
 
 ## Open
-- RUSHMINE entry 0.000529 last 0.000601 (+14%)
-- CLAVICULAR entry 0.00113 last 0.00117 (+3%)
-- BONNIE entry 0.0013 last 0.00108 (-17%)
-- PCT entry 0.000201 last 0.000151 (-25%)
+- RUSHMINE entry 0.000529 last 0.000518 (-2%)
+- CLAVICULAR entry 0.00113 last 0.00104 (-8%)
+- BONNIE entry 0.0013 last 0.00121 (-7%)
 
 ## Last 15 closed
-- CEPE stop_loss -43.0% $-8.61
 - SA rug_liq_drop -103.2% $-20.65
 - JellyStocks take_profit +96.2% $+19.23
 - PEPE++ stop_loss -34.5% $-6.91
@@ -24,3 +22,4 @@ closed 63 | wins 12 | total pnl $-243.77 | today $+3.44 | open 4 | rejected 670
 - CLARK stop_loss -45.9% $-9.17
 - MISO stop_loss -36.1% $-7.21
 - MEOWZILLA take_profit +99.1% $+19.82
+- PCT stop_loss -35.1% $-7.03

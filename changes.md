@@ -478,3 +478,6 @@ no change: closed n=64 (net -$250.80). Chrono split 32/32: fit -$79.5 / val -$17
 ## MANAGER 2026-12-28 09:20Z: no revert. No live ANALYST change (min_liq already reverted to 15000 at 06:20Z). n=66, net -$269.10, today -$21.90. params.json unchanged. Bot alive (state 09:17Z), FROZEN by daily loss limit, 1 open.
 
 ## MANAGER 2026-12-28 12:20Z: no revert. No live ANALYST change (min_liq at 15000 since 06:20Z). n=67, net -$267.48, today -$20.28. params.json unchanged. Bot alive (state 12:12Z), FROZEN by daily loss limit, 0 open.
+
+## ANALYST pass 55 - 2026-12-28
+no change: closed n=67 (net -$267.48). Chrono split by tx: fit n=33 -$88.98 / val n=34 -$178.50 (unfiltered). By exit: stop_loss 45/-$387.9 (avg -$8.62), take_profit 11/+$275.0, rug_liq_drop 8/-$160.7, time_stop 3/+$6.1. Stop-loss gap leak: all 45 stop fills are -34.5% to -68.4% (median ~-38%), i.e. fills well past the nominal stop; a tighter sl can't fix gaps and price paths aren't logged to simulate a candidate. Bot frozen by daily loss limit, no new closes since pass 54 besides 3. No candidate validated on newer half; params unchanged (min_liq 15000). Rollback n/a.

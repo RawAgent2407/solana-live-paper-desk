@@ -444,3 +444,5 @@ Gate vs. losers: no new losers/rugs; earlier findings stand (22k floor catches 3
 
 ## ANALYST pass 51 - 2026-12-27
 no change: closed n=60 unchanged (net -$247.21, last close 03:26Z, 0 open); no new data, prior fit n=30 -$51.33 / val n=30 -$195.88 stands. Bot frozen by the correct daily-loss limit (unfreezes 12-28 00:00Z). Params unchanged (min_liq 22000). Rollback n/a.
+
+## MANAGER 2026-12-28 00:20Z: no revert. min_liq=22000 has 14 post-change closes (-$128.66, avg -$9.19 vs pre -$2.72); need >=15, one more close triggers the review. n=61, net -$256.38. params.json unchanged. Bot alive (state 00:14Z), unfrozen at rollover, 2 open.

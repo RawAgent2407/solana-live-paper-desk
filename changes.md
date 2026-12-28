@@ -492,3 +492,5 @@ No params changed.
 
 ## ANALYST pass 56 - 2026-12-28
 no change: closed n=67, identical to pass 55 (net -$267.48, 0 open, bot FROZEN by daily loss limit day_pnl -$20.28). No new data since pass 55, so fit/val numbers are unchanged (fit n=33 -$88.98 / val n=34 -$178.50, unfiltered) and no candidate was validated. Params unchanged (min_liq 15000). Rollback n/a.
+
+## MANAGER 2026-12-28 18:20Z: no revert. No live ANALYST change (min_liq 15000 since 06:20Z revert). n=67, net -$267.48, today -$20.28. params.json unchanged. WARNING: bot heartbeat stale (last trades.log 17:38Z, last commit 17:41Z), FROZEN by daily loss limit before that.

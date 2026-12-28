@@ -1,16 +1,17 @@
 # MANAGER
-Updated 2026-12-28 03:20 UTC / 2026-12-28 08:50 IST
+Updated 2026-12-28 06:20 UTC / 2026-12-28 11:50 IST
 
-VERDICT: LOSS (62 closed, 30+ met). Paper net -$263.59 after costs; 11 wins / 51 losses = 17.7% win rate. Today (UTC 12-28) -$16.39.
-ALIVE: YES. state.json/trades.log last written 03:10:20Z (<30 min); 0 ERROR lines. Currently FROZEN by the daily loss limit (-$10 cap, correct behavior), unfreezes 12-29 00:00Z. 1 open (MEOWZILLA +68% unrealized; frozen bot still manages exits).
-PROBLEMS NEEDING THE USER: NONE
+VERDICT: LOSS (64 closed, 30+ met). Paper net -$250.80 after costs; 12 wins / 52 losses = 18.8% win rate. Today (UTC 12-28) -$3.59.
+ALIVE: YES. report.md/state last written 06:11Z (<30 min); 0 ERROR lines in trades.log. 3 open, not frozen.
+PROBLEMS NEEDING THE USER: NONE (paper only; no action needed)
 
-Rejections (killed, 644): liq 0/missing/below floor dominates (~563 of 640 at last report), age too old ~51, top-holder concentration 11, low volume 9-10, sell sim failed 5.
-Exits: stop_loss 42 / -$362.57; take_profit 10 / +$255.22; rug_liq_drop 8 / -$160.74; time_stop 2 / +$4.50.
+Rejections (killed, 673): liq 0/missing/below floor ~591, age too old 54, top-holder concentration 11, low volume 11, sell sim failed 5, buy ratio 1.
+Exits: stop_loss 43 / -$369.60; take_profit 11 / +$275.04; rug_liq_drop 8 / -$160.74; time_stop 2 / +$4.50.
+Chrono halves: older 32 -$79.52, newer 32 -$171.28 (getting worse, not better).
 
-ANALYST change review: min_liq 15000 -> 22000 (live 04:34Z 12-24) has 14 post-change closes (-$115.29, avg -$8.24) vs 48 before (-$148.30, avg -$3.09). Worse per trade but n=14 < 15 bar, so NOT reverted. At >=15 closes, if still worse, revert to {"min_liq": 15000}.
+ACTION THIS PASS: REVERTED min_liq 22000 -> 15000. Post-change (entry >= 04:34Z 12-24) 16 closes, -$102.50 (avg -$6.41) vs 48 before, -$148.30 (avg -$3.09). Worse forward P&L with >=15 closes triggers revert. Small n; logged in changes.md.
 
 3 biggest leaks
-1. stop_loss fills: 42 trades, -$363. Fills land well past nominal stop (polling-gap slippage); not tunable with allowed keys.
-2. rug_liq_drop: 8 trades, -$160.74 (~-103% each). 22k floor catches only ~3 of 8 rugs; liquidity alone is not a rug filter.
-3. Win/loss asymmetry: 10 take_profits (+$255) cannot cover 51 losers (17.7% win rate); fresh memecoins mostly dump after entry. Daily-loss freeze caps each day's damage.
+1. stop_loss: 43 trades, -$370. Fills land well past nominal stop (polling gap); not tunable with allowed keys.
+2. rug_liq_drop: 8 trades, -$160.74 (~-103% each). Liquidity floor alone does not filter rugs.
+3. Win/loss asymmetry: 11 take_profits (+$275) cannot cover 52 losers (18.8% win rate); fresh memecoins mostly dump after entry. Daily-loss freeze caps daily damage.

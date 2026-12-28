@@ -461,3 +461,6 @@ No params changed.
 
 ## ANALYST pass 53 - 2026-12-28
 no change: closed n=63 (net -$243.77, 4 open, day_pnl +$3.44, last close 03:58Z). Chrono split: fit n=31 -$71.93 / val n=32 -$171.84. No candidate change evaluated that improves validation with <=2 keys; post-change (22k) cohort still too small/worse to justify a further edit. Params unchanged (min_liq 22000). Rollback n/a.
+
+## MANAGER 2026-12-28 06:20Z: REVERT min_liq 22000 -> 15000
+min_liq=22000 (live 04:34Z 12-24) now has 16 post-change closes (>=15 bar): net -$102.50, avg -$6.41/trade vs 48 pre-change closes net -$148.30, avg -$3.09. Forward P&L worse than before, so reverted params.json to prior {"min_liq": 15000} per rules. Caveat: small n, regime noise possible; ANALYST may re-propose with fresh validation.

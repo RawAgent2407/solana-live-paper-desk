@@ -1,11 +1,12 @@
-# Paper desk report (2026-12-27 23:54:25Z)
+# Paper desk report (2026-12-28 00:04:28Z)
 
-closed 60 | wins 11 | total pnl $-247.21 | today $-46.05 | open 0 | rejected 611
+closed 61 | wins 11 | total pnl $-256.38 | today $-9.17 | open 2 | rejected 639
 
 ## Open
+- MISO entry 0.000121 last 0.000106 (-12%)
+- MEOWZILLA entry 0.000936 last 0.000933 (-0%)
 
 ## Last 15 closed
-- PLEDGY stop_loss -62.5% $-12.5
 - thitcho stop_loss -61.2% $-12.25
 - JESUS rug_liq_drop -102.9% $-20.58
 - CEPE stop_loss -43.0% $-8.61
@@ -20,3 +21,4 @@ closed 60 | wins 11 | total pnl $-247.21 | today $-46.05 | open 0 | rejected 611
 - Cryptokoin stop_loss -38.0% $-7.6
 - 1SOL stop_loss -68.4% $-13.68
 - $1T stop_loss -50.7% $-10.14
+- CLARK stop_loss -45.9% $-9.17

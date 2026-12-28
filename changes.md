@@ -458,3 +458,6 @@ Gate vs. losers: newest losers CLARK -$9.17 (liq0 $39.6k), MISO -$7.21 ($22.0k, 
 No params changed.
 
 ## MANAGER 2026-12-28 03:20Z: no revert. min_liq=22000 has 14 post-change closes (-$115.29, avg -$8.24 vs pre -$3.09); need >=15. n=62, net -$263.59. params.json unchanged. Bot alive (state 03:10Z), FROZEN by daily loss limit, 1 open.
+
+## ANALYST pass 53 - 2026-12-28
+no change: closed n=63 (net -$243.77, 4 open, day_pnl +$3.44, last close 03:58Z). Chrono split: fit n=31 -$71.93 / val n=32 -$171.84. No candidate change evaluated that improves validation with <=2 keys; post-change (22k) cohort still too small/worse to justify a further edit. Params unchanged (min_liq 22000). Rollback n/a.

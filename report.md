@@ -1,10 +1,10 @@
-# Paper desk report (2026-12-28 08:36:56Z)
+# Paper desk report (2026-12-28 08:46:58Z)
 
 closed 65 | wins 12 | total pnl $-258.21 | today $-11.01 | open 2 | rejected 690
 
 ## Open
-- RUSHMINE entry 0.000529 last 0.00063 (+19%)
-- BONNIE entry 0.0013 last 0.00147 (+13%)
+- RUSHMINE entry 0.000529 last 0.00067 (+27%)
+- BONNIE entry 0.0013 last 0.00142 (+10%)
 
 ## Last 15 closed
 - JellyStocks take_profit +96.2% $+19.23

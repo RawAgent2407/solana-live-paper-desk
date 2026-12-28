@@ -456,3 +456,5 @@ Recomputed from state.json: closed n=62, net -$263.59, 1 open, day_pnl -$16.39, 
 Post-change closes (entry >= 04:34Z 12-24): 14, net -$115.29 by my count (MANAGER said 14 at -$128.66 before the latest closes; boundary trade differs). Still <15, too small to judge. Note the post-change cohort is worse per trade than pre-change; watch at >=15, observation only.
 Gate vs. losers: newest losers CLARK -$9.17 (liq0 $39.6k), MISO -$7.21 ($22.0k, just above floor), $1T -$10.14 ($32.7k) are ordinary stop_loss fills, not rugs; no new rug_liq_drop since BANKLESS. Earlier findings stand (22k floor catches 3 of 8 rugs; liquidity alone is not a rug filter). No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged (rejected tokens have no forward prices).
 No params changed.
+
+## MANAGER 2026-12-28 03:20Z: no revert. min_liq=22000 has 14 post-change closes (-$115.29, avg -$8.24 vs pre -$3.09); need >=15. n=62, net -$263.59. params.json unchanged. Bot alive (state 03:10Z), FROZEN by daily loss limit, 1 open.

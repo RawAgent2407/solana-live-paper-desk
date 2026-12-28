@@ -1,10 +1,10 @@
-# Paper desk report (2026-12-28 00:04:28Z)
+# Paper desk report (2026-12-28 00:14:31Z)
 
-closed 61 | wins 11 | total pnl $-256.38 | today $-9.17 | open 2 | rejected 639
+closed 61 | wins 11 | total pnl $-256.38 | today $-9.17 | open 2 | rejected 640
 
 ## Open
-- MISO entry 0.000121 last 0.000106 (-12%)
-- MEOWZILLA entry 0.000936 last 0.000933 (-0%)
+- MISO entry 0.000121 last 0.000156 (+29%)
+- MEOWZILLA entry 0.000936 last 0.00112 (+19%)
 
 ## Last 15 closed
 - thitcho stop_loss -61.2% $-12.25

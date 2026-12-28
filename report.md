@@ -1,10 +1,10 @@
-# Paper desk report (2026-12-28 06:21:09Z)
+# Paper desk report (2026-12-28 06:26:11Z)
 
 closed 64 | wins 12 | total pnl $-250.80 | today $-3.59 | open 3 | rejected 675
 
 ## Open
-- RUSHMINE entry 0.000529 last 0.000552 (+4%)
-- CLAVICULAR entry 0.00113 last 0.00129 (+14%)
+- RUSHMINE entry 0.000529 last 0.000525 (-1%)
+- CLAVICULAR entry 0.00113 last 0.00125 (+10%)
 - BONNIE entry 0.0013 last 0.00119 (-8%)
 
 ## Last 15 closed

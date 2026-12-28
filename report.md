@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-28 02:40:14Z)
+# Paper desk report (2026-12-28 02:50:16Z)
 
 closed 62 | wins 11 | total pnl $-263.59 | today $-16.39 | open 1 | rejected 644
 
 ## Open
-- MEOWZILLA entry 0.000936 last 0.00148 (+58%)
+- MEOWZILLA entry 0.000936 last 0.00135 (+44%)
 
 ## Last 15 closed
 - JESUS rug_liq_drop -102.9% $-20.58

@@ -449,3 +449,10 @@ no change: closed n=60 unchanged (net -$247.21, last close 03:26Z, 0 open); no n
 
 ## ANALYST pass 52 - 2026-12-28
 no change: closed n=61 (net -$256.38, 2 open, one new close at 00:01Z after unfreeze). Fit n=30 -$51.33 / val n=31 -$205.05; no candidate change evaluated that beats on validation with <=2 keys and enough post-change data (22k has 14 post-change closes, need >=15). By reason: stop_loss 41/-$355.36, rug_liq_drop 8/-$160.74, take_profit 10/+$255.22, time_stop 2/+$4.50. Params unchanged (min_liq 22000). Rollback n/a.
+
+## SKEPTIC 2026-12-28 (pass 17, 00:50Z): VERDICT: CLEAR
+Newest ANALYST entry = pass 52 ("no change"); live change remains pass 29 (min_liq 22000), audited in SKEPTIC pass 2. Not reverted.
+Recomputed from state.json: closed n=62, net -$263.59, 1 open, day_pnl -$16.39, FROZEN again by daily loss limit at 00:42Z (limit -$10; correct). ANALYST pass 52 saw n=61/-$256.38; one more close (MISO stop_loss -$7.21, liq0 $22.0k) landed after it, so the numbers are consistent, just newer. Chrono split by tx: fit n=30 -$51.33 (matches) / val n=32 -$212.26. By exit: stop_loss 42/-$362.57, take_profit 10/+$255.22, rug_liq_drop 8/-$160.74, time_stop 2/+$4.50.
+Post-change closes (entry >= 04:34Z 12-24): 14, net -$115.29 by my count (MANAGER said 14 at -$128.66 before the latest closes; boundary trade differs). Still <15, too small to judge. Note the post-change cohort is worse per trade than pre-change; watch at >=15, observation only.
+Gate vs. losers: newest losers CLARK -$9.17 (liq0 $39.6k), MISO -$7.21 ($22.0k, just above floor), $1T -$10.14 ($32.7k) are ordinary stop_loss fills, not rugs; no new rug_liq_drop since BANKLESS. Earlier findings stand (22k floor catches 3 of 8 rugs; liquidity alone is not a rug filter). No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged (rejected tokens have no forward prices).
+No params changed.

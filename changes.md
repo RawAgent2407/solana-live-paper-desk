@@ -464,3 +464,10 @@ no change: closed n=63 (net -$243.77, 4 open, day_pnl +$3.44, last close 03:58Z)
 
 ## MANAGER 2026-12-28 06:20Z: REVERT min_liq 22000 -> 15000
 min_liq=22000 (live 04:34Z 12-24) now has 16 post-change closes (>=15 bar): net -$102.50, avg -$6.41/trade vs 48 pre-change closes net -$148.30, avg -$3.09. Forward P&L worse than before, so reverted params.json to prior {"min_liq": 15000} per rules. Caveat: small n, regime noise possible; ANALYST may re-propose with fresh validation.
+
+## SKEPTIC 2026-12-28 (pass 18, 06:50Z): VERDICT: CLEAR
+Newest ANALYST entry = pass 53 ("no change"); no live ANALYST change to revert. MANAGER 06:20Z already reverted min_liq 22000 -> 15000; params.json confirmed {"min_liq": 15000}.
+Recomputed from state.json: closed n=64, net -$250.80, 3 open, day_pnl -$3.59 (unfrozen). ANALYST pass 53 saw n=63/-$243.77; one later close (PCT stop_loss -$7.03 at 05:58Z) explains the diff. Chrono split by tx (halves 32/32): fit -$79.52 / val -$171.28. By exit: stop_loss 43/-$369.60, take_profit 11/+$275.04, rug_liq_drop 8/-$160.74, time_stop 2/+$4.50.
+Revert audit: post-change (entry >= 04:34Z 12-24) n=16 net -$102.50 vs pre n=48 -$148.30 (matches MANAGER). Note none of the 16 post-change closes had liq0 < 22k, so the 22k floor never blocked a closed trade's cohort; the worse post-change P&L is regime/noise, not caused by the floor. Reverting is harmless, and the evidence neither supports nor refutes 22k (n=16, noisy).
+Gate vs. losers: newest losers (PCT $32.1k, MISO $22.0k, CLARK $39.6k) are ordinary stop_loss fills, not rugs; no new rug_liq_drop. Rug liq0 (8): 16.9k, 20.9k, 21.4k, 22.5k, 26.0k, 31.5k, 45.3k, 76.1k; liquidity alone is not a rug filter (unchanged). No change proposed by ANALYST, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged (rejected tokens have no forward prices).
+No params changed.

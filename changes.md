@@ -481,3 +481,9 @@ no change: closed n=64 (net -$250.80). Chrono split 32/32: fit -$79.5 / val -$17
 
 ## ANALYST pass 55 - 2026-12-28
 no change: closed n=67 (net -$267.48). Chrono split by tx: fit n=33 -$88.98 / val n=34 -$178.50 (unfiltered). By exit: stop_loss 45/-$387.9 (avg -$8.62), take_profit 11/+$275.0, rug_liq_drop 8/-$160.7, time_stop 3/+$6.1. Stop-loss gap leak: all 45 stop fills are -34.5% to -68.4% (median ~-38%), i.e. fills well past the nominal stop; a tighter sl can't fix gaps and price paths aren't logged to simulate a candidate. Bot frozen by daily loss limit, no new closes since pass 54 besides 3. No candidate validated on newer half; params unchanged (min_liq 15000). Rollback n/a.
+
+## SKEPTIC 2026-12-28 (pass 19, 12:50Z): VERDICT: CLEAR
+Newest ANALYST entry = pass 55 ("no change"); no live ANALYST change to revert. params.json confirmed {"min_liq": 15000} (MANAGER revert 06:20Z stands).
+Recomputed from state.json: closed n=67, net -$267.48 (matches), 0 open, day_pnl -$20.28, FROZEN by daily loss limit (trades.log through 12:42Z; correct). Chrono split by tx: fit n=33 -$88.98 / val n=34 -$178.50 (matches). By exit: stop_loss 45/-$387.90, take_profit 11/+$275.04, rug_liq_drop 8/-$160.74, time_stop 3/+$6.12 (all match). Stop-loss ret range -68.4%..-34.5%, median -38.2% (matches the gap-fill claim; fills are well past the nominal stop, so cost/slippage is already in pnl).
+Gate vs. losers: no new rugs; the 8 rug_liq_drop liq0 values unchanged (16.9k, 20.9k, 21.4k, 22.5k, 26.0k, 31.5k, 45.3k, 76.1k), 5 of 8 are above 22k, so liquidity alone is not a rug filter. Newest losers (PCT, CLAVICULAR, BONNIE) are ordinary stop_loss fills. No change proposed, so no look-ahead/cherry-picking issue. Caveats unchanged: small n, survivorship (rejected tokens have no forward prices), price paths not logged.
+No params changed.

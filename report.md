@@ -1,13 +1,11 @@
-# Paper desk report (2026-12-28 08:46:58Z)
+# Paper desk report (2026-12-28 08:57:00Z)
 
-closed 65 | wins 12 | total pnl $-258.21 | today $-11.01 | open 2 | rejected 690
+closed 66 | wins 12 | total pnl $-269.10 | today $-21.90 | open 1 | rejected 690
 
 ## Open
-- RUSHMINE entry 0.000529 last 0.00067 (+27%)
-- BONNIE entry 0.0013 last 0.00142 (+10%)
+- RUSHMINE entry 0.000529 last 0.0007 (+32%)
 
 ## Last 15 closed
-- JellyStocks take_profit +96.2% $+19.23
 - PEPE++ stop_loss -34.5% $-6.91
 - STARKT stop_loss -41.9% $-8.38
 - FMM stop_loss -35.0% $-7.01
@@ -22,3 +20,4 @@ closed 65 | wins 12 | total pnl $-258.21 | today $-11.01 | open 2 | rejected 690
 - MEOWZILLA take_profit +99.1% $+19.82
 - PCT stop_loss -35.1% $-7.03
 - CLAVICULAR stop_loss -37.1% $-7.41
+- BONNIE stop_loss -54.5% $-10.89

@@ -4,23 +4,12 @@
    "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
    "sym": "RUSHMINE",
    "entry": 0.000528564,
-   "last": 0.0006704,
+   "last": 0.0006998,
    "size": 20.0,
    "t": 1798430280.9945588,
    "ts": "2026-12-28T03:58:00.994562",
    "liq0": 47516.95,
    "pair": "9WCqwrnYZYVzDe1nGYMSYCNdxLe8HySTpRe7dLFS5CjV"
-  },
-  {
-   "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
-   "sym": "BONNIE",
-   "entry": 0.00129744,
-   "last": 0.001422,
-   "size": 20.0,
-   "t": 1798430282.0901206,
-   "ts": "2026-12-28T03:58:02.090123",
-   "liq0": 75344.82,
-   "pair": "HLX3Vjxy2qK9r172QDkHGoLDR1N1tDFDUo4YAryPDsMM"
   }
  ],
  "closed": [
@@ -1063,6 +1052,22 @@
    "pnl": -7.41,
    "ret": -37.1,
    "tx": "2026-12-28T08:31:55.749878"
+  },
+  {
+   "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
+   "sym": "BONNIE",
+   "entry": 0.00129744,
+   "last": 0.0006427,
+   "size": 20.0,
+   "t": 1798430282.0901206,
+   "ts": "2026-12-28T03:58:02.090123",
+   "liq0": 75344.82,
+   "pair": "HLX3Vjxy2qK9r172QDkHGoLDR1N1tDFDUo4YAryPDsMM",
+   "exit": 0.0006427,
+   "why": "stop_loss",
+   "pnl": -10.89,
+   "ret": -54.5,
+   "tx": "2026-12-28T08:54:30.017352"
   }
  ],
  "seen": {
@@ -1846,5 +1851,5 @@
   "Hq4cAMHfSKR4sVPB4wed39TuGxdPcoCC3jZUBZCNpump": "liq 0"
  },
  "day": "2026-12-28",
- "day_pnl": -11.007145669491765
+ "day_pnl": -21.89994379503129
 }

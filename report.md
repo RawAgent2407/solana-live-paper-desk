@@ -1,11 +1,11 @@
-# Paper desk report (2026-12-28 07:06:34Z)
+# Paper desk report (2026-12-28 07:16:36Z)
 
-closed 64 | wins 12 | total pnl $-250.80 | today $-3.59 | open 3 | rejected 677
+closed 64 | wins 12 | total pnl $-250.80 | today $-3.59 | open 3 | rejected 678
 
 ## Open
-- RUSHMINE entry 0.000529 last 0.000536 (+1%)
-- CLAVICULAR entry 0.00113 last 0.00148 (+31%)
-- BONNIE entry 0.0013 last 0.00147 (+13%)
+- RUSHMINE entry 0.000529 last 0.000557 (+5%)
+- CLAVICULAR entry 0.00113 last 0.00147 (+30%)
+- BONNIE entry 0.0013 last 0.00137 (+6%)
 
 ## Last 15 closed
 - SA rug_liq_drop -103.2% $-20.65

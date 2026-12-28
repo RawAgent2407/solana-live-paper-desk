@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-28 09:57:11Z)
+# Paper desk report (2026-12-28 10:07:13Z)
 
-closed 66 | wins 12 | total pnl $-269.10 | today $-21.90 | open 1 | rejected 690
+closed 67 | wins 13 | total pnl $-267.48 | today $-20.28 | open 0 | rejected 690
 
 ## Open
-- RUSHMINE entry 0.000529 last 0.00065 (+23%)
 
 ## Last 15 closed
-- PEPE++ stop_loss -34.5% $-6.91
 - STARKT stop_loss -41.9% $-8.38
 - FMM stop_loss -35.0% $-7.01
 - BANKLESS rug_liq_drop -102.6% $-20.53
@@ -21,3 +19,4 @@ closed 66 | wins 12 | total pnl $-269.10 | today $-21.90 | open 1 | rejected 690
 - PCT stop_loss -35.1% $-7.03
 - CLAVICULAR stop_loss -37.1% $-7.41
 - BONNIE stop_loss -54.5% $-10.89
+- RUSHMINE time_stop +8.1% $+1.62

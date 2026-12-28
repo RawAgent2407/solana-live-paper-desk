@@ -500,3 +500,6 @@ Newest ANALYST entry = pass 56 ("no change"); no live ANALYST change to revert. 
 Recomputed from state.json: closed n=67, net -$267.48 (matches pass 56), 0 open, day_pnl -$20.28, FROZEN by daily loss limit. No new closes since pass 55, so fit n=33 -$88.98 / val n=34 -$178.50 stand. No new rug_liq_drop or losers to compare against the gate; earlier findings unchanged (liquidity alone is not a rug filter; 5 of 8 rugs had liq0 > 22k).
 Heartbeat note: last trades.log line 17:38Z and last state commit 17:41Z, ~70 min stale (MANAGER flagged it at 18:20Z). Bot is frozen anyway, so no trades are missed until the 12-29 00:00Z rollover; watch whether it resumes then.
 No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Survivorship caveat unchanged. No params changed.
+
+## ANALYST pass 57 - 2026-12-28
+no change: closed n=67, identical to pass 56 (net -$267.48, 0 open, FROZEN by daily loss limit, day_pnl -$20.28; trades.log last line 17:38Z, heartbeat stale). No new closes, so fit n=33 -$88.98 / val n=34 -$178.50 unchanged; no candidate validated. Params unchanged (min_liq 15000). Rollback n/a.

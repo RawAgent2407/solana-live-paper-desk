@@ -1,21 +1,10 @@
 {
  "open": [
   {
-   "mint": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump",
-   "sym": "CI",
-   "entry": 0.00020389800000000002,
-   "last": 0.000243,
-   "size": 20.0,
-   "t": 1798502537.462317,
-   "ts": "2026-12-29T00:02:17.462321",
-   "liq0": 28798.03,
-   "pair": "AcxE6YsFQF6QGv8EVwwzcvvJm6KMwqXgzUPtT1JiHqGE"
-  },
-  {
    "mint": "DsMShNXCkb9LTiEqBsZ3n4M4mesh7w6BTvBaXrLgpump",
    "sym": "Liberator",
    "entry": 0.000129336,
-   "last": 0.0001276,
+   "last": 0.0001331,
    "size": 20.0,
    "t": 1798502537.7517283,
    "ts": "2026-12-29T00:02:17.751733",
@@ -26,7 +15,7 @@
    "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
    "sym": "warcoin",
    "entry": 0.00117504,
-   "last": 0.001267,
+   "last": 0.001264,
    "size": 20.0,
    "t": 1798502538.384364,
    "ts": "2026-12-29T00:02:18.384368",
@@ -1122,11 +1111,25 @@
    "pnl": -9.34,
    "ret": -46.7,
    "tx": "2026-12-29T00:07:20.359293"
+  },
+  {
+   "mint": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump",
+   "sym": "CI",
+   "entry": 0.00020389800000000002,
+   "last": 0.0001425,
+   "size": 20.0,
+   "t": 1798502537.462317,
+   "ts": "2026-12-29T00:02:17.462321",
+   "liq0": 28798.03,
+   "pair": "AcxE6YsFQF6QGv8EVwwzcvvJm6KMwqXgzUPtT1JiHqGE",
+   "exit": 0.0001425,
+   "why": "stop_loss",
+   "pnl": -6.82,
+   "ret": -34.1,
+   "tx": "2026-12-29T00:24:55.763761"
   }
  ],
  "seen": {
-  "5rsVHUB2asWWUnDeVcbwnk3Pk8SayrYn9QCn2wB7pump": 1798417474.1312144,
-  "6XFGMVGtmr2iTW1kgtcjp4VRVt9UF5SHfm4zF4AyRUSH": 1798417926.6173844,
   "CWwULHy2ufWBMVhYV9NJADwjVbzBFouou2KgyzgXcPCT": 1798430280.3116298,
   "3Ky4tHxpiaFrSwE3uM9Am4zTBCHf8rRU1LSrrp32pump": 1798430280.3116467,
   "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798430280.3116524,
@@ -1943,5 +1946,5 @@
   "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": "liq 14047"
  },
  "day": "2026-12-29",
- "day_pnl": -9.335605690904313
+ "day_pnl": -16.158028667098293
 }

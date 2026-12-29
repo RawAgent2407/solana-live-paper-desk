@@ -3922,3 +3922,8 @@
 2026-12-29 00:02:18Z ENTER UNRESTRICTED J5FdtLgXQGs8vBQN9RojwtZbj3GWyNDu1VongQ1tpump @ 7.835e-05 ok top1=2.6% top10=16.8% impact=1.13%
 2026-12-29 00:02:18Z ENTER warcoin 65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump @ 0.001152 ok top1=1.5% top10=14.6% impact=1.08%
 2026-12-29 00:07:20Z EXIT UNRESTRICTED stop_loss -46.7% pnl $-9.34
+2026-12-29 00:24:55Z EXIT CI stop_loss -34.1% pnl $-6.82
+2026-12-29 00:24:55Z FROZEN daily loss limit
+2026-12-29 00:27:25Z FROZEN daily loss limit
+2026-12-29 00:29:56Z FROZEN daily loss limit
+2026-12-29 00:32:26Z FROZEN daily loss limit

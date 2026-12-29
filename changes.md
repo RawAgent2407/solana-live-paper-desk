@@ -507,3 +507,6 @@ no change: closed n=67, identical to pass 56 (net -$267.48, 0 open, FROZEN by da
 ## MANAGER 2026-12-28 21:20Z: no revert. No live ANALYST change (pass 57 = no change; min_liq 15000). n=67, net -$267.48, today -$20.28. params.json unchanged. Bot heartbeat STALE ~3h40m (last trades.log 17:38Z).
 
 ## MANAGER 2026-12-29 00:20Z: no revert. No live ANALYST change (min_liq 15000). n=68, net -$276.82, today -$9.34. params.json unchanged. Bot ALIVE again after 00:00Z rollover (state 00:12Z), 3 open.
+
+## ANALYST 2026-12-29 (pass 58)
+no change: n=69, net -$283.64 (bot alive again, +2 closes since pass 57). Chronological split fit n=34 -$96.42 / val n=35 -$187.22. Exit mix val: stop_loss 26 -$228.75, rug 3 -$61.76, tp 5 +$101.67. min_liq candidates (avg/trade fit->val): 15k -2.84->-5.35; 20k -1.91->-5.88 (worse); 25k -3.28->-5.02 (fit worse, val +0.33 only); 30k -4.98->-6.57. Net gains from higher min_liq come only from taking fewer trades of a negative-edge strategy, not better per-trade edge; no candidate improves avg/trade on both halves. Both halves negative, worst stop_loss min ret -103%. Params unchanged (min_liq 15000). Rollback n/a.

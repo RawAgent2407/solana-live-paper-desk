@@ -563,3 +563,5 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 
 ## ANALYST 2026-12-29 (pass 63, 20:35Z)
 no change: no new closes since last pass (n=71, net -$314.83, fit n=35 -$103.62 / val n=36 -$211.21; bot frozen by daily-loss limit, day_pnl -$47.35). Exit losses: stop_loss 48 / -$414.65, rug_liq_drop 9 / -$181.34, take_profit 11 / +$275.04, time_stop 3 / +$6.12. No new evidence to justify a param change. params.json unchanged {"min_liq": 15000}.
+
+## MANAGER 2026-12-29 21:20Z: no revert. No live ANALYST change (min_liq 15000). n=71, net -$314.83. params.json unchanged. Bot STALE: last data commit 19:20Z (~2h).

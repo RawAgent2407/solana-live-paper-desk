@@ -1,8 +1,12 @@
-# Paper desk report (2026-12-28 23:52:14Z)
+# Paper desk report (2026-12-29 00:02:18Z)
 
-closed 67 | wins 13 | total pnl $-267.48 | today $-20.28 | open 0 | rejected 690
+closed 67 | wins 13 | total pnl $-267.48 | today $+0.00 | open 4 | rejected 720
 
 ## Open
+- CI entry 0.000204 last 0.0002 (-2%)
+- Liberator entry 0.000129 last 0.000127 (-2%)
+- UNRESTRICTED entry 7.99e-05 last 7.83e-05 (-2%)
+- warcoin entry 0.00118 last 0.00115 (-2%)
 
 ## Last 15 closed
 - STARKT stop_loss -41.9% $-8.38

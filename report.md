@@ -1,13 +1,11 @@
-# Paper desk report (2026-12-29 01:02:32Z)
+# Paper desk report (2026-12-29 01:12:35Z)
 
-closed 69 | wins 13 | total pnl $-283.64 | today $-16.16 | open 2 | rejected 724
+closed 70 | wins 13 | total pnl $-304.24 | today $-36.76 | open 1 | rejected 724
 
 ## Open
-- Liberator entry 0.000129 last 0.000131 (+2%)
-- warcoin entry 0.00118 last 0.00122 (+4%)
+- warcoin entry 0.00118 last 0.00109 (-7%)
 
 ## Last 15 closed
-- BANKLESS rug_liq_drop -102.6% $-20.53
 - $1PILLY stop_loss -35.9% $-7.18
 - Hako stop_loss -37.2% $-7.45
 - Cryptokoin stop_loss -38.0% $-7.6
@@ -22,3 +20,4 @@ closed 69 | wins 13 | total pnl $-283.64 | today $-16.16 | open 2 | rejected 724
 - RUSHMINE time_stop +8.1% $+1.62
 - UNRESTRICTED stop_loss -46.7% $-9.34
 - CI stop_loss -34.1% $-6.82
+- Liberator rug_liq_drop -103.0% $-20.6

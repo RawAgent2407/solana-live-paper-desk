@@ -1,21 +1,10 @@
 {
  "open": [
   {
-   "mint": "DsMShNXCkb9LTiEqBsZ3n4M4mesh7w6BTvBaXrLgpump",
-   "sym": "Liberator",
-   "entry": 0.000129336,
-   "last": 0.0001313,
-   "size": 20.0,
-   "t": 1798502537.7517283,
-   "ts": "2026-12-29T00:02:17.751733",
-   "liq0": 22712.02,
-   "pair": "FD8Tm32Vy1gkRh9SdDVHTrmkbB9ZPWPqhHc4fuZ5VC7m"
-  },
-  {
    "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
    "sym": "warcoin",
    "entry": 0.00117504,
-   "last": 0.001224,
+   "last": 0.001091,
    "size": 20.0,
    "t": 1798502538.384364,
    "ts": "2026-12-29T00:02:18.384368",
@@ -1127,6 +1116,22 @@
    "pnl": -6.82,
    "ret": -34.1,
    "tx": "2026-12-29T00:24:55.763761"
+  },
+  {
+   "mint": "DsMShNXCkb9LTiEqBsZ3n4M4mesh7w6BTvBaXrLgpump",
+   "sym": "Liberator",
+   "entry": 0.000129336,
+   "last": 1.293e-06,
+   "size": 20.0,
+   "t": 1798502537.7517283,
+   "ts": "2026-12-29T00:02:17.751733",
+   "liq0": 22712.02,
+   "pair": "FD8Tm32Vy1gkRh9SdDVHTrmkbB9ZPWPqhHc4fuZ5VC7m",
+   "exit": 1.293e-06,
+   "why": "rug_liq_drop",
+   "pnl": -20.6,
+   "ret": -103.0,
+   "tx": "2026-12-29T01:12:35.231547"
   }
  ],
  "seen": {
@@ -1946,5 +1951,5 @@
   "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": "liq 14047"
  },
  "day": "2026-12-29",
- "day_pnl": -16.158028667098293
+ "day_pnl": -36.75808433605357
 }

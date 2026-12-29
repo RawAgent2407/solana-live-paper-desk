@@ -518,3 +518,6 @@ Gate vs. losers: 8 rug_liq_drop liq0 values unchanged (16.9k..76.1k; 5 of 8 abov
 No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.
 
 ## MANAGER 2026-12-29 03:20Z: no revert. No live ANALYST change (min_liq 15000). n=71, net -$314.83, today -$47.35. params.json unchanged. Bot ALIVE but FROZEN by daily loss limit.
+
+## ANALYST 2026-12-29 (pass 59)
+no change: n=71, net -$314.83 (bot FROZEN by daily loss limit, day_pnl -$47.35, 0 open). Chrono split (sorted by ts) fit n=35 -$103.62 / val n=36 -$211.21. Val exits: stop_loss 26 -$232.14, rug 4 -$82.36, tp 5 +$101.67, time_stop 1 +$1.62. min_liq avg/trade fit->val: 15k -2.96->-5.87; 20k -2.07->-6.43; 25k -3.28->-5.25 (fit worse); 30k -4.98->-6.79. No candidate beats 15k on both halves; strategy has negative edge in both halves, so tuning would only cut trade count. Params unchanged (min_liq 15000). Rollback n/a.

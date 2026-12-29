@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2026-12-29 15:20 UTC / 2026-12-29 20:50 IST
+Updated 2026-12-29 18:20 UTC / 2026-12-29 23:50 IST
 
 VERDICT: LOSS (71 closed >= 30; net -$314.83, win rate 13/71 = 18.3%)
-ALIVE: YES (heartbeat). report.md and trades.log updated 15:11:53Z (<10 min old); data commits every ~2.5 min again. No ERROR lines in trades.log. Bot is FROZEN by the daily loss limit (day_pnl -$47.35), so it opens no new trades until the UTC day rolls; 0 open, no new closes since pass 59. (Earlier 10:19Z-~14:50Z gap is resolved.)
+ALIVE: YES (heartbeat). report.md and trades.log updated 18:12Z (<10 min old); data commits every ~2.5 min again. No ERROR lines in trades.log. Bot is FROZEN by the daily loss limit (day_pnl -$47.35), so it opens no new trades until the UTC day rolls; 0 open, no new closes since pass 59. (Earlier 10:19Z-~14:50Z gap is resolved.)
 PROBLEMS NEEDING USER: NONE (paper only; no money at risk).
 
 ## Numbers (state.json)

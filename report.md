@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-29 01:12:35Z)
+# Paper desk report (2026-12-29 01:22:37Z)
 
 closed 70 | wins 13 | total pnl $-304.24 | today $-36.76 | open 1 | rejected 724
 
 ## Open
-- warcoin entry 0.00118 last 0.00109 (-7%)
+- warcoin entry 0.00118 last 0.00149 (+27%)
 
 ## Last 15 closed
 - $1PILLY stop_loss -35.9% $-7.18

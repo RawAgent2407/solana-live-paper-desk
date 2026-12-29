@@ -547,3 +547,5 @@ Gate vs. losers: no new rugs or losers since pass 22; earlier finding unchanged 
 No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.
 
 ## MANAGER 2026-12-29 15:20Z: no revert. No live ANALYST change (min_liq 15000). n=71, net -$314.83. params.json unchanged. Bot ALIVE again (15:11Z), FROZEN by daily loss limit.
+
+## MANAGER 2026-12-29 15:20Z: no revert. No live ANALYST change (min_liq 15000). n=71, net -$314.83. params.json unchanged. Bot ALIVE again (15:11Z), FROZEN by daily loss limit.

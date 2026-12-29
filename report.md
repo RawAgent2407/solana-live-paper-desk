@@ -1,10 +1,10 @@
-# Paper desk report (2026-12-29 00:52:30Z)
+# Paper desk report (2026-12-29 01:02:32Z)
 
 closed 69 | wins 13 | total pnl $-283.64 | today $-16.16 | open 2 | rejected 724
 
 ## Open
-- Liberator entry 0.000129 last 0.00012 (-7%)
-- warcoin entry 0.00118 last 0.00126 (+7%)
+- Liberator entry 0.000129 last 0.000131 (+2%)
+- warcoin entry 0.00118 last 0.00122 (+4%)
 
 ## Last 15 closed
 - BANKLESS rug_liq_drop -102.6% $-20.53

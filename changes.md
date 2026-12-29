@@ -534,3 +534,5 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 no change: n=71 (no new closes since pass 59), net -$314.83, bot still FROZEN by daily loss limit (day_pnl -$47.35, 0 open). Chrono split fit n=35 -$103.62 / val n=36 -$211.21. min_liq avg/trade fit->val: 15k -2.96->-5.87; 20k -2.07->-6.43; 25k -3.28->-5.25; 30k -4.98->-6.79. None beats 15k on both halves; negative edge in both halves. Params unchanged (min_liq 15000). Rollback n/a.
 
 ## MANAGER 2026-12-29 09:20Z: no revert. No live ANALYST change (pass 60 = no change; min_liq 15000). n=71, net -$314.83, today -$47.35. params.json unchanged. Bot ALIVE (09:11Z), FROZEN by daily loss limit.
+
+## MANAGER 2026-12-29 12:20Z: no revert. No live ANALYST change (min_liq 15000). n=71, net -14.83. params.json unchanged. Bot STALE: no data commit since 10:19Z (>2h).

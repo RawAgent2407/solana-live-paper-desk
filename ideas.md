@@ -112,3 +112,4 @@ Using only stored fields on the existing 48 closes, test whether stop_loss gap s
 - (pass 60) Testable: with no new data, do not re-run; when n>=80, check whether stop_loss share of closes (now 48/71=68%) falls under min_liq 25000 on the newest 20 closes only, vs 15000, avg/trade after 4% cost; one key.
 - (pass 61) Testable: bot is stale/frozen; first check Actions health. Once n>=80, run the pass-60 test (min_liq 25000 vs 15000, newest 20 closes, avg/trade after 4% cost, one key) and only then consider a change.
 - (pass 62) Testable: unchanged plan; wait for n>=80 (daily-loss freeze resets at day rollover), then run pass-60 test (min_liq 25000 vs 15000, newest 20 closes, 4% cost, one key). No re-analysis before then.
+- (pass 63) Testable: unchanged; at n>=80 run pass-60 test (min_liq 25000 vs 15000, newest 20 closes, 4% cost, one key). Skip analysis until new closes exist.

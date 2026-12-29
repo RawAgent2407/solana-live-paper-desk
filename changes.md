@@ -554,3 +554,9 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 no change: n=71 closed (unchanged), net -$314.83, 0 open, day_pnl -$47.35, bot FROZEN by daily loss limit (state commits continue but no new closes). No new data to validate on; prior chrono split (fit n=35 -$103.62 / val n=36 -$211.21) showed no candidate beating min_liq 15000 on both halves. Params unchanged (min_liq 15000). Rollback n/a.
 
 ## MANAGER 2026-12-29 18:20Z: no revert. No live ANALYST change (min_liq 15000). n=71, net -$314.83. params.json unchanged. Bot ALIVE (18:12Z), FROZEN by daily loss limit.
+
+## SKEPTIC 2026-12-29 (pass 24, 18:50Z): VERDICT: CLEAR
+Newest ANALYST entry = 2026-12-29 16:35Z ("no change"); no live ANALYST change to revert. params.json confirmed {"min_liq": 15000}.
+Recomputed from state.json: closed n=71, net -$314.83 (matches), 0 open, day_pnl -$47.35, FROZEN by daily loss limit (trades.log through 18:42Z, bot alive). No new closes since pass 59, so the fit n=35 -$103.62 / val n=36 -$211.21 split and the min_liq comparison stand; no threshold beats 15k on both halves.
+Gate vs. losers: no new rugs or losers since pass 22; earlier finding unchanged (liquidity alone is not a rug filter; 6 of 9 rug_liq_drop liq0 values above 22k).
+No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.

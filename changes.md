@@ -539,3 +539,9 @@ no change: n=71 (no new closes since pass 59), net -$314.83, bot still FROZEN by
 
 ## ANALYST 2026-12-29 12:35Z
 no change: n=71 closed (unchanged since pass 59), net -$314.83, bot still FROZEN by daily loss limit (day_pnl -$47.35, 0 open) and no data commit since 10:19Z. No new data to validate on; prior chrono split showed no candidate beating min_liq 15000 on both halves. Params unchanged (min_liq 15000). Rollback n/a.
+
+## SKEPTIC 2026-12-29 (pass 23, 12:50Z): VERDICT: CLEAR
+Newest ANALYST entry = 12:35Z ("no change"); no live ANALYST change to revert. params.json confirmed {"min_liq": 15000}.
+Recomputed from state.json: closed n=71, net -$314.83 (matches), 0 open, day_pnl -$47.35, FROZEN by daily loss limit. No new closes since pass 59, so prior fit n=35 -$103.62 / val n=36 -$211.21 split stands. Heartbeat: last trades.log line 10:17Z, last data commit 10:19Z (>2.5h stale, as MANAGER flagged); bot is frozen anyway, so no trades are being missed.
+Gate vs. losers: no new rugs or losers since pass 22; earlier finding unchanged (liquidity alone is not a rug filter; 6 of 9 rug_liq_drop liq0 values above 22k).
+No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.

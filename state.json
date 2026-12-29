@@ -4,7 +4,7 @@
    "mint": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump",
    "sym": "CI",
    "entry": 0.00020389800000000002,
-   "last": 0.0002415,
+   "last": 0.000243,
    "size": 20.0,
    "t": 1798502537.462317,
    "ts": "2026-12-29T00:02:17.462321",
@@ -15,7 +15,7 @@
    "mint": "DsMShNXCkb9LTiEqBsZ3n4M4mesh7w6BTvBaXrLgpump",
    "sym": "Liberator",
    "entry": 0.000129336,
-   "last": 0.0001292,
+   "last": 0.0001276,
    "size": 20.0,
    "t": 1798502537.7517283,
    "ts": "2026-12-29T00:02:17.751733",
@@ -26,7 +26,7 @@
    "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
    "sym": "warcoin",
    "entry": 0.00117504,
-   "last": 0.001197,
+   "last": 0.001267,
    "size": 20.0,
    "t": 1798502538.384364,
    "ts": "2026-12-29T00:02:18.384368",
@@ -1125,9 +1125,6 @@
   }
  ],
  "seen": {
-  "3D4zGXQFAsnLpY3uKVtfsG1ru3HqRZeFBmsrBTyhpump": 1798416871.449239,
-  "CashUeRcRgxqNHK9Mu1pA8DfrEs492BzL7gUuBf5LtSP": 1798417023.247221,
-  "HpCEM74Tn4LNTfwLDAJK5TnC8umqj28UXPbZuQ2CHsM8": 1798417323.750522,
   "5rsVHUB2asWWUnDeVcbwnk3Pk8SayrYn9QCn2wB7pump": 1798417474.1312144,
   "6XFGMVGtmr2iTW1kgtcjp4VRVt9UF5SHfm4zF4AyRUSH": 1798417926.6173844,
   "CWwULHy2ufWBMVhYV9NJADwjVbzBFouou2KgyzgXcPCT": 1798430280.3116298,
@@ -1215,7 +1212,9 @@
   "zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP": 1798502538.384544,
   "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump": 1798502538.384546,
   "9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump": 1798502840.5374324,
-  "7pvTkBUVr4ubQs6owhELEae53jXZcKMuSJkSWfEnpump": 1798503141.36782
+  "7pvTkBUVr4ubQs6owhELEae53jXZcKMuSJkSWfEnpump": 1798503141.36782,
+  "9nu476w6Dt6fnxqMUpAT3kPE41QcKSR5gZiie77Zpump": 1798503593.748978,
+  "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": 1798503744.0845094
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1939,7 +1938,9 @@
   "zukBq8SuLnHiJwqj4151ZMGBUaiAsQgiuWwCYVAo9FP": "liq 0",
   "4eANLP81aZmUVN3e82wPz62Z4CTTbiEvmQsB73FKpump": "liq 0",
   "9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump": "top1 27.8%",
-  "7pvTkBUVr4ubQs6owhELEae53jXZcKMuSJkSWfEnpump": "liq 0"
+  "7pvTkBUVr4ubQs6owhELEae53jXZcKMuSJkSWfEnpump": "liq 0",
+  "9nu476w6Dt6fnxqMUpAT3kPE41QcKSR5gZiie77Zpump": "age 6m",
+  "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": "liq 14047"
  },
  "day": "2026-12-29",
  "day_pnl": -9.335605690904313

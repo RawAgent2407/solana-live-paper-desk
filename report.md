@@ -1,11 +1,11 @@
-# Paper desk report (2026-12-29 00:12:21Z)
+# Paper desk report (2026-12-29 00:22:24Z)
 
-closed 68 | wins 13 | total pnl $-276.82 | today $-9.34 | open 3 | rejected 722
+closed 68 | wins 13 | total pnl $-276.82 | today $-9.34 | open 3 | rejected 724
 
 ## Open
-- CI entry 0.000204 last 0.000241 (+18%)
-- Liberator entry 0.000129 last 0.000129 (-0%)
-- warcoin entry 0.00118 last 0.0012 (+2%)
+- CI entry 0.000204 last 0.000243 (+19%)
+- Liberator entry 0.000129 last 0.000128 (-1%)
+- warcoin entry 0.00118 last 0.00127 (+8%)
 
 ## Last 15 closed
 - FMM stop_loss -35.0% $-7.01

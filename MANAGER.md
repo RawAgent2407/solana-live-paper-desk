@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2026-12-29 03:20 UTC / 2026-12-29 08:50 IST
+Updated 2026-12-29 06:20 UTC / 2026-12-29 11:50 IST
 
 VERDICT: LOSS (71 closed >= 30; net -$314.83, win rate 13/71 = 18.3%)
-ALIVE: YES. state.json / trades.log / report.md updated 03:12Z (<30 min). Bot is FROZEN by the daily loss limit (day_pnl -$47.35), so only FROZEN heartbeat lines are being written; this is correct behavior. No ERROR lines in trades.log.
+ALIVE: YES. state.json / trades.log / report.md updated 06:11Z (<30 min). Bot is FROZEN by the daily loss limit (day_pnl -$47.35), so only FROZEN heartbeat lines are being written; this is correct behavior. No ERROR lines in trades.log.
 PROBLEMS NEEDING USER: NONE (strategy is losing; paper only, no action required).
 
 ## Numbers (state.json)
@@ -16,4 +16,4 @@ PROBLEMS NEEDING USER: NONE (strategy is losing; paper only, no action required)
 3. Win rate 18.3%: take-profits (+$275) cover only ~46% of the loss total. Per-trade edge is negative on both chronological halves; raising min_liq only cuts trade count.
 
 ## Changes review
-No live ANALYST change (pass 58 = no change; min_liq 15000). No revert. params.json unchanged.
+No live ANALYST change (pass 59 = no change; min_liq 15000). No revert. params.json unchanged.

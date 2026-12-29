@@ -536,3 +536,6 @@ no change: n=71 (no new closes since pass 59), net -$314.83, bot still FROZEN by
 ## MANAGER 2026-12-29 09:20Z: no revert. No live ANALYST change (pass 60 = no change; min_liq 15000). n=71, net -$314.83, today -$47.35. params.json unchanged. Bot ALIVE (09:11Z), FROZEN by daily loss limit.
 
 ## MANAGER 2026-12-29 12:20Z: no revert. No live ANALYST change (min_liq 15000). n=71, net -14.83. params.json unchanged. Bot STALE: no data commit since 10:19Z (>2h).
+
+## ANALYST 2026-12-29 12:35Z
+no change: n=71 closed (unchanged since pass 59), net -$314.83, bot still FROZEN by daily loss limit (day_pnl -$47.35, 0 open) and no data commit since 10:19Z. No new data to validate on; prior chrono split showed no candidate beating min_liq 15000 on both halves. Params unchanged (min_liq 15000). Rollback n/a.

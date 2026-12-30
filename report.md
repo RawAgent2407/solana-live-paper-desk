@@ -1,12 +1,12 @@
-# Paper desk report (2026-12-30 00:40:08Z)
+# Paper desk report (2026-12-30 00:50:11Z)
 
-closed 74 | wins 14 | total pnl $-311.02 | today $+3.81 | open 4 | rejected 763
+closed 74 | wins 14 | total pnl $-311.02 | today $+3.81 | open 4 | rejected 764
 
 ## Open
-- Max entry 0.00111 last 0.000826 (-26%)
-- 2027 entry 0.000407 last 0.000464 (+14%)
-- MEME2027 entry 0.000129 last 0.000126 (-2%)
-- AI entry 9.99e-05 last 9.79e-05 (-2%)
+- Max entry 0.00111 last 0.00121 (+9%)
+- 2027 entry 0.000407 last 0.000375 (-8%)
+- MEME2027 entry 0.000129 last 0.000138 (+7%)
+- AI entry 9.99e-05 last 0.000138 (+38%)
 
 ## Last 15 closed
 - $1T stop_loss -50.7% $-10.14

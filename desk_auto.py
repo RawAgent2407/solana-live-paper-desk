@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Autonomous PAPER-ONLY memecoin desk. No keys, no wallet, no real orders. Run every few minutes."""
-import json, os, time, urllib.request, datetime as dt, fcntl
+"""Autonomous PAPER-ONLY memecoin desk. No keys, no wallet, no real orders. Run every few minutes; `exits` = only check open positions."""
+import json, os, sys, time, urllib.request, datetime as dt, fcntl
 H = os.path.expanduser("~/trading-desk"); A = os.environ.get("DESK_DIR", H + "/auto")
 ST = A + "/state.json"; LOG = A + "/trades.log"; REP = A + "/report.md"
 KEY = os.environ.get("HELIUS_KEY") or open(H + "/.helius_key").read().strip()
@@ -31,8 +31,20 @@ def rpc(m, p):
 def log(s):
     open(LOG, "a").write(f"{now():%F %T}Z {s}\n".replace(KEY, "***"))
 def load():
-    if os.path.exists(ST): return json.load(open(ST))
-    return dict(open=[], closed=[], seen={}, killed={}, day=str(now().date()), day_pnl=0.0)
+    S = json.load(open(ST)) if os.path.exists(ST) else dict(open=[], closed=[], seen={}, killed={}, day=str(now().date()), day_pnl=0.0, v=2)
+    if S.get("v") != 2:  # v1 double-charged costs and had no balance check: archive it, start a fresh $200 account
+        S.update(v=2, archive=S["closed"], closed=[], day_pnl=0.0)
+    return S
+def net_ret(pos, px):  # cost charged once, here; a position cannot lose more than its stake
+    return max(px / pos["entry"] - 1 - CFG["cost"], -1.0)
+def balance(S): return CFG["bankroll"] + sum(x["pnl"] for x in S["closed"])
+def daily_hit(S, positions):  # today's realized plus open (unrealized) P&L
+    open_pnl = sum(x["size"] * net_ret(x, x["last"]) for x in positions)
+    return S["day_pnl"] + open_pnl <= -CFG["bankroll"] * CFG["daily_loss_pct"] / 100
+def close(S, pos, px, why):
+    ret = net_ret(pos, px); pnl = pos["size"] * ret
+    S["day_pnl"] += pnl; pos.update(exit=px, why=why, pnl=round(pnl, 2), ret=round(ret * 100, 1), tx=now().isoformat())
+    S["closed"].append(pos); log(f"EXIT {pos['sym']} {why} {ret*100:+.1f}% pnl ${pnl:+.2f}")
 def pairs(mints):
     out = {}
     for i in range(0, len(mints), 30):
@@ -75,7 +87,7 @@ def risk(m, p):
     if not q.get("outAmount") or float(q.get("priceImpactPct") or 99) * 100 > CFG["max_impact"]: return 0, "sell sim failed"
     return 1, f"ok top1={wal[0]:.1f}% top10={sum(wal[:10]):.1f}% impact={float(q['priceImpactPct'])*100:.2f}%"
 
-def main():
+def main(scan=True):
     lock = open(A + "/.lock", "w")
     try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except OSError: return
@@ -96,21 +108,23 @@ def main():
                 elif ret >= CFG["tp"]: why = "take_profit"
                 elif ret <= CFG["sl"]: why = "stop_loss"
                 elif held >= CFG["max_hold_h"]: why = "time_stop"
-            if why:
-                ret = px / pos["entry"] - 1 - CFG["cost"]; pnl = pos["size"] * ret
-                S["day_pnl"] += pnl; pos.update(exit=px, why=why, pnl=round(pnl, 2), ret=round(ret * 100, 1), tx=now().isoformat())
-                S["closed"].append(pos); log(f"EXIT {pos['sym']} {why} {ret*100:+.1f}% pnl ${pnl:+.2f}")
+            if why: close(S, pos, px, why)
             else: keep.append(pos)
+        if keep and daily_hit(S, keep):
+            for pos in keep: close(S, pos, pos["last"], "daily_limit")
+            keep = []
         S["open"] = keep
     # ---- discover + enter
-    frozen = S["day_pnl"] <= -CFG["bankroll"] * CFG["daily_loss_pct"] / 100
-    if frozen: log("FROZEN daily loss limit")
+    def cash(): return balance(S) - sum(x["size"] for x in S["open"])
+    if not scan: pass
+    elif daily_hit(S, S["open"]): log("FROZEN daily loss limit")
+    elif cash() < CFG["size"]: log("NO CASH, no new entries")
     elif len(S["open"]) < CFG["max_open"]:
         prof = [x["tokenAddress"] for x in get("https://api.dexscreener.com/token-profiles/latest/v1") if x.get("chainId") == "solana"]
         prof += [x["tokenAddress"] for x in get("https://api.dexscreener.com/token-boosts/latest/v1") if x.get("chainId") == "solana"]
-        cand = [m for m in dict.fromkeys(prof) if m not in S["killed"] and m not in {x["mint"] for x in S["open"]} and m not in {x["mint"] for x in S["closed"]}]
+        cand = [m for m in dict.fromkeys(prof) if m not in S["killed"] and m not in {x["mint"] for x in S["open"]} and m not in {x["mint"] for x in S["closed"] + S.get("archive", [])}]
         for m, p in pairs(cand[:60]).items():
-            if len(S["open"]) >= CFG["max_open"]: break
+            if len(S["open"]) >= CFG["max_open"] or cash() < CFG["size"]: break
             if time.time() - S["seen"].get(m, 0) < 600: continue
             S["seen"][m] = time.time()
             try: ok, why = risk(m, p)
@@ -119,15 +133,15 @@ def main():
                 if not why.startswith("error") and why not in ("age 0m",): S["killed"][m] = why
                 continue
             px = float(p["priceUsd"])
-            S["open"].append(dict(mint=m, sym=p["baseToken"]["symbol"], entry=px * (1 + CFG["cost"] / 2), last=px, size=CFG["size"],
+            S["open"].append(dict(mint=m, sym=p["baseToken"]["symbol"], entry=px, last=px, size=CFG["size"],
                                   t=time.time(), ts=now().isoformat(), liq0=(p["liquidity"] or {})["usd"], pair=p["pairAddress"]))
             log(f"ENTER {p['baseToken']['symbol']} {m} @ {px} {why}")
     S["seen"] = {k: v for k, v in S["seen"].items() if time.time() - v < 86400}
     json.dump(S, open(ST, "w"), indent=1)
     c = S["closed"]; w = [x for x in c if x["pnl"] > 0]; tot = sum(x["pnl"] for x in c)
-    open(REP, "w").write(f"# Paper desk report ({now():%F %T}Z)\n\nclosed {len(c)} | wins {len(w)} | total pnl ${tot:+.2f} | today ${S['day_pnl']:+.2f} | open {len(S['open'])} | rejected {len(S['killed'])}\n\n## Open\n" +
+    open(REP, "w").write(f"# Paper desk report ({now():%F %T}Z)\n\nclosed {len(c)} | wins {len(w)} | total pnl ${tot:+.2f} | today ${S['day_pnl']:+.2f} | balance ${balance(S):.2f} | open {len(S['open'])} | rejected {len(S['killed'])}\n\n## Open\n" +
         "".join(f"- {x['sym']} entry {x['entry']:.3g} last {x['last']:.3g} ({(x['last']/x['entry']-1)*100:+.0f}%)\n" for x in S["open"]) +
         "\n## Last 15 closed\n" + "".join(f"- {x['sym']} {x['why']} {x['ret']:+}% ${x['pnl']:+}\n" for x in c[-15:]))
 if __name__ == "__main__":
-    try: main()
+    try: main(scan="exits" not in sys.argv)
     except Exception as e: log("ERROR " + repr(e)[:200])

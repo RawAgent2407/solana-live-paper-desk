@@ -4361,3 +4361,4 @@
 2026-12-30 00:12:32Z EXIT BRIAN take_profit +100.0% pnl $+20.00
 2026-12-30 00:25:05Z EXIT QZEC stop_loss -36.2% pnl $-7.23
 2026-12-30 00:40:08Z ENTER AI BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump @ 9.792e-05 ok top1=3.8% top10=20.8% impact=1.22%
+2026-12-30 01:25:20Z EXIT 2027 stop_loss -41.1% pnl $-8.22

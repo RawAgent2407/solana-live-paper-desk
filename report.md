@@ -1,15 +1,13 @@
-# Paper desk report (2026-12-30 01:20:18Z)
+# Paper desk report (2026-12-30 01:30:21Z)
 
-closed 74 | wins 14 | total pnl $-311.02 | today $+3.81 | open 4 | rejected 768
+closed 75 | wins 14 | total pnl $-319.24 | today $-4.42 | open 3 | rejected 770
 
 ## Open
-- Max entry 0.00111 last 0.00131 (+18%)
-- 2027 entry 0.000407 last 0.000471 (+16%)
-- MEME2027 entry 0.000129 last 0.000107 (-17%)
-- AI entry 9.99e-05 last 0.000103 (+3%)
+- Max entry 0.00111 last 0.0013 (+17%)
+- MEME2027 entry 0.000129 last 0.00014 (+8%)
+- AI entry 9.99e-05 last 8.76e-05 (-12%)
 
 ## Last 15 closed
-- $1T stop_loss -50.7% $-10.14
 - CLARK stop_loss -45.9% $-9.17
 - MISO stop_loss -36.1% $-7.21
 - MEOWZILLA take_profit +99.1% $+19.82
@@ -24,3 +22,4 @@ closed 74 | wins 14 | total pnl $-311.02 | today $+3.81 | open 4 | rejected 768
 - OBL stop_loss -44.8% $-8.96
 - BRIAN take_profit +100.0% $+20.0
 - QZEC stop_loss -36.2% $-7.23
+- 2027 stop_loss -41.1% $-8.22

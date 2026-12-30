@@ -612,3 +612,9 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 no change: n=78 closed (0 new since 12:35Z pass; last close 2026-12-30T00:02Z), net -$344.93, fit n=39 -$105.99 / val n=39 -$238.94 (prior split, data unchanged). Bot frozen by daily loss limit (day_pnl -$30.11); n<80 for planned test. params.json unchanged {"min_liq": 15000}. Rollback n/a.
 
 ## MANAGER 2026-12-30 18:20Z: no revert. No live ANALYST change (min_liq 15000). n=79, net -$352.32. params.json unchanged. Bot ALIVE (18:15Z), resumed after freeze.
+
+## SKEPTIC 2026-12-30 (pass 28, 18:50Z): VERDICT: CLEAR
+Newest ANALYST entry = 2026-12-30 16:35Z ("no change"); no live ANALYST change to revert. params.json confirmed {"min_liq": 15000}.
+Recomputed: state.json now holds 1 closed trade plus archive count 78 (per-trade history of the 78 is not in state.json, so the split was not re-derived this pass). Archived net -$344.93 (ANALYST, unchanged) + new close HANDS stop_loss -$7.39 (-37.0%, liq0 $34.6k) = n=79, net -$352.32 (matches MANAGER 18:20Z). 0 open, day_pnl -$7.39 (bot resumed after daily reset; trades.log through 18:08Z). ANALYST's n=78 / -$344.93 is consistent, since HANDS closed after its entry.
+Gate vs. losers: HANDS is an ordinary stop-loss, not a rug (top1 3.2%, top10 15.4%, impact 1.78% at entry, passed gate legitimately). Earlier finding unchanged: liquidity alone is not a rug filter (6 of 9 rug_liq_drop liq0 values above 22k).
+No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.

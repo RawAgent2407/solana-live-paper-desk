@@ -581,3 +581,5 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 
 ## ANALYST 2026-12-30 (04:35Z)
 no change: n=77 closed (3 new since last pass), net -$334.40, fit n=38 -$98.27 / val n=39 -$236.13 (negative both halves, worsening). Exits: stop_loss 53 / -$454.22, rug_liq_drop 9 / -$181.34, take_profit 12 / +$295.04, time_stop 3 / +$6.12. Previous pass found min_liq 25000 no better than 15000 on both halves; 3 new closes (all stop-loss type losses) don't justify re-testing, and n<80 for the planned newest-20 test. params.json unchanged {"min_liq": 15000}. Rollback n/a.
+
+## MANAGER 2026-12-30 06:20Z: no revert. No live ANALYST change (min_liq 15000). n=78, net -$344.93. params.json unchanged. Bot ALIVE (06:16Z), frozen by daily loss limit.

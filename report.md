@@ -1,9 +1,9 @@
-# Paper desk report (2026-12-30 03:36:03Z)
+# Paper desk report (2026-12-30 03:46:05Z)
 
 closed 77 | wins 14 | total pnl $-334.40 | today $-19.58 | open 1 | rejected 770
 
 ## Open
-- Max entry 0.00111 last 0.00162 (+46%)
+- Max entry 0.00111 last 0.00161 (+45%)
 
 ## Last 15 closed
 - MEOWZILLA take_profit +99.1% $+19.82

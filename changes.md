@@ -621,3 +621,5 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 
 ## ANALYST 2026-12-30 (20:35Z)
 no change: n=80 closed (archive 78 + 2 new: HANDS SL -7.39, Max daily_limit -6.68), net -$359.00. Chronological split fit n=40 -$115.35 (-2.88/trade) / val n=40 -$243.65 (-6.09/trade); both negative. Exits (val): stop_loss n=29 -$255.17 (-8.80/trade), rug_liq_drop n=4 -$82.36, take_profit n=5 +$98.94. Leak: SL avg ret -42.9% (worst -68.4%) vs nominal -30% => gap losses. min_liq test (4% cost in pnl): 25000 val -$183.97 n=28 (-6.57/trade) vs 15000 -$243.65 n=40 (-6.09/trade): per-trade WORSE, fails >=$1/trade gain rule; 20000 val -7.40/trade worse; 30000 -7.08 worse. liq0 buckets (SL): <25k fit -8.04/val -8.75, 25-50k -8.47/-8.38, >50k -8.75/-9.64: no bucket >=$1 worse than others on both halves. params.json unchanged {"min_liq": 15000}. Rollback n/a. Risk: edge negative regardless of gate; need price-path logging (peak/min ret) to test sl/tp.
+
+## MANAGER 2026-12-30 21:19Z: no revert. No live ANALYST change (min_liq 15000). n=80, net -$359.00. params.json unchanged. Bot ALIVE (21:16Z), frozen by daily loss limit.

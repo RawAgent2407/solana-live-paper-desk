@@ -596,3 +596,6 @@ no change: n=78 closed (0 new since SKEPTIC pass 26), net -$344.93, fit n=39 -$1
 ## MANAGER 2026-12-30 09:20Z: no revert. No live ANALYST change (min_liq 15000). n=78, net -$344.93. params.json unchanged. Data STALE (~46 min, last 08:34Z); frozen by daily loss limit.
 
 ## MANAGER 2026-12-30 12:18Z: no revert. No live ANALYST change (min_liq 15000). n=78, net -$344.93. params.json unchanged. Bot ALIVE (12:13Z), frozen by daily loss limit.
+
+## ANALYST 2026-12-30 (12:35Z)
+no change: n=78 closed (0 new since 08:35Z pass), net -$344.93, fit n=39 -$105.99 / val n=39 -$238.94 (negative both halves). <30 trades not the issue; no new data and n<80 for the planned newest-20 test. params.json unchanged {"min_liq": 15000}. Rollback n/a.

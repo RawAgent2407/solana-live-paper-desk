@@ -4,7 +4,7 @@
    "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
    "sym": "Max",
    "entry": 0.00110976,
-   "last": 0.001272,
+   "last": 0.000826,
    "size": 20.0,
    "t": 1798588949.595462,
    "ts": "2026-12-30T00:02:29.595466",
@@ -15,7 +15,7 @@
    "mint": "GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump",
    "sym": "2027",
    "entry": 0.000406776,
-   "last": 0.0005478,
+   "last": 0.0004643,
    "size": 20.0,
    "t": 1798588949.843081,
    "ts": "2026-12-30T00:02:29.843084",
@@ -26,12 +26,23 @@
    "mint": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump",
    "sym": "MEME2027",
    "entry": 0.00012892800000000002,
-   "last": 0.0001251,
+   "last": 0.0001262,
    "size": 20.0,
    "t": 1798589100.2945478,
    "ts": "2026-12-30T00:05:00.294551",
    "liq0": 31253.9,
    "pair": "3XtpDUb3b8biCJwPbQaYBW9y2iuqroMBJLTosy4hWeeH"
+  },
+  {
+   "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+   "sym": "AI",
+   "entry": 9.98784e-05,
+   "last": 9.792e-05,
+   "size": 20.0,
+   "t": 1798591208.4726357,
+   "ts": "2026-12-30T00:40:08.472640",
+   "liq0": 26137.65,
+   "pair": "AiFMhg7V2VBpWm5GgSv5PKgEYjHzqnydw9PnRuBiaAvC"
   }
  ],
  "closed": [
@@ -1264,7 +1275,9 @@
   "29Lwyf8F3P6jaLPKVXxWAMkk2xWnuFUNNCa78QuJpump": 1798589552.705213,
   "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798589552.7052152,
   "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798590155.0033984,
-  "12XJCbYGnbKjBM9WmYFpioDdGA9TTPJzt8HYqiyKpump": 1798590305.2837012
+  "12XJCbYGnbKjBM9WmYFpioDdGA9TTPJzt8HYqiyKpump": 1798590305.2837012,
+  "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798591208.1072364,
+  "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump": 1798591208.107259
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -2028,7 +2041,8 @@
   "29Lwyf8F3P6jaLPKVXxWAMkk2xWnuFUNNCa78QuJpump": "liq 0",
   "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": "liq 1547",
   "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": "liq 0",
-  "12XJCbYGnbKjBM9WmYFpioDdGA9TTPJzt8HYqiyKpump": "liq 0"
+  "12XJCbYGnbKjBM9WmYFpioDdGA9TTPJzt8HYqiyKpump": "liq 0",
+  "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": "age 6m"
  },
  "day": "2026-12-30",
  "day_pnl": 3.8050260759405807

@@ -4,23 +4,12 @@
    "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
    "sym": "Max",
    "entry": 0.00110976,
-   "last": 0.001677,
+   "last": 0.001618,
    "size": 20.0,
    "t": 1798588949.595462,
    "ts": "2026-12-30T00:02:29.595466",
    "liq0": 69577.15,
    "pair": "ArFbfr7Yg9XMEZWRYJzRnSdhBWCrczLfiXxx5VHi2CPm"
-  },
-  {
-   "mint": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump",
-   "sym": "MEME2027",
-   "entry": 0.00012892800000000002,
-   "last": 0.0001224,
-   "size": 20.0,
-   "t": 1798589100.2945478,
-   "ts": "2026-12-30T00:05:00.294551",
-   "liq0": 31253.9,
-   "pair": "3XtpDUb3b8biCJwPbQaYBW9y2iuqroMBJLTosy4hWeeH"
   }
  ],
  "closed": [
@@ -1239,6 +1228,22 @@
    "pnl": -6.85,
    "ret": -34.2,
    "tx": "2026-12-30T01:35:23.123082"
+  },
+  {
+   "mint": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump",
+   "sym": "MEME2027",
+   "entry": 0.00012892800000000002,
+   "last": 8.05e-05,
+   "size": 20.0,
+   "t": 1798589100.2945478,
+   "ts": "2026-12-30T00:05:00.294551",
+   "liq0": 31253.9,
+   "pair": "3XtpDUb3b8biCJwPbQaYBW9y2iuqroMBJLTosy4hWeeH",
+   "exit": 8.05e-05,
+   "why": "stop_loss",
+   "pnl": -8.31,
+   "ret": -41.6,
+   "tx": "2026-12-30T03:33:33.317188"
   }
  ],
  "seen": {
@@ -2069,5 +2074,5 @@
   "8z55XXNPSr6XDAuEyDgaVYgqvMmeVAgpTexAXLGzpump": "buy ratio"
  },
  "day": "2026-12-30",
- "day_pnl": -11.267063025530177
+ "day_pnl": -19.57947305283224
 }

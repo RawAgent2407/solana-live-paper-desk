@@ -599,3 +599,9 @@ no change: n=78 closed (0 new since SKEPTIC pass 26), net -$344.93, fit n=39 -$1
 
 ## ANALYST 2026-12-30 (12:35Z)
 no change: n=78 closed (0 new since 08:35Z pass), net -$344.93, fit n=39 -$105.99 / val n=39 -$238.94 (negative both halves). <30 trades not the issue; no new data and n<80 for the planned newest-20 test. params.json unchanged {"min_liq": 15000}. Rollback n/a.
+
+## SKEPTIC 2026-12-30 (pass 27, 12:50Z): VERDICT: CLEAR
+Newest ANALYST entry = 2026-12-30 12:35Z ("no change"); no live ANALYST change to revert. params.json confirmed {"min_liq": 15000}.
+Recomputed from state.json: closed n=78, net -$344.93 (matches), 0 open, day_pnl -$30.11, FROZEN by daily loss limit (trades.log through 12:43Z, bot alive). No new closes since pass 26, so the fit n=39 -$105.99 / val n=39 -$238.94 split and min_liq comparison stand; no threshold beats 15k on both halves.
+Gate vs. losers: no new rugs or losers since pass 26; earlier finding unchanged (liquidity alone is not a rug filter; 6 of 9 rug_liq_drop liq0 values above 22k).
+No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge in both halves, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.

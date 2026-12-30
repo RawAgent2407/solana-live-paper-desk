@@ -1,15 +1,13 @@
-# Paper desk report (2026-12-30 00:20:03Z)
+# Paper desk report (2026-12-30 00:30:05Z)
 
-closed 73 | wins 14 | total pnl $-303.79 | today $+11.04 | open 4 | rejected 760
+closed 74 | wins 14 | total pnl $-311.02 | today $+3.81 | open 3 | rejected 762
 
 ## Open
-- QZEC entry 0.00112 last 0.000858 (-23%)
-- Max entry 0.00111 last 0.000987 (-11%)
-- 2027 entry 0.000407 last 0.0005 (+23%)
-- MEME2027 entry 0.000129 last 0.00012 (-7%)
+- Max entry 0.00111 last 0.00127 (+15%)
+- 2027 entry 0.000407 last 0.000548 (+35%)
+- MEME2027 entry 0.000129 last 0.000125 (-3%)
 
 ## Last 15 closed
-- 1SOL stop_loss -68.4% $-13.68
 - $1T stop_loss -50.7% $-10.14
 - CLARK stop_loss -45.9% $-9.17
 - MISO stop_loss -36.1% $-7.21
@@ -24,3 +22,4 @@ closed 73 | wins 14 | total pnl $-303.79 | today $+11.04 | open 4 | rejected 760
 - warcoin stop_loss -53.0% $-10.59
 - OBL stop_loss -44.8% $-8.96
 - BRIAN take_profit +100.0% $+20.0
+- QZEC stop_loss -36.2% $-7.23

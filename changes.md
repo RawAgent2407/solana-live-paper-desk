@@ -594,3 +594,5 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 no change: n=78 closed (0 new since SKEPTIC pass 26), net -$344.93, fit n=39 -$105.99 / val n=39 -$238.94 (negative on both halves, worsening). Val exits: stop_loss 29/-$257.14, rug_liq_drop 4/-$82.36, take_profit 5/+$98.94, time_stop 1/+$1.62. No new data, and the earlier min_liq 25000 vs 15000 test already failed on both halves; n<80 for the planned newest-20 test. params.json unchanged {"min_liq": 15000}. Rollback n/a.
 
 ## MANAGER 2026-12-30 09:20Z: no revert. No live ANALYST change (min_liq 15000). n=78, net -$344.93. params.json unchanged. Data STALE (~46 min, last 08:34Z); frozen by daily loss limit.
+
+## MANAGER 2026-12-30 12:18Z: no revert. No live ANALYST change (min_liq 15000). n=78, net -$344.93. params.json unchanged. Bot ALIVE (12:13Z), frozen by daily loss limit.

@@ -1,16 +1,14 @@
-# Paper desk report (2026-12-30 00:10:00Z)
+# Paper desk report (2026-12-30 00:20:03Z)
 
-closed 72 | wins 13 | total pnl $-323.79 | today $-8.96 | open 5 | rejected 748
+closed 73 | wins 14 | total pnl $-303.79 | today $+11.04 | open 4 | rejected 760
 
 ## Open
-- BRIAN entry 7.56e-05 last 7.28e-05 (-4%)
-- QZEC entry 0.00112 last 0.00123 (+10%)
-- Max entry 0.00111 last 0.00136 (+23%)
-- 2027 entry 0.000407 last 0.000474 (+17%)
-- MEME2027 entry 0.000129 last 0.000125 (-3%)
+- QZEC entry 0.00112 last 0.000858 (-23%)
+- Max entry 0.00111 last 0.000987 (-11%)
+- 2027 entry 0.000407 last 0.0005 (+23%)
+- MEME2027 entry 0.000129 last 0.00012 (-7%)
 
 ## Last 15 closed
-- Cryptokoin stop_loss -38.0% $-7.6
 - 1SOL stop_loss -68.4% $-13.68
 - $1T stop_loss -50.7% $-10.14
 - CLARK stop_loss -45.9% $-9.17
@@ -25,3 +23,4 @@ closed 72 | wins 13 | total pnl $-323.79 | today $-8.96 | open 5 | rejected 748
 - Liberator rug_liq_drop -103.0% $-20.6
 - warcoin stop_loss -53.0% $-10.59
 - OBL stop_loss -44.8% $-8.96
+- BRIAN take_profit +100.0% $+20.0

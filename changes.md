@@ -605,3 +605,5 @@ Newest ANALYST entry = 2026-12-30 12:35Z ("no change"); no live ANALYST change t
 Recomputed from state.json: closed n=78, net -$344.93 (matches), 0 open, day_pnl -$30.11, FROZEN by daily loss limit (trades.log through 12:43Z, bot alive). No new closes since pass 26, so the fit n=39 -$105.99 / val n=39 -$238.94 split and min_liq comparison stand; no threshold beats 15k on both halves.
 Gate vs. losers: no new rugs or losers since pass 26; earlier finding unchanged (liquidity alone is not a rug filter; 6 of 9 rug_liq_drop liq0 values above 22k).
 No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge in both halves, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.
+
+## MANAGER 2026-12-30 15:19Z: no revert. No live ANALYST change (min_liq 15000). n=78, net -$344.93. params.json unchanged. Bot ALIVE (15:11Z), frozen by daily loss limit.

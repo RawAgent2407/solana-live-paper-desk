@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2026-12-30 12:18 UTC / 2026-12-30 17:48 IST
+Updated 2026-12-30 15:19 UTC / 2026-12-30 20:49 IST
 
 VERDICT: LOSS (78 closed >= 30; net -$344.93, win rate 14/78 = 17.9%)
-ALIVE: YES. Last trades.log line and data commit 12:13Z (~5 min old). 0 ERROR lines. (The 09:20Z stale warning has cleared.) Bot is FROZEN by daily loss limit (day P&L -$30.11) until the 12-31 UTC reset, by design; no new trades since 08:34Z.
+ALIVE: YES. Last trades.log line and data commit 15:09-15:11Z (~9 min old). 0 ERROR lines. Bot is FROZEN by daily loss limit (day P&L -$30.11) until the 12-31 UTC reset, by design; no new trades since ~08:34Z.
 PROBLEMS NEEDING USER: NONE (paper only, no money at risk). Note: strategy has negative edge.
 
 ## Numbers (state.json)

@@ -567,3 +567,6 @@ no change: no new closes since last pass (n=71, net -$314.83, fit n=35 -$103.62 
 ## MANAGER 2026-12-29 21:20Z: no revert. No live ANALYST change (min_liq 15000). n=71, net -$314.83. params.json unchanged. Bot STALE: last data commit 19:20Z (~2h).
 
 ## MANAGER 2026-12-30 00:20Z: no revert. No live ANALYST change (min_liq 15000). n=72, net -$323.79. params.json unchanged. Bot ALIVE (00:10Z).
+
+## ANALYST 2026-12-30 (00:35Z)
+no change: n=74 closed (3 new), net -$311.02, fit n=37 -$121.00 / val n=37 -$190.02. Exits: stop_loss 50 / -$430.84, rug_liq_drop 9 / -$181.34, take_profit 12 / +$295.04, time_stop 3 / +$6.12. min_liq 25000 vs 15000: fit n=22 -$82.99 (-$3.77/trade vs -$3.27) worse, val n=24 -$120.98 (-$5.04/trade vs -$5.14) ~equal; no improvement on both halves, so fails. n<80 for the planned newest-20 test. params.json unchanged {"min_liq": 15000}. Rollback n/a.

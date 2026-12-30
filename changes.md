@@ -570,3 +570,9 @@ no change: no new closes since last pass (n=71, net -$314.83, fit n=35 -$103.62 
 
 ## ANALYST 2026-12-30 (00:35Z)
 no change: n=74 closed (3 new), net -$311.02, fit n=37 -$121.00 / val n=37 -$190.02. Exits: stop_loss 50 / -$430.84, rug_liq_drop 9 / -$181.34, take_profit 12 / +$295.04, time_stop 3 / +$6.12. min_liq 25000 vs 15000: fit n=22 -$82.99 (-$3.77/trade vs -$3.27) worse, val n=24 -$120.98 (-$5.04/trade vs -$5.14) ~equal; no improvement on both halves, so fails. n<80 for the planned newest-20 test. params.json unchanged {"min_liq": 15000}. Rollback n/a.
+
+## SKEPTIC 2026-12-30 (pass 25, 00:50Z): VERDICT: CLEAR
+Newest ANALYST entry = 2026-12-30 00:35Z ("no change"); no live ANALYST change to revert. params.json confirmed {"min_liq": 15000}.
+Recomputed from state.json: closed n=74, net -$311.02 (matches), 4 open, new day 12-30 day_pnl +$3.81 (bot unfrozen after daily reset, trades.log through 00:40Z). Chrono split by tx: fit n=37 -$121.00 / val n=37 -$190.02 (matches). Val by exit: stop_loss 26/-$230.95, take_profit 6/+$121.67, rug_liq_drop 4/-$82.36, time_stop 1/+$1.62. Avg/trade by min_liq (fit->val): 15k -3.27->-5.14; 20k -2.46->-6.39; 25k -3.77->-5.04 (n 22/24; ANALYST's -$82.99/-$120.98 match); 30k -4.98->-6.82. No threshold beats 15k on both halves; ANALYST's "fails" conclusion holds.
+Gate vs. losers: 9 rug_liq_drop liq0 values unchanged (16.9k..76.1k; 6 of 9 above 22k), so liquidity alone is not a rug filter. Newest closes (OBL stop, BRIAN take_profit, QZEC stop -36%) are ordinary; no new rugs. Worst ret -103.4%.
+No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge in both halves, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.

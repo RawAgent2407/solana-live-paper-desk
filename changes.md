@@ -583,3 +583,9 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 no change: n=77 closed (3 new since last pass), net -$334.40, fit n=38 -$98.27 / val n=39 -$236.13 (negative both halves, worsening). Exits: stop_loss 53 / -$454.22, rug_liq_drop 9 / -$181.34, take_profit 12 / +$295.04, time_stop 3 / +$6.12. Previous pass found min_liq 25000 no better than 15000 on both halves; 3 new closes (all stop-loss type losses) don't justify re-testing, and n<80 for the planned newest-20 test. params.json unchanged {"min_liq": 15000}. Rollback n/a.
 
 ## MANAGER 2026-12-30 06:20Z: no revert. No live ANALYST change (min_liq 15000). n=78, net -$344.93. params.json unchanged. Bot ALIVE (06:16Z), frozen by daily loss limit.
+
+## SKEPTIC 2026-12-30 (pass 26, 06:50Z): VERDICT: CLEAR
+Newest ANALYST entry = 2026-12-30 04:35Z ("no change"); no live ANALYST change to revert. params.json confirmed {"min_liq": 15000}.
+Recomputed from state.json: closed n=78, net -$344.93, 0 open, day_pnl -$30.11, FROZEN by daily loss limit (trades.log through 06:46Z). ANALYST's n=77 / -$334.40 is consistent (one newer close, Max stop_loss -$10.53). Chrono split by tx now: fit n=39 -$105.99 / val n=39 -$238.94. Val by exit: stop_loss 29/-$257.14, take_profit 5/+$98.94, rug_liq_drop 4/-$82.36, time_stop 1/+$1.62. Avg/trade by min_liq (fit->val): 15k -2.72->-6.13; 20k -1.91->-7.43; 25k -2.83->-6.53 (n 24/26); 30k -5.28->-7.09. No threshold beats 15k on both halves.
+Gate vs. losers: 9 rug_liq_drop liq0 values unchanged (16.9k..76.1k; 6 of 9 above 22k), so liquidity alone is not a rug filter. Newest closes (2027, AI, MEME2027, Max) are ordinary stop_losses at -34% to -53% with liq0 26k-70k; no new rugs. Worst ret -103.4%.
+No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge in both halves and worsening, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.

@@ -1,12 +1,10 @@
-# Paper desk report (2026-12-30 05:06:23Z)
+# Paper desk report (2026-12-30 05:16:26Z)
 
-closed 77 | wins 14 | total pnl $-334.40 | today $-19.58 | open 1 | rejected 770
+closed 78 | wins 14 | total pnl $-344.93 | today $-30.11 | open 0 | rejected 770
 
 ## Open
-- Max entry 0.00111 last 0.00181 (+64%)
 
 ## Last 15 closed
-- MEOWZILLA take_profit +99.1% $+19.82
 - PCT stop_loss -35.1% $-7.03
 - CLAVICULAR stop_loss -37.1% $-7.41
 - BONNIE stop_loss -54.5% $-10.89
@@ -21,3 +19,4 @@ closed 77 | wins 14 | total pnl $-334.40 | today $-19.58 | open 1 | rejected 770
 - 2027 stop_loss -41.1% $-8.22
 - AI stop_loss -34.2% $-6.85
 - MEME2027 stop_loss -41.6% $-8.31
+- Max stop_loss -52.7% $-10.53

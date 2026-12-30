@@ -4351,3 +4351,10 @@
 2026-12-29 23:54:57Z FROZEN daily loss limit
 2026-12-29 23:57:27Z FROZEN daily loss limit
 2026-12-29 23:59:57Z FROZEN daily loss limit
+2026-12-30 00:02:29Z ENTER OBL Hfx5frT7yYfnvkK66tPPenL7ngm5jv48jCdR1RJkpump @ 9.511e-05 ok top1=3.0% top10=22.1% impact=0.19%
+2026-12-30 00:02:29Z ENTER BRIAN GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump @ 7.416e-05 ok top1=6.0% top10=20.9% impact=1.44%
+2026-12-30 00:02:29Z ENTER QZEC 7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump @ 0.001099 ok top1=3.1% top10=30.6% impact=1.05%
+2026-12-30 00:02:29Z ENTER Max DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump @ 0.001088 ok top1=1.1% top10=10.6% impact=0.00%
+2026-12-30 00:02:29Z ENTER 2027 GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump @ 0.0003988 ok top1=2.8% top10=23.3% impact=1.36%
+2026-12-30 00:05:00Z EXIT OBL stop_loss -44.8% pnl $-8.96
+2026-12-30 00:05:00Z ENTER MEME2027 6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump @ 0.0001264 ok top1=3.2% top10=15.0% impact=1.24%

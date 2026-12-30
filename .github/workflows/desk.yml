@@ -30,6 +30,6 @@ jobs:
             if [ $((n % 4)) -eq 0 ]; then
               (cd data && git add -A && git commit -qm "state" && git pull -q --rebase && git push -q) || true
             fi
-            sleep 150
+            for i in 1 2 3 4 5; do sleep 30; python3 desk_auto.py exits || true; done  # watch stops between scans
           done
           (cd data && git add -A && git commit -qm "state" && git pull -q --rebase && git push -q) || true

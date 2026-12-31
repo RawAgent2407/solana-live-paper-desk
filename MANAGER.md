@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2026-12-31 03:19 UTC / 2026-12-31 08:49 IST
+Updated 2026-12-31 06:19 UTC / 2026-12-31 11:49 IST
 
-VERDICT: LOSS (85 closed >= 30; net -$376.60, win rate 14/85 = 16.5%)
-ALIVE: YES. state/trades.log/report.md updated 03:16:50Z (fresh <30 min). 0 ERROR lines. Bot currently FROZEN by daily loss limit (day_pnl -$17.60), expected behaviour.
+ALIVE: QUESTIONABLE. Last data commit/trades.log line 05:24Z/05:22Z = ~55 min ago (>30 min stale). Bot was FROZEN by daily loss limit (day_pnl -$17.60); 0 ERROR lines. Actions schedule may have stopped.
+PROBLEMS NEEDING USER: Bot data stale >30 min (no commits to data since 05:24Z). Check GitHub Actions schedule/workflow on RawAgent2407/solana-live-paper-desk. (Paper only, no money at risk.)
 PROBLEMS NEEDING USER: NONE (paper only). Note: strategy has negative edge.
 
 ## Numbers (state.json: 7 live-list closes + 78 archive)

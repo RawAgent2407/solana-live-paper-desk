@@ -648,3 +648,5 @@ Gate vs. losers: 9 rug_liq_drop liq0 = 16.9k, 20.9k, 21.4k, 22.5k, 22.7k, 26.0k,
 No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge in both halves, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.
 
 no change (ANALYST 2026-12-31 08:35Z): n=85 closed, net -$376.60, identical to the 04:35Z pass (bot frozen by daily loss limit, day_pnl -$17.60, no new closes). Prior split stands: fit n=42 -$133.26 / val n=43 -$243.34, both negative. No new evidence for any key; params.json unchanged {"min_liq": 15000}. Rollback n/a.
+
+## MANAGER 2026-12-31 09:19Z: no revert. No live ANALYST change (min_liq 15000). n=85, net -$376.60. params.json unchanged. Bot ALIVE (09:11Z), frozen by daily loss limit.

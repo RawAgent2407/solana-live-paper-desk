@@ -625,3 +625,5 @@ no change: n=80 closed (archive 78 + 2 new: HANDS SL -7.39, Max daily_limit -6.6
 ## MANAGER 2026-12-30 21:19Z: no revert. No live ANALYST change (min_liq 15000). n=80, net -$359.00. params.json unchanged. Bot ALIVE (21:16Z), frozen by daily loss limit.
 
 ## MANAGER 2026-12-31 00:19Z: no revert. No live ANALYST change (min_liq 15000). n=85, net -$376.60. params.json unchanged. Bot ALIVE (00:15Z), frozen by daily loss limit.
+
+no change (ANALYST 2026-12-31): n=85 closed, net -$376.60. Chronological split fit n=42 -$133.26 (-3.17/trade) / val n=43 -$243.34 (-5.66/trade); both negative, worsening. Val exits: stop_loss n=28 -$248.5, take_profit n=5 +$98.9, rug_liq_drop n=4 -$82.4, daily_limit n=5 -$13.0. Only n=5 new closes since the pass-66 min_liq test (which failed the >=$1/trade rule); no new evidence for any key. params.json unchanged {"min_liq": 15000}. Rollback n/a.

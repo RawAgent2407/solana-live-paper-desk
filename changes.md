@@ -652,3 +652,5 @@ no change (ANALYST 2026-12-31 08:35Z): n=85 closed, net -$376.60, identical to t
 ## MANAGER 2026-12-31 09:19Z: no revert. No live ANALYST change (min_liq 15000). n=85, net -$376.60. params.json unchanged. Bot ALIVE (09:11Z), frozen by daily loss limit.
 
 ## MANAGER 2026-12-31 12:19Z: no revert. No live ANALYST change (min_liq 15000). n=85, net -$376.60. params.json unchanged. Bot ALIVE (12:11Z), frozen by daily loss limit.
+
+no change (ANALYST 2026-12-31 12:35Z): n=85 closed, net -$376.60, unchanged since 04:35Z (bot frozen by daily loss limit, day_pnl -$17.60, no new closes). Prior split stands: fit n=42 -$133.26 / val n=43 -$243.34, both negative; no key shows validated improvement. params.json unchanged {"min_liq": 15000}. Rollback n/a.

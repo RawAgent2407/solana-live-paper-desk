@@ -4776,3 +4776,16 @@
 2026-12-30 23:50:49Z FROZEN daily loss limit
 2026-12-30 23:53:19Z FROZEN daily loss limit
 2026-12-30 23:55:49Z FROZEN daily loss limit
+2026-12-30 23:58:21Z FROZEN daily loss limit
+2026-12-31 00:00:52Z ENTER MM 6bvaYFpx512RBzHE8E4Fhwd2T3haBNRdwNETcN1Kpump @ 0.000288 ok top1=3.3% top10=29.2% impact=1.13%
+2026-12-31 00:00:53Z ENTER RAT 3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump @ 0.0002503 ok top1=3.9% top10=20.7% impact=0.00%
+2026-12-31 00:00:53Z ENTER POPEMAX EGWJ2XeywEXJMQ9HC2YK3pP5xhnxiykv4y9cLvEzpump @ 0.000459 ok top1=1.5% top10=15.2% impact=1.06%
+2026-12-31 00:00:53Z ENTER Max 8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump @ 0.0004622 ok top1=1.0% top10=10.4% impact=0.00%
+2026-12-31 00:00:54Z ENTER WIFYEAR FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump @ 0.0001251 ok top1=3.3% top10=18.0% impact=2.20%
+2026-12-31 00:01:24Z EXIT Max stop_loss -56.2% pnl $-11.24
+2026-12-31 00:01:24Z EXIT MM daily_limit -19.1% pnl $-3.82
+2026-12-31 00:01:24Z EXIT RAT daily_limit -6.4% pnl $-1.28
+2026-12-31 00:01:24Z EXIT POPEMAX daily_limit -3.7% pnl $-0.73
+2026-12-31 00:01:24Z EXIT WIFYEAR daily_limit -2.6% pnl $-0.53
+2026-12-31 00:03:24Z FROZEN daily loss limit
+2026-12-31 00:05:54Z FROZEN daily loss limit

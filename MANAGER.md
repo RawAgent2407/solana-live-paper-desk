@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2026-12-31 00:19 UTC / 2026-12-31 05:49 IST
+Updated 2026-12-31 03:19 UTC / 2026-12-31 08:49 IST
 
 VERDICT: LOSS (85 closed >= 30; net -$376.60, win rate 14/85 = 16.5%)
-ALIVE: YES. state/trades.log/report.md updated 00:15:57Z (fresh <30 min). 0 ERROR lines. Bot currently FROZEN by daily loss limit (day_pnl -$17.60), expected behaviour.
+ALIVE: YES. state/trades.log/report.md updated 03:16:50Z (fresh <30 min). 0 ERROR lines. Bot currently FROZEN by daily loss limit (day_pnl -$17.60), expected behaviour.
 PROBLEMS NEEDING USER: NONE (paper only). Note: strategy has negative edge.
 
 ## Numbers (state.json: 7 live-list closes + 78 archive)

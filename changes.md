@@ -654,3 +654,9 @@ no change (ANALYST 2026-12-31 08:35Z): n=85 closed, net -$376.60, identical to t
 ## MANAGER 2026-12-31 12:19Z: no revert. No live ANALYST change (min_liq 15000). n=85, net -$376.60. params.json unchanged. Bot ALIVE (12:11Z), frozen by daily loss limit.
 
 no change (ANALYST 2026-12-31 12:35Z): n=85 closed, net -$376.60, unchanged since 04:35Z (bot frozen by daily loss limit, day_pnl -$17.60, no new closes). Prior split stands: fit n=42 -$133.26 / val n=43 -$243.34, both negative; no key shows validated improvement. params.json unchanged {"min_liq": 15000}. Rollback n/a.
+
+## SKEPTIC 2026-12-31 (pass 31, 12:50Z): VERDICT: CLEAR
+Newest ANALYST entry = 2026-12-31 12:35Z ("no change", n=85); no live ANALYST change to revert. params.json confirmed {"min_liq": 15000}.
+Recomputed from state.json: archive n=78 net -$344.93 + closed n=7 net -$31.67 = n=85, net -$376.60 (matches ANALYST/MANAGER). 0 open, day_pnl -$17.60, FROZEN by daily loss limit (trades.log through 12:27Z, bot alive). No new closes since pass 30. Per-trade split not re-derived for the archived 78 (pass 30 split by close time: fit -$105.31 / val -$271.29; both negative).
+Gate vs. losers: no new rug_liq_drop; 7 newest closes are stop_loss/daily_limit exits with liq0 22.7k-45.6k. Liquidity alone is not a rug filter (6 of 9 rug liq0 above 22k). No gate gap found.
+No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge in both halves, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.

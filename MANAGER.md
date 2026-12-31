@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2026-12-31 18:20 UTC / 2026-12-31 23:50 IST
+Updated 2026-12-31 21:20 UTC / 2027-01-01 02:50 IST
 
 VERDICT: LOSS (n=85 closed, 14 wins, net -$376.60; >=30 so conclusive). Negative in both chronological halves.
-ALIVE: YES. Last data commit + trades.log + report.md at 18:17Z (~3 min old). 0 ERROR lines. Bot is FROZEN by daily loss limit (day_pnl -$17.60), so no new entries until UTC day rolls over (00:00Z); no closes since 2026-12-31 00:01Z.
+ALIVE: YES. Last data commit + trades.log at 21:05Z (~15 min old). 0 ERROR lines. Bot is FROZEN by daily loss limit (day_pnl -$17.60), so no new entries until UTC day rolls over (00:00Z); no closes since 2026-12-31 00:01Z.
 PROBLEMS NEEDING USER: NONE (paper only; no money at risk).
 
 ## Numbers (state.json: 7 live-list closes + 78 archive)
@@ -16,4 +16,4 @@ PROBLEMS NEEDING USER: NONE (paper only; no money at risk).
 3. Win rate 16.5%: take-profits (+$295) cover only ~45% of losses; 4% costs on top.
 
 ## Changes review
-No live ANALYST change (params.json = min_liq 15000, the earlier MANAGER-reverted value; latest ANALYST 16:35Z = no change). No closes since, so no forward data to evaluate. No revert.
+No live ANALYST change (params.json = min_liq 15000, the earlier MANAGER-reverted value; latest ANALYST 20:35Z = no change). No closes since, so no forward data to evaluate. No revert.

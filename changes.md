@@ -688,3 +688,5 @@ Gate vs. losers: no new rug_liq_drop; liquidity alone is not a rug filter (6 of 
 No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge in both halves, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.
 
 ## MANAGER 2027-01-01 03:20Z: no revert. No live ANALYST change (min_liq 15000). n=86, net -$386.04. params.json unchanged. Bot ALIVE (03:18Z).
+
+## ANALYST 2027-01-01 04:35Z: no change: n=87 closed (archive 78 + 9), net -$386.71 (+2 closes since n=85, -$10.11); day_pnl -$10.12, 0 open, bot FROZEN by daily loss limit again. Only 2 new trades and entry features/price paths still not logged, so no gate change can be fit on older half and validated on newer half; negative edge persists in both halves. params unchanged (min_liq 15000).

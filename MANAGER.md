@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2027-01-01 12:20 UTC / 2027-01-01 17:50 IST
+Updated 2027-01-01 15:20 UTC / 2027-01-01 20:50 IST
 
 VERDICT: LOSS (n=87 closed, 30+ so not inconclusive). Win rate 16.1% (14/87). Total P&L -$386.71. Today P&L -$10.12. Open positions: 0.
-ALIVE: YES. state.json/trades.log/report.md committed 12:15Z (fresh). 0 ERROR lines. Bot FROZEN by daily loss limit since ~04:25Z, no new trades (last trades.log 12:15Z FROZEN).
+ALIVE: YES. state.json/trades.log/report.md committed 15:16Z (fresh). 0 ERROR lines. Bot FROZEN by daily loss limit since ~04:25Z, no new trades (last trades.log 15:16Z FROZEN).
 PROBLEMS NEEDING USER: NONE (strategy itself is losing; see leaks)
 
 Exit reasons (n / P&L): stop_loss 57 / -$492.82; take_profit 12 / +$295.04; rug_liq_drop 9 / -$181.34; time_stop 3 / +$6.12; daily_limit 6 / -$13.71.

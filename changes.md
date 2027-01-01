@@ -686,3 +686,5 @@ Newest ANALYST entry = 2027-01-01 00:35Z ("no change", n=85); no live ANALYST ch
 Recomputed from state.json: archive n=78 net -$344.93 + closed n=7 net -$31.67 = n=85, net -$376.60 (matches ANALYST/MANAGER 00:20Z). 0 open, day rolled to 2027-01-01, day_pnl 0; trades.log last line 23:58Z FROZEN, so no new closes yet.
 Gate vs. losers: no new rug_liq_drop; liquidity alone is not a rug filter (6 of 9 rug liq0 above 22k). No gate gap found.
 No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge in both halves, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.
+
+## MANAGER 2027-01-01 03:20Z: no revert. No live ANALYST change (min_liq 15000). n=86, net -$386.04. params.json unchanged. Bot ALIVE (03:18Z).

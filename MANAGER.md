@@ -1,13 +1,13 @@
 # MANAGER
-Updated 2026-12-31 21:20 UTC / 2027-01-01 02:50 IST
+Updated 2027-01-01 00:20 UTC / 2027-01-01 05:50 IST
 
-VERDICT: LOSS (n=85 closed, 14 wins, net -$376.60; >=30 so conclusive). Negative in both chronological halves.
+ALIVE: YES. state.json updated 00:16Z (~4 min old). 0 ERROR lines. UTC day rolled over (day_pnl reset to $0.00, open 0); last trades.log line is FROZEN at 23:58Z, so no new entry yet today. Watch for entries next pass.
 ALIVE: YES. Last data commit + trades.log at 21:05Z (~15 min old). 0 ERROR lines. Bot is FROZEN by daily loss limit (day_pnl -$17.60), so no new entries until UTC day rolls over (00:00Z); no closes since 2026-12-31 00:01Z.
 PROBLEMS NEEDING USER: NONE (paper only; no money at risk).
 
 ## Numbers (state.json: 7 live-list closes + 78 archive)
-- Closed 85, wins 14 (16.5%), P&L -$376.60, today -$17.60, open 0, rejected 836.
-- Top rejections (killed): 'liq 0' 390, low volume 13, age 6m-9m ~19, sell sim failed 5.
+- Closed 85, wins 14 (16.5%), P&L -$376.60, today $0.00, open 0, rejected 879.
+- Top rejections (killed): 'liq 0' 404, low volume 13, age 6m-9m ~19, sell sim failed 5.
 - Exits: stop_loss 56 / -$483.38; rug_liq_drop 9 / -$181.34; take_profit 12 / +$295.04; time_stop 3 / +$6.12; daily_limit 5 / -$13.04.
 
 ## 3 biggest leaks

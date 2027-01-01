@@ -155,7 +155,9 @@
   "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6": 1798761689.6827517,
   "7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump": 1798761689.6827533,
   "GJQTvsarYUKemGhUdwZfJiLPKbLaoSjrQbWciZrLpump": 1798761689.682755,
-  "BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh": 1798761689.6827583
+  "BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh": 1798761689.6827583,
+  "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump": 1798762142.3609538,
+  "2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump": 1798762443.0990117
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1034,7 +1036,9 @@
   "Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6": "liq 6726",
   "7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump": "liq 6309",
   "GJQTvsarYUKemGhUdwZfJiLPKbLaoSjrQbWciZrLpump": "liq 6901",
-  "BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh": "liq 5045"
+  "BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh": "liq 5045",
+  "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump": "age 36474m",
+  "2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump": "liq 6973"
  },
  "day": "2027-01-01",
  "day_pnl": 0.0,

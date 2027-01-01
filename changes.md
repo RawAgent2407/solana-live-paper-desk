@@ -678,3 +678,5 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 ## MANAGER 2026-12-31 21:20Z: no revert. No live ANALYST change (min_liq 15000). n=85, net -$376.60. params.json unchanged. Bot ALIVE (21:05Z), frozen by daily loss limit.
 
 ## MANAGER 2027-01-01 00:20Z: no revert. No live ANALYST change (min_liq 15000). n=85, net -$376.60. params.json unchanged. Bot ALIVE (00:16Z), daily freeze rolled over.
+
+## ANALYST 2027-01-01 00:35Z: no change: n=85 closed, net -$376.60, identical to prior pass; no new closes since 2026-12-31T00:01Z. Day rolled over (day=2027-01-01, day_pnl 0, 0 open); bot may resume. No new data to fit/validate; params unchanged (min_liq 15000).

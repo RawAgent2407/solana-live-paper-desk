@@ -1,8 +1,9 @@
-# Paper desk report (2027-01-01 04:12:54Z)
+# Paper desk report (2027-01-01 04:22:58Z)
 
-closed 8 | wins 0 | total pnl $-41.11 | today $-9.44 | balance $158.89 | open 0 | rejected 905
+closed 8 | wins 0 | total pnl $-41.11 | today $-9.44 | balance $158.89 | open 1 | rejected 905
 
 ## Open
+- free entry 0.000446 last 0.000446 (+0%)
 
 ## Last 15 closed
 - HANDS stop_loss -37.0% $-7.39

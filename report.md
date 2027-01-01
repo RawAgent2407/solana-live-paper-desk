@@ -1,9 +1,8 @@
-# Paper desk report (2027-01-01 04:22:58Z)
+# Paper desk report (2027-01-01 04:33:01Z)
 
-closed 8 | wins 0 | total pnl $-41.11 | today $-9.44 | balance $158.89 | open 1 | rejected 905
+closed 9 | wins 0 | total pnl $-41.78 | today $-10.12 | balance $158.22 | open 0 | rejected 905
 
 ## Open
-- free entry 0.000446 last 0.000446 (+0%)
 
 ## Last 15 closed
 - HANDS stop_loss -37.0% $-7.39
@@ -14,3 +13,4 @@ closed 8 | wins 0 | total pnl $-41.11 | today $-9.44 | balance $158.89 | open 1 
 - POPEMAX daily_limit -3.7% $-0.73
 - WIFYEAR daily_limit -2.6% $-0.53
 - SF stop_loss -47.2% $-9.44
+- free daily_limit -3.4% $-0.67

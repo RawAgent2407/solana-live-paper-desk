@@ -5235,3 +5235,8 @@
 2027-01-01 01:52:03Z ENTER SF Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY @ 7.83e-05 ok top1=5.3% top10=25.0% impact=2.52%
 2027-01-01 02:04:07Z EXIT SF stop_loss -47.2% pnl $-9.44
 2027-01-01 04:22:58Z ENTER free no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump @ 0.0004456 ok top1=3.8% top10=20.5% impact=0.85%
+2027-01-01 04:24:30Z EXIT free daily_limit -3.4% pnl $-0.67
+2027-01-01 04:25:30Z FROZEN daily loss limit
+2027-01-01 04:28:00Z FROZEN daily loss limit
+2027-01-01 04:30:30Z FROZEN daily loss limit
+2027-01-01 04:33:01Z FROZEN daily loss limit

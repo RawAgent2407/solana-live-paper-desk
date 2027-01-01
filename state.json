@@ -196,7 +196,8 @@
   "41Q2t1W8HVzxN6SDic6iYA5xFWQMQEhAsM9o4FQtpump": 1798770886.055403,
   "8SoaKM5QdohF4TnmHxq2y7TiFDPPeoyq7NNNi5pwpump": 1798772543.9472094,
   "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798773447.5891142,
-  "Dei4KSyHnLsUhjhf5ExX5EcFm4DRRCZ9UozpskgKpump": 1798773447.5891256
+  "Dei4KSyHnLsUhjhf5ExX5EcFm4DRRCZ9UozpskgKpump": 1798773447.5891256,
+  "Gu2gbDeRH5SZNL8sVAfwFqo2PAMosQkUPkSPsc5Lpump": 1798773899.978933
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1099,7 +1100,8 @@
   "41Q2t1W8HVzxN6SDic6iYA5xFWQMQEhAsM9o4FQtpump": "liq 0",
   "8SoaKM5QdohF4TnmHxq2y7TiFDPPeoyq7NNNi5pwpump": "liq 7300",
   "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": "liq 0",
-  "Dei4KSyHnLsUhjhf5ExX5EcFm4DRRCZ9UozpskgKpump": "liq 6232"
+  "Dei4KSyHnLsUhjhf5ExX5EcFm4DRRCZ9UozpskgKpump": "liq 6232",
+  "Gu2gbDeRH5SZNL8sVAfwFqo2PAMosQkUPkSPsc5Lpump": "liq 0"
  },
  "day": "2027-01-01",
  "day_pnl": -9.441123882503193,

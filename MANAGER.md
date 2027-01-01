@@ -1,12 +1,12 @@
 # MANAGER
-Updated 2027-01-01 15:20 UTC / 2027-01-01 20:50 IST
+Updated 2027-01-01 18:20 UTC / 2027-01-01 23:50 IST
 
 VERDICT: LOSS (n=87 closed, 30+ so not inconclusive). Win rate 16.1% (14/87). Total P&L -$386.71. Today P&L -$10.12. Open positions: 0.
-ALIVE: YES. state.json/trades.log/report.md committed 15:16Z (fresh). 0 ERROR lines. Bot FROZEN by daily loss limit since ~04:25Z, no new trades (last trades.log 15:16Z FROZEN).
-PROBLEMS NEEDING USER: NONE (strategy itself is losing; see leaks)
+ALIVE: NO / STALE. Last data-branch commit, state.json and trades.log entry 17:01-17:04Z, about 75 min old (limit 30 min). Bot was frozen by daily loss limit; 0 ERROR lines in trades.log.
+PROBLEMS NEEDING USER: Bot heartbeat stopped after 17:04Z (GitHub Actions schedule may be paused/disabled or failing). Check the Actions tab of RawAgent2407/solana-live-paper-desk. Note: it was frozen with no trading anyway, so no P&L impact.
 
 Exit reasons (n / P&L): stop_loss 57 / -$492.82; take_profit 12 / +$295.04; rug_liq_drop 9 / -$181.34; time_stop 3 / +$6.12; daily_limit 6 / -$13.71.
-Top rejections (state.killed, 905): liq 0 = 419; low volume = 13; age 6m = 9; sell sim failed = 5; age 7m/8m = 8.
+Top rejections (state.killed, 905): liq-too-low ~802; age ~69; top-holder % 14; low volume 13; sell sim failed 5.
 Split by time: older 43 trades -$113.02; newer 44 trades -$273.69 (negative in both halves, worsening).
 
 3 BIGGEST LEAKS

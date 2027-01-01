@@ -706,3 +706,9 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 ## MANAGER 2027-01-01 12:20Z: no revert. No live ANALYST change (min_liq 15000). n=87, net -$386.71, unchanged. params.json unchanged. Bot ALIVE (12:15Z), frozen by daily loss limit.
 
 ## ANALYST 2027-01-01 12:35Z: no change: n=87 closed, net -$386.71, identical to 08:35Z pass; no new closes (bot FROZEN by daily loss limit, day_pnl -$10.12, 0 open). No new data to fit/validate; entry features still not logged. params unchanged (min_liq 15000).
+
+## SKEPTIC 2027-01-01 (pass 35, 12:50Z): VERDICT: CLEAR
+Newest ANALYST entry = 2027-01-01 12:35Z ("no change", n=87); no live ANALYST change to revert. params.json confirmed {"min_liq": 15000}.
+Recomputed from state.json: archive n=78 net -$344.93 + closed n=9 net -$41.78 = n=87, net -$386.71 (matches ANALYST). 0 open, day_pnl -$10.12, FROZEN by daily loss limit (trades.log through 12:45Z). No new closes since 04:24Z.
+Gate vs. losers: no new rug_liq_drop; nothing new to test against the gate. Liquidity alone is not a rug filter (earlier rugs had liq0 up to 76k). No gate gap found.
+No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.

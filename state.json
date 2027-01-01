@@ -1,5 +1,17 @@
 {
- "open": [],
+ "open": [
+  {
+   "mint": "Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY",
+   "sym": "SF",
+   "entry": 7.83e-05,
+   "last": 8.322e-05,
+   "size": 20.0,
+   "t": 1798768323.2827163,
+   "ts": "2027-01-01T01:52:03.282721",
+   "liq0": 18395.08,
+   "pair": "A1FBefbwQvu61WqD4GUKJtQ1YgyNrNk5EEZb9AwzeGXL"
+  }
+ ],
  "closed": [
   {
    "mint": "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump",
@@ -171,7 +183,12 @@
   "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump": 1798766514.5638402,
   "4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH": 1798767117.3799233,
   "9BRD2sCkCXzuDgwiPmvncjkX41ujRp4PK1Yms6c3pump": 1798767418.0580034,
-  "2WWhAj8mRvmZQDowvqEUSHm319XrNXxSLDt2LKYNu8EY": 1798768020.8345923
+  "2WWhAj8mRvmZQDowvqEUSHm319XrNXxSLDt2LKYNu8EY": 1798768020.8345923,
+  "4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump": 1798768172.6881,
+  "Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY": 1798768323.0417142,
+  "D4ARDhsLtsw7DvjjgbbiP9zvQNaFzNCZ4dRgzG5fpump": 1798768323.2828677,
+  "AyrLWJoNUCD1zA2ywKpVTx2E4gMQTBxh5nFckUN6pump": 1798768473.9320776,
+  "7WmUWY7yGo1QkWKPUtJNajdMG3AE9fraLpFWh4MoLjBF": 1798768624.5565207
  },
  "killed": {
   "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump": "liq 0",
@@ -1066,7 +1083,11 @@
   "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump": "liq 0",
   "4Pruk7GsdQnphBgbpVTyQiWYfpE7W6hmufb1xgaeETCH": "liq 0",
   "9BRD2sCkCXzuDgwiPmvncjkX41ujRp4PK1Yms6c3pump": "liq 0",
-  "2WWhAj8mRvmZQDowvqEUSHm319XrNXxSLDt2LKYNu8EY": "liq 8350"
+  "2WWhAj8mRvmZQDowvqEUSHm319XrNXxSLDt2LKYNu8EY": "liq 8350",
+  "4XmA9SrxsG9T5qSau5siTUhdYSHKesvtMxudazNHpump": "liq 8439",
+  "D4ARDhsLtsw7DvjjgbbiP9zvQNaFzNCZ4dRgzG5fpump": "liq 0",
+  "AyrLWJoNUCD1zA2ywKpVTx2E4gMQTBxh5nFckUN6pump": "liq 0",
+  "7WmUWY7yGo1QkWKPUtJNajdMG3AE9fraLpFWh4MoLjBF": "liq 1306"
  },
  "day": "2027-01-01",
  "day_pnl": 0.0,

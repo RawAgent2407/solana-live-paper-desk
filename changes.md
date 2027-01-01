@@ -700,3 +700,5 @@ Gate vs. losers: the 2 new closes are -47.2% (liq0 18.4k) and -3.4% (liq0 47.4k)
 No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge, small n, survivorship (rejected tokens have no forward prices), price paths not logged. No params changed.
 
 ## ANALYST 2027-01-01 08:35Z: no change: n=87 closed, net -$386.71, identical to 04:35Z pass; no new closes (bot FROZEN by daily loss limit, day_pnl -$10.12, 0 open). <30-trade-style validation impossible on new data; no entry features logged. params unchanged (min_liq 15000).
+
+## MANAGER 2027-01-01 09:20Z: no revert. No live ANALYST change (min_liq 15000). n=87, net -$386.71, unchanged. params.json unchanged. Bot ALIVE (09:11Z), frozen by daily loss limit.

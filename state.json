@@ -1,39 +1,5 @@
 {
- "open": [
-  {
-   "mint": "EuQZPPtT52pJmUcFavyLVwFsZFJK9oy7fHNqbQj7pump",
-   "sym": "SAN",
-   "entry": 8.234e-05,
-   "last": 8.351e-05,
-   "size": 20.0,
-   "t": 1798848129.2912135,
-   "ts": "2027-01-02T00:02:09.291218",
-   "liq0": 17781.69,
-   "pair": "GRjdviCKqkTYVv4hwzwpWTZopv5buwdvtGjNWTBV5aLv"
-  },
-  {
-   "mint": "BifQAmaWqigJEXmrGdz43a59QXZNVCvXsmPQxJiXpump",
-   "sym": "LP",
-   "entry": 8.843e-05,
-   "last": 0.0001005,
-   "size": 20.0,
-   "t": 1798848129.5491307,
-   "ts": "2027-01-02T00:02:09.549133",
-   "liq0": 19037.08,
-   "pair": "FQy2FfBQ447F5ysfUes65UQJQrNenyQXTZbkg7efYM63"
-  },
-  {
-   "mint": "CExYSP82e9D4NnogT15BK4HTUDi6Ut7ArZYAT7Jipump",
-   "sym": "5Chan",
-   "entry": 8.531e-05,
-   "last": 8.066e-05,
-   "size": 20.0,
-   "t": 1798848129.7982268,
-   "ts": "2027-01-02T00:02:09.798230",
-   "liq0": 19450.53,
-   "pair": "F2AZUC7VBeg34x7wtptKb86ypFMy5kNnDzoRFDxB1t6i"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "mint": "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump",
@@ -178,11 +144,57 @@
    "pnl": -0.67,
    "ret": -3.4,
    "tx": "2027-01-01T04:24:30.096268"
+  },
+  {
+   "mint": "BifQAmaWqigJEXmrGdz43a59QXZNVCvXsmPQxJiXpump",
+   "sym": "LP",
+   "entry": 8.843e-05,
+   "last": 1.227e-06,
+   "size": 20.0,
+   "t": 1798848129.5491307,
+   "ts": "2027-01-02T00:02:09.549133",
+   "liq0": 19037.08,
+   "pair": "FQy2FfBQ447F5ysfUes65UQJQrNenyQXTZbkg7efYM63",
+   "exit": 1.227e-06,
+   "why": "rug_liq_drop",
+   "pnl": -20.0,
+   "ret": -100.0,
+   "tx": "2027-01-02T00:06:43.494408"
+  },
+  {
+   "mint": "EuQZPPtT52pJmUcFavyLVwFsZFJK9oy7fHNqbQj7pump",
+   "sym": "SAN",
+   "entry": 8.234e-05,
+   "last": 8.263e-05,
+   "size": 20.0,
+   "t": 1798848129.2912135,
+   "ts": "2027-01-02T00:02:09.291218",
+   "liq0": 17781.69,
+   "pair": "GRjdviCKqkTYVv4hwzwpWTZopv5buwdvtGjNWTBV5aLv",
+   "exit": 8.263e-05,
+   "why": "daily_limit",
+   "pnl": -0.73,
+   "ret": -3.6,
+   "tx": "2027-01-02T00:06:43.494574"
+  },
+  {
+   "mint": "CExYSP82e9D4NnogT15BK4HTUDi6Ut7ArZYAT7Jipump",
+   "sym": "5Chan",
+   "entry": 8.531e-05,
+   "last": 9.936e-05,
+   "size": 20.0,
+   "t": 1798848129.7982268,
+   "ts": "2027-01-02T00:02:09.798230",
+   "liq0": 19450.53,
+   "pair": "F2AZUC7VBeg34x7wtptKb86ypFMy5kNnDzoRFDxB1t6i",
+   "exit": 9.936e-05,
+   "why": "daily_limit",
+   "pnl": 2.49,
+   "ret": 12.5,
+   "tx": "2027-01-02T00:06:43.494614"
   }
  ],
  "seen": {
-  "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump": 1798762142.3609538,
-  "2jc56nMKpfygaGtLBLkgcKMX7BzNDSzYUeGNdxKqpump": 1798762443.0990117,
   "GTegRokBqPR9xfxi3ibPUbEn2YLF4ezL6dN1NkSnpump": 1798762745.2499788,
   "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump": 1798763348.3110566,
   "5BZ1KnQeJNfPguAmBfLzGzsstdYrGytkpRtPfXLnMiNT": 1798763649.0950065,
@@ -1201,7 +1213,7 @@
   "4GKiQSEWPvEdHq9jtHgECk9ttHxMvrLEwmbArQBH1Gpw": "liq 4330"
  },
  "day": "2027-01-02",
- "day_pnl": 0.0,
+ "day_pnl": -18.23569094206624,
  "v": 2,
  "archive": [
   {

@@ -1,11 +1,8 @@
-# Paper desk report (2027-01-02 00:04:41Z)
+# Paper desk report (2027-01-02 00:14:44Z)
 
-closed 9 | wins 0 | total pnl $-41.78 | today $+0.00 | balance $158.22 | open 3 | rejected 944
+closed 12 | wins 1 | total pnl $-60.02 | today $-18.24 | balance $139.98 | open 0 | rejected 944
 
 ## Open
-- SAN entry 8.23e-05 last 8.35e-05 (+1%)
-- LP entry 8.84e-05 last 0.000101 (+14%)
-- 5Chan entry 8.53e-05 last 8.07e-05 (-5%)
 
 ## Last 15 closed
 - HANDS stop_loss -37.0% $-7.39
@@ -17,3 +14,6 @@ closed 9 | wins 0 | total pnl $-41.78 | today $+0.00 | balance $158.22 | open 3 
 - WIFYEAR daily_limit -2.6% $-0.53
 - SF stop_loss -47.2% $-9.44
 - free daily_limit -3.4% $-0.67
+- LP rug_liq_drop -100.0% $-20.0
+- SAN daily_limit -3.6% $-0.73
+- 5Chan daily_limit +12.5% $+2.49

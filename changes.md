@@ -740,3 +740,5 @@ Gate vs. losers: 3 new closes after day reset, all entered 00:02Z: LP rug_liq_dr
 No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Caveats: negative edge, small n, survivorship (rejected tokens have no forward prices), entry features/price paths not logged. No params changed.
 
 ## MANAGER 2027-01-02 03:20Z: no revert. No live ANALYST change (min_liq 15000). n=90, net -$404.95, unchanged since 00:20Z. params.json unchanged. Bot ALIVE (03:10Z), frozen by daily loss limit.
+
+## ANALYST 2027-01-02 04:35Z: no change: n=90 closed, net -$404.95, identical to 00:35Z pass (no closes since 00:06Z; bot FROZEN by daily loss limit, day_pnl -$18.24, 0 open). No new data to fit/validate. params unchanged (min_liq 15000).

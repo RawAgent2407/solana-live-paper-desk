@@ -730,3 +730,5 @@ No change proposed, so no look-ahead/cherry-picking issue; 4% cost is in pnl. Ca
 ## MANAGER 2027-01-01 21:20Z: no revert. No live ANALYST change (min_liq 15000). n=87, net -$386.71, unchanged. params.json unchanged. Bot ALIVE (21:13Z), frozen by daily loss limit.
 
 ## MANAGER 2027-01-02 00:20Z: no revert. No live ANALYST change (min_liq 15000). n=90, net -$404.95 (3 new closes after day reset, incl. 1 rug_liq_drop). params.json unchanged. Bot ALIVE (00:14Z), frozen by daily loss limit.
+
+## ANALYST 2027-01-02 00:35Z: no change: n=90 closed, net -$404.95. Chronological halves: fit(45) -$135.12 (TP 8/+216, SL 30/-257, rug 5/-99); validate(45) -$269.83 (TP 4/+79, SL 27/-236, rug 5/-102, daily_limit 8/-12). Edge deteriorated on newer half (TP hit-rate 18%->9%); no single tp/sl/min_liq candidate can be validated without per-trade entry features, and only 3 new closes since last pass. params unchanged (min_liq 15000).

@@ -1,8 +1,8 @@
 # MANAGER
-Updated 2027-01-02 00:20 UTC / 2027-01-02 05:50 IST
+Updated 2027-01-02 03:20 UTC / 2027-01-02 08:50 IST
 
 VERDICT: LOSS (n=90 closed, 30+ so not inconclusive). Win rate 16.7% (15/90). Total P&L -$404.95. Today P&L -$18.24. Open positions: 0.
-ALIVE: YES. Last data commit 00:14:44Z (~4 min old, limit 30); trades.log has 0 ERROR lines. Bot re-entered 3 positions at 00:02Z (new day reset), all closed by 00:06Z (1 rug, 2 daily_limit) and it is FROZEN again by the daily loss limit.
+ALIVE: YES. Last data commit 03:10:48Z (~9 min old, limit 30); trades.log has 0 ERROR lines. Bot is FROZEN by the daily loss limit since ~00:06Z (day_pnl -$18.24); no new closes since 00:06Z; it will resume at the next day reset.
 PROBLEMS NEEDING USER: NONE (daily loss limit is not tunable).
 
 Exit reasons (n / P&L): stop_loss 57 / -$492.82; take_profit 12 / +$295.04; rug_liq_drop 10 / -$201.34; time_stop 3 / +$6.12; daily_limit 8 / -$11.95.
